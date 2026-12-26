@@ -115,9 +115,9 @@ $('abas').innerHTML=ABAS.map(([k,n])=>`<a href="#${k}" data-k="${k}">${n}</a>`).
 
 /* topo */
 const reprov=(est.reprovado_por||[]).map(k=>NOMES[k]).join(', ');
-$('manchete').textContent=est.geral!=null?(est.aprovado?`${D.ep.toUpperCase()} aprovado com nota ${num(est.geral)}`:`${D.ep.replace('ep','Ep. ')} reprovado no ${reprov.toLowerCase()}: o público sai em ${num(tk.tempo_medio_assistido)} s`):'Nenhum episódio analisado';
-$('sub').textContent=`${F.titulo||''} · nota geral ${num(est.geral)} · O vídeo dura ${num(F.duracao,0)} s, mas nos nossos vídeos do TikTok o público assiste em média ${num(tk.tempo_medio_assistido)} s. A prioridade da equipe é o gancho dos 3 primeiros segundos.`;
-const kp=[[num(est.geral),'nota geral (0–10)',!est.aprovado],[num(tk.tempo_medio_assistido)+' s','tempo médio assistido no TikTok (real)',true],[(tk.videos||0)+(D.episodios.length?' + '+new Set(D.episodios.map(e=>e.ep)).size:''),'vídeos com métricas + episódios analisados'],[abertas.length,'tarefas abertas entre agentes']];
+$('manchete').textContent=est.geral!=null?(est.aprovado?`${D.ep.toUpperCase()} aprovado com nota ${num(est.geral)}`:`${D.ep.replace('ep','Ep. ')} reprovado no ${reprov.toLowerCase()}: ${tk.tempo_medio_assistido?'o público sai em '+num(tk.tempo_medio_assistido)+' s':'o golpe só aparece aos '+String(D.storytelling?.estrutura?.conflito||'').replace(/^00:0?/,'')+' s'}`):'Nenhum episódio analisado';
+$('sub').textContent=`${F.titulo||''} · nota geral ${num(est.geral)} · O vídeo dura ${num(F.duracao,0)} s. ${tk.tempo_medio_assistido?'O público assiste em média '+num(tk.tempo_medio_assistido)+' s.':'Métricas reais da série: aguardando os primeiros dados do Ep. 1 no Metricool.'} A prioridade da equipe é o gancho dos 3 primeiros segundos.`;
+const kp=[[num(est.geral),'nota geral (0–10)',!est.aprovado],[tk.tempo_medio_assistido?num(tk.tempo_medio_assistido)+' s':'aguardando','tempo médio assistido (dado real da série)',true],[new Set(D.episodios.map(e=>e.ep)).size,'episódios analisados'],[abertas.length,'tarefas abertas entre agentes']];
 $('kpis').innerHTML=kp.map(([v,l,a])=>`<div class="kpi ${a?'alerta':''}"><div class="v">${E(v)}</div><div class="l">${E(l)}</div></div>`).join('');
 /* trilha */
 if(F.duracao){

@@ -408,7 +408,7 @@ class AnalistaMetricas(Agente):
             self.enviar("estrategia", "Retenção real muito baixa",
                         f"tempo médio {tk['tempo_medio_assistido']}s; fração assistida {tk['fracao_assistida']}",
                         "Tratar gancho e duração como prioridade da temporada.", "critica", ep)
-        return self.registrar(ep, dict(resumo="Métricas reais consolidadas (Metricool)", plataformas=rel,
+        return self.registrar(ep, dict(resumo="Métricas reais consolidadas (Metricool)" if met else "Sem métricas da série ainda: aguardando dados do Ep. 1", plataformas=rel,
                                        fatos=fatos, correlacoes=correl, hipoteses=hip))
 
 

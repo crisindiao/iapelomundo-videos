@@ -2,7 +2,7 @@
  {
   "agente": "tendencias",
   "episodio": "ep1",
-  "quando": "2026-12-26 09:09",
+  "quando": "2026-12-26 09:23",
   "mensagens": [
    "T0001",
    "T0002"
@@ -19,7 +19,7 @@
     "fontes": [
      "https://www.brasil247.com/tendencias/2026/12/21/golpes-de-fim-de-ano-no-pix-e-no-whatsapp-os-mais-comuns-e-como-se-proteger/"
     ],
-    "evidencia_propria": "média de 152 views nos nossos vídeos do tema"
+    "evidencia_propria": "sem vídeo nosso do tema ainda"
    },
    {
     "assunto": "Cobrança falsa em nome do governo (CPF bloqueado)",
@@ -31,7 +31,7 @@
     "fontes": [
      "https://www.brasil247.com/tendencias/2026/12/21/golpes-de-fim-de-ano-no-pix-e-no-whatsapp-os-mais-comuns-e-como-se-proteger/"
     ],
-    "evidencia_propria": "média de 152 views nos nossos vídeos do tema"
+    "evidencia_propria": "sem vídeo nosso do tema ainda"
    },
    {
     "assunto": "Golpe do falso parente / número novo",
@@ -43,7 +43,7 @@
     "fontes": [
      "https://www.brasil247.com/tendencias/2026/12/21/golpes-de-fim-de-ano-no-pix-e-no-whatsapp-os-mais-comuns-e-como-se-proteger/"
     ],
-    "evidencia_propria": "média de 152 views nos nossos vídeos do tema"
+    "evidencia_propria": "sem vídeo nosso do tema ainda"
    },
    {
     "assunto": "Anúncio ou perfil falso em redes sociais",
@@ -55,14 +55,15 @@
     "fontes": [
      "https://www.brasil247.com/tendencias/2026/12/21/golpes-de-fim-de-ano-no-pix-e-no-whatsapp-os-mais-comuns-e-como-se-proteger/"
     ],
-    "evidencia_propria": "média de 152 views nos nossos vídeos do tema"
+    "evidencia_propria": "sem vídeo nosso do tema ainda"
    }
-  ]
+  ],
+  "reavaliacoes": []
  },
  {
   "agente": "concorrencia",
   "episodio": "ep1",
-  "quando": "2026-12-26 09:09",
+  "quando": "2026-12-26 09:23",
   "mensagens": [
    "T0003"
   ],
@@ -70,86 +71,29 @@
   "formatos": {},
   "oportunidades": [],
   "perfis": [],
-  "regra": "Aprender com o mercado, nunca copiar personagens, roteiros ou identidade."
+  "regra": "Aprender com o mercado, nunca copiar personagens, roteiros ou identidade.",
+  "reavaliacoes": []
  },
  {
   "agente": "metricas",
   "episodio": "ep1",
-  "quando": "2026-12-26 09:09",
-  "mensagens": [
-   "T0004",
-   "T0005"
-  ],
-  "resumo": "Métricas reais consolidadas (Metricool)",
+  "quando": "2026-12-26 09:23",
+  "mensagens": [],
+  "resumo": "Sem métricas da série ainda: aguardando dados do Ep. 1",
   "plataformas": {
-   "tiktok": {
-    "videos": 16,
-    "com_dados_completos": 14,
-    "aguardando_atualizacao": [
-     "Autônomo vai precisar de CNPJ em 2027? (MEI/nano)",
-     "Bet como renda extra?"
-    ],
-    "media_views": 143.4,
-    "mediana_views": 139.5,
-    "tempo_medio_assistido": 2.9,
-    "fracao_assistida": 0.077,
-    "compartilhamentos": 1,
-    "comentarios": 1,
-    "origem_foryou": 0.92,
-    "melhores": [
-     [
-      "Salário mínimo de R$ 1.743",
-      280
-     ],
-     [
-      "Gasolina vai subir na quarta?",
-      274
-     ],
-     [
-      "Golpe da falsa entrega de Natal",
-      160
-     ]
-    ],
-    "piores": [
-     [
-      "Dinheiro esquecido no banco",
-      89
-     ],
-     [
-      "13º na poupança rende quanto? (v3)",
-      74
-     ],
-     [
-      "13º na poupança rende quanto? (v2)",
-      60
-     ]
-    ]
-   },
+   "tiktok": "sem dados de vídeos",
    "youtube": "sem dados de vídeos",
-   "instagram": "sem dados de vídeos (canal não publica no Instagram)",
-   "youtube_canal": {
-    "inscritos": 56,
-    "ganhos": 1,
-    "views_periodo": 2053,
-    "obs": "Metricool não trouxe métricas por Short; só a evolução do canal."
-   }
+   "instagram": "sem dados de vídeos (canal não publica no Instagram)"
   },
-  "fatos": [
-   "TikTok: tempo médio assistido 2.9s; os vídeos têm 30–44s (fato, 14 vídeos).",
-   "92% das views vêm do Para Você: o algoritmo entrega, o público sai cedo (fato).",
-   "Total de 1 compartilhamentos e 1 comentários no período (fato)."
-  ],
-  "correlacoes": [
-   "Vídeos com gancho de data/valor imediato (gasolina, salário mínimo) tiveram mais views (correlação, amostra pequena)."
-  ],
-  "hipoteses": [
-   "Abrir com o conflito no 1º segundo deve subir o tempo médio (hipótese a testar no Ep. 2)."
-  ]
+  "fatos": [],
+  "correlacoes": [],
+  "hipoteses": [],
+  "reavaliacoes": []
  },
  {
   "agente": "horarios",
   "episodio": "ep1",
-  "quando": "2026-12-26 09:09",
+  "quando": "2026-12-26 09:23",
   "mensagens": [],
   "resumo": "Recomendação PROVISÓRIA: estudos externos + experimento de 2 semanas; amostra própria pequena",
   "plataformas": {
@@ -170,20 +114,7 @@
       }
      ]
     },
-    "nossos_dados": {
-     "noite (18–23h)": {
-      "n": 8,
-      "media_views": 134
-     },
-     "tarde (12–17h)": {
-      "n": 5,
-      "media_views": 169.4
-     },
-     "manhã (6–11h)": {
-      "n": 1,
-      "media_views": 89
-     }
-    },
+    "nossos_dados": "sem dados por vídeo",
     "confianca": "baixa",
     "leitura": "Nossos dados por faixa ainda não têm amostra suficiente; usar o experimento."
    },
@@ -274,17 +205,16 @@
    ],
    "obs": "Hipóteses de teste, não recomendações comprovadas. Feriados (31/12 e 01/01) distorcem o resultado e serão marcados."
   },
-  "honestidade": "Horário ativo ≠ alcance garantido. Resultado de um vídeo não se explica só pelo horário."
+  "honestidade": "Horário ativo ≠ alcance garantido. Resultado de um vídeo não se explica só pelo horário.",
+  "reavaliacoes": []
  },
  {
   "agente": "retencao",
   "episodio": "ep1",
-  "quando": "2026-12-26 09:09",
+  "quando": "2026-12-26 09:23",
   "mensagens": [
-   "T0006",
-   "T0007",
-   "T0008",
-   "T0009"
+   "T0004",
+   "T0005"
   ],
   "resumo": "16 intervalos, 2 com alerta; primeira fala em 1.2s",
   "intervalos": [
@@ -537,20 +467,16 @@
    38.5
   ],
   "curva_aviso": "Curva potencial = modelo heurístico do roteiro/ritmo, não é retenção real.",
-  "retencao_real": {
-   "tiktok_tempo_medio": 2.9,
-   "tiktok_duracao_media": 38.214285714285715,
-   "n": 14,
-   "fonte": "Metricool (TikTok > Average time watched)"
-  }
+  "retencao_real": "sem métrica de retenção deste vídeo ainda",
+  "reavaliacoes": []
  },
  {
   "agente": "psicologo",
   "episodio": "ep1",
-  "quando": "2026-12-26 09:09",
+  "quando": "2026-12-26 09:23",
   "mensagens": [
-   "T0010",
-   "T0011"
+   "T0006",
+   "T0007"
   ],
   "resumo": "3 picos emocionais, 9 emoções diferentes, tempo de fala das vítimas 14s",
   "curva_emocional": [
@@ -662,15 +588,16 @@
    "palavras_por_segundo": 2.44,
    "jargao": "nenhum"
   },
-  "empatia": "Vítimas (Cida e Lia) falam 14s; o espectador vê o golpe acontecer antes da explicação."
+  "empatia": "Vítimas (Cida e Lia) falam 14s; o espectador vê o golpe acontecer antes da explicação.",
+  "reavaliacoes": []
  },
  {
   "agente": "viralizacao",
   "episodio": "ep1",
-  "quando": "2026-12-26 09:09",
+  "quando": "2026-12-26 09:23",
   "mensagens": [
-   "T0012",
-   "T0013"
+   "T0008",
+   "T0009"
   ],
   "resumo": "Potencial bom em compartilhamento (tema família) — limitado pelo início",
   "notas": {
@@ -686,14 +613,15 @@
    "compartilhar": "A dica (ligar no número antigo / palavra-senha) é útil para mandar à família",
    "seguir": "Cliffhanger + 'próximo episódio' criam motivo para seguir"
   },
-  "limites": "Avaliação editorial; não prevê viralização."
+  "limites": "Avaliação editorial; não prevê viralização.",
+  "reavaliacoes": []
  },
  {
   "agente": "storytelling",
   "episodio": "ep1",
-  "quando": "2026-12-26 09:09",
+  "quando": "2026-12-26 09:23",
   "mensagens": [
-   "T0014"
+   "T0010"
   ],
   "resumo": "Estrutura completa: conflito → detetive → lição → revelação → gancho",
   "estrutura": {
@@ -704,14 +632,15 @@
    "revelacao": "00:47: Espera... Juninho Pé de Pano?",
    "desfecho": "Então o golpista não chutou. Alguém contou pra ele. / No próximo episódio: a ligação do banco."
   },
-  "falas_longas": 1
+  "falas_longas": 1,
+  "reavaliacoes": []
  },
  {
   "agente": "animacao",
   "episodio": "ep1",
-  "quando": "2026-12-26 09:09",
+  "quando": "2026-12-26 09:23",
   "mensagens": [
-   "T0015"
+   "T0011"
   ],
   "resumo": "0 planos com pouca ação durante fala; 1 problemas conhecidos abertos",
   "planos_estaticos": [],
@@ -721,17 +650,18 @@
    "cida",
    "cida"
   ],
-  "identidade": "Preservar a direção visual v2 aprovada (folha_modelo.png)."
+  "identidade": "Preservar a direção visual v2 aprovada (folha_modelo.png).",
+  "reavaliacoes": []
  },
  {
   "agente": "edicao",
   "episodio": "ep1",
-  "quando": "2026-12-26 09:09",
+  "quando": "2026-12-26 09:23",
   "mensagens": [
-   "T0016",
-   "T0017",
-   "T0018",
-   "T0019"
+   "T0012",
+   "T0013",
+   "T0014",
+   "T0015"
   ],
   "resumo": "16 planos, média 4.1s, mais longo 7.1s; -15.5 LUFS",
   "cortes_por_10s": 2.4,
@@ -749,17 +679,18 @@
    "00:40 — Destacar \"PIX\" na legenda",
    "00:46 — Queda de volume (-25.8 LUFS): confirmar se a pausa é intencional",
    "00:57 — Queda de volume (-25.0 LUFS): confirmar se a pausa é intencional"
-  ]
+  ],
+  "reavaliacoes": []
  },
  {
   "agente": "estrategia",
   "episodio": "ep1",
-  "quando": "2026-12-26 09:09",
+  "quando": "2026-12-26 09:23",
   "mensagens": [],
-  "resumo": "Nota geral 7.6 — REPROVADO (abaixo do mínimo: gancho)",
+  "resumo": "Nota geral 8.1 — REPROVADO (abaixo do mínimo: gancho)",
   "notas": {
    "gancho": 5.7,
-   "retencao": 5.5,
+   "retencao": 7.0,
    "storytelling": 8.0,
    "emocao": 9.2,
    "clareza": 9,
@@ -767,13 +698,13 @@
    "animacao": 7.5,
    "visual": 8.0,
    "edicao": 7.6,
-   "compartilhamento": 7.5,
-   "comentarios": 7.5,
-   "seguidores": 7.5
+   "compartilhamento": 9.0,
+   "comentarios": 9,
+   "seguidores": 9
   },
   "motivos": {
    "gancho": "primeira fala em 1.2s; conflito em 00:04",
-   "retencao": "2 intervalos com alerta; duração 65s vs tempo médio real 2.9s",
+   "retencao": "2 intervalos com alerta; duração 65s vs tempo médio real ?s",
    "storytelling": "estrutura completa; 1 falas >18 palavras",
    "emocao": "picos: 00:24 medo, 00:47 surpresa, 00:50 medo",
    "clareza": "2.44 palavras/s; jargão: nenhum",
@@ -781,11 +712,11 @@
    "animacao": "planos parados: 0",
    "visual": "direção visual oficial v2 preservada (avaliação editorial)",
    "edicao": "-15.5 LUFS; 2.4 cortes/10s",
-   "compartilhamento": "A dica (ligar no número antigo / palavra-senha) é útil para mandar à família — descontado: histórico real de compartilhamentos quase zero",
-   "comentarios": "pergunta final na cartela — descontado: histórico real de comentários quase zero",
-   "seguidores": "Cliffhanger + 'próximo episódio' criam motivo para seguir — descontado: público sai antes do gancho final"
+   "compartilhamento": "A dica (ligar no número antigo / palavra-senha) é útil para mandar à família",
+   "comentarios": "pergunta final na cartela",
+   "seguidores": "Cliffhanger + 'próximo episódio' criam motivo para seguir"
   },
-  "geral": 7.6,
+  "geral": 8.1,
   "aprovado": false,
   "minimos": {
    "gancho": 6,
@@ -796,37 +727,28 @@
   "reprovado_por": [
    "gancho"
   ],
-  "divergencias": [
-   {
-    "tema": "Duração do episódio",
-    "posicoes": {
-     "retencao": "encurtar para 40–45s",
-     "storytelling": "manter todas as etapas da história"
-    },
-    "evidencia": "tempo médio real 2.9s em vídeos de 30–44s; abandono acontece no início, não no fim",
-    "decisao": "Prioridade 1 é o gancho (onde o público sai). Ep. 2 testa 45–50s com conflito no 1º segundo; comparar tempo médio com o Ep. 1."
-   }
-  ],
+  "divergencias": [],
   "melhorias_obrigatorias": [
    {
-    "id": "T0017",
+    "id": "T0013",
     "para": "estudio_animacao",
     "problema": "Primeira fala começa tarde",
     "tarefa": "Começar a voz no primeiro quadro (cortar o respiro inicial)."
    },
    {
-    "id": "T0022",
+    "id": "T0017",
     "para": "roteirista",
     "problema": "Conflito demora a aparecer",
     "tarefa": "Reescrever a abertura: a 1ª fala já contém o pedido ou o valor ('Mãe, faz um Pix de 4.800 pra mim?')."
    },
    {
-    "id": "T0020",
+    "id": "T0016",
     "para": "roteirista",
     "problema": "Fala longa sem respiro",
     "tarefa": "Reescrever: dividir a fala no ponto de virada, inserir 1 reação da vítima entre as partes. Manter o sentido."
    }
   ],
-  "aviso": "Nota = avaliação editorial, não previsão de viralização."
+  "aviso": "Nota = avaliação editorial, não previsão de viralização.",
+  "reavaliacoes": []
  }
 ]

@@ -6,14 +6,14 @@
   "tipo": "info",
   "episodio": "ep1",
   "problema": "Pauta sugerida: Conta de WhatsApp clonada pedindo dinheiro",
-  "evidencia": "Listado pela Polícia Civil de SE entre os golpes de fim de ano (21/12/2026) | fontes: https://www.brasil247.com/tendencias/2026/12/21/golpes-de-fim-de-ano-no-pix-e-no-whatsapp-os-mais-comuns-e-como-se-proteger/ | média de 152 views nos nossos vídeos do tema",
+  "evidencia": "Listado pela Polícia Civil de SE entre os golpes de fim de ano (21/12/2026) | fontes: https://www.brasil247.com/tendencias/2026/12/21/golpes-de-fim-de-ano-no-pix-e-no-whatsapp-os-mais-comuns-e-como-se-proteger/ | sem vídeo nosso do tema ainda",
   "tarefa": "Avaliar para episódio futuro. Abordagem original: Episódio em que o próprio Benê tem a conta clonada: o detetive vira vítima",
   "prioridade": "media",
   "status": "concluida",
   "resultado": "Pauta registrada para a próxima temporada/episódio.",
   "origem": null,
-  "criado": "2026-12-26 09:09",
-  "atualizado": "2026-12-26 09:09"
+  "criado": "2026-12-26 09:23",
+  "atualizado": "2026-12-26 09:23"
  },
  {
   "id": "T0002",
@@ -22,14 +22,14 @@
   "tipo": "info",
   "episodio": "ep1",
   "problema": "Pauta sugerida: Cobrança falsa em nome do governo (CPF bloqueado)",
-  "evidencia": "Secom alerta: Receita e PGFN não cobram por aplicativo de mensagem (21/12/2026) | fontes: https://www.brasil247.com/tendencias/2026/12/21/golpes-de-fim-de-ano-no-pix-e-no-whatsapp-os-mais-comuns-e-como-se-proteger/ | média de 152 views nos nossos vídeos do tema",
+  "evidencia": "Secom alerta: Receita e PGFN não cobram por aplicativo de mensagem (21/12/2026) | fontes: https://www.brasil247.com/tendencias/2026/12/21/golpes-de-fim-de-ano-no-pix-e-no-whatsapp-os-mais-comuns-e-como-se-proteger/ | sem vídeo nosso do tema ainda",
   "tarefa": "Avaliar para episódio futuro. Abordagem original: Mensagem com 'CPF será bloqueado hoje' e contagem regressiva na tela",
   "prioridade": "media",
   "status": "concluida",
   "resultado": "Pauta registrada para a próxima temporada/episódio.",
   "origem": null,
-  "criado": "2026-12-26 09:09",
-  "atualizado": "2026-12-26 09:09"
+  "criado": "2026-12-26 09:23",
+  "atualizado": "2026-12-26 09:23"
  },
  {
   "id": "T0003",
@@ -44,43 +44,11 @@
   "status": "aberta",
   "resultado": null,
   "origem": null,
-  "criado": "2026-12-26 09:09",
-  "atualizado": "2026-12-26 09:09"
+  "criado": "2026-12-26 09:23",
+  "atualizado": "2026-12-26 09:23"
  },
  {
   "id": "T0004",
-  "de": "metricas",
-  "para": "horarios",
-  "tipo": "info",
-  "episodio": "ep1",
-  "problema": "Dados reais de horário disponíveis",
-  "evidencia": "16 vídeos TikTok com data/hora e views",
-  "tarefa": "Cruzar horário de publicação × desempenho.",
-  "prioridade": "media",
-  "status": "concluida",
-  "resultado": "Dados cruzados no relatório de horários",
-  "origem": null,
-  "criado": "2026-12-26 09:09",
-  "atualizado": "2026-12-26 09:09"
- },
- {
-  "id": "T0005",
-  "de": "metricas",
-  "para": "estrategia",
-  "tipo": "tarefa",
-  "episodio": "ep1",
-  "problema": "Retenção real muito baixa",
-  "evidencia": "tempo médio 2.9s; fração assistida 0.077",
-  "tarefa": "Tratar gancho e duração como prioridade da temporada.",
-  "prioridade": "critica",
-  "status": "concluida",
-  "resultado": "Considerado na priorização e nas notas",
-  "origem": null,
-  "criado": "2026-12-26 09:09",
-  "atualizado": "2026-12-26 09:09"
- },
- {
-  "id": "T0006",
   "de": "retencao",
   "para": "edicao",
   "tipo": "tarefa",
@@ -90,13 +58,13 @@
   "tarefa": "Começar a voz no primeiro quadro (cortar o respiro inicial).",
   "prioridade": "alta",
   "status": "em_andamento",
-  "resultado": "Incluído nas recomendações e encaminhado ao estúdio como T0017",
+  "resultado": "Incluído nas recomendações e encaminhado ao estúdio como T0013",
   "origem": null,
-  "criado": "2026-12-26 09:09",
-  "atualizado": "2026-12-26 09:09"
+  "criado": "2026-12-26 09:23",
+  "atualizado": "2026-12-26 09:23"
  },
  {
-  "id": "T0007",
+  "id": "T0005",
   "de": "retencao",
   "para": "storytelling",
   "tipo": "tarefa",
@@ -106,45 +74,13 @@
   "tarefa": "Quebrar em duas falas com reação/corte no meio ou enxugar para <6s.",
   "prioridade": "alta",
   "status": "em_andamento",
-  "resultado": "Encaminhado ao roteirista como T0020",
+  "resultado": "Encaminhado ao roteirista como T0016",
   "origem": null,
-  "criado": "2026-12-26 09:09",
-  "atualizado": "2026-12-26 09:09"
+  "criado": "2026-12-26 09:23",
+  "atualizado": "2026-12-26 09:23"
  },
  {
-  "id": "T0008",
-  "de": "retencao",
-  "para": "estrategia",
-  "tipo": "tarefa",
-  "episodio": "ep1",
-  "problema": "Abandono real nos primeiros segundos",
-  "evidencia": "tempo médio assistido no TikTok: 2.9s em vídeos de ~38s (14 vídeos)",
-  "tarefa": "Priorizar o gancho dos 3 primeiros segundos acima de qualquer outra melhoria.",
-  "prioridade": "critica",
-  "status": "concluida",
-  "resultado": "Considerado na priorização e nas notas",
-  "origem": null,
-  "criado": "2026-12-26 09:09",
-  "atualizado": "2026-12-26 09:09"
- },
- {
-  "id": "T0009",
-  "de": "retencao",
-  "para": "storytelling",
-  "tipo": "tarefa",
-  "episodio": "ep1",
-  "problema": "Episódio longo para a retenção atual",
-  "evidencia": "Ep. dura 65s; nosso público assiste em média 2.9s",
-  "tarefa": "Testar versão de 40–45s mantendo conflito, lição e cliffhanger.",
-  "prioridade": "alta",
-  "status": "em_andamento",
-  "resultado": "Encaminhado ao roteirista como T0021",
-  "origem": null,
-  "criado": "2026-12-26 09:09",
-  "atualizado": "2026-12-26 09:09"
- },
- {
-  "id": "T0010",
+  "id": "T0006",
   "de": "psicologo",
   "para": "storytelling",
   "tipo": "tarefa",
@@ -154,13 +90,13 @@
   "tarefa": "Definir intenção/emoção (o golpista precisa soar convincente e com pressa).",
   "prioridade": "media",
   "status": "em_andamento",
-  "resultado": "Encaminhado ao roteirista como T0023",
+  "resultado": "Encaminhado ao roteirista como T0018",
   "origem": null,
-  "criado": "2026-12-26 09:09",
-  "atualizado": "2026-12-26 09:09"
+  "criado": "2026-12-26 09:23",
+  "atualizado": "2026-12-26 09:23"
  },
  {
-  "id": "T0011",
+  "id": "T0007",
   "de": "psicologo",
   "para": "edicao",
   "tipo": "tarefa",
@@ -170,13 +106,13 @@
   "tarefa": "Dar mais tempo na tela ou destacar a frase na legenda.",
   "prioridade": "baixa",
   "status": "em_andamento",
-  "resultado": "Incluído nas recomendações e encaminhado ao estúdio como T0019",
+  "resultado": "Incluído nas recomendações e encaminhado ao estúdio como T0015",
   "origem": null,
-  "criado": "2026-12-26 09:09",
-  "atualizado": "2026-12-26 09:09"
+  "criado": "2026-12-26 09:23",
+  "atualizado": "2026-12-26 09:23"
  },
  {
-  "id": "T0012",
+  "id": "T0008",
   "de": "viralizacao",
   "para": "storytelling",
   "tipo": "tarefa",
@@ -186,13 +122,13 @@
   "tarefa": "Trazer o pedido de dinheiro (ou o valor) para os 3 primeiros segundos.",
   "prioridade": "alta",
   "status": "em_andamento",
-  "resultado": "Encaminhado ao roteirista como T0022",
+  "resultado": "Encaminhado ao roteirista como T0017",
   "origem": null,
-  "criado": "2026-12-26 09:09",
-  "atualizado": "2026-12-26 09:09"
+  "criado": "2026-12-26 09:23",
+  "atualizado": "2026-12-26 09:23"
  },
  {
-  "id": "T0013",
+  "id": "T0009",
   "de": "viralizacao",
   "para": "edicao",
   "tipo": "tarefa",
@@ -202,13 +138,13 @@
   "tarefa": "Destacar na legenda as palavras PIX, valor em R$ e GOLPE quando aparecem.",
   "prioridade": "media",
   "status": "em_andamento",
-  "resultado": "Incluído nas recomendações e encaminhado ao estúdio como T0018",
+  "resultado": "Incluído nas recomendações e encaminhado ao estúdio como T0014",
   "origem": null,
-  "criado": "2026-12-26 09:09",
-  "atualizado": "2026-12-26 09:09"
+  "criado": "2026-12-26 09:23",
+  "atualizado": "2026-12-26 09:23"
  },
  {
-  "id": "T0014",
+  "id": "T0010",
   "de": "storytelling",
   "para": "roteirista",
   "tipo": "tarefa",
@@ -220,11 +156,11 @@
   "status": "aberta",
   "resultado": null,
   "origem": null,
-  "criado": "2026-12-26 09:09",
-  "atualizado": "2026-12-26 09:09"
+  "criado": "2026-12-26 09:23",
+  "atualizado": "2026-12-26 09:23"
  },
  {
-  "id": "T0015",
+  "id": "T0011",
   "de": "animacao",
   "para": "estudio_animacao",
   "tipo": "tarefa",
@@ -236,11 +172,11 @@
   "status": "aberta",
   "resultado": null,
   "origem": null,
-  "criado": "2026-12-26 09:09",
-  "atualizado": "2026-12-26 09:09"
+  "criado": "2026-12-26 09:23",
+  "atualizado": "2026-12-26 09:23"
  },
  {
-  "id": "T0016",
+  "id": "T0012",
   "de": "edicao",
   "para": "estudio_animacao",
   "tipo": "tarefa",
@@ -252,11 +188,11 @@
   "status": "aberta",
   "resultado": null,
   "origem": null,
-  "criado": "2026-12-26 09:09",
-  "atualizado": "2026-12-26 09:09"
+  "criado": "2026-12-26 09:23",
+  "atualizado": "2026-12-26 09:23"
  },
  {
-  "id": "T0017",
+  "id": "T0013",
   "de": "edicao",
   "para": "estudio_animacao",
   "tipo": "tarefa",
@@ -267,12 +203,12 @@
   "prioridade": "alta",
   "status": "aberta",
   "resultado": null,
-  "origem": "T0006",
-  "criado": "2026-12-26 09:09",
-  "atualizado": "2026-12-26 09:09"
+  "origem": "T0004",
+  "criado": "2026-12-26 09:23",
+  "atualizado": "2026-12-26 09:23"
  },
  {
-  "id": "T0018",
+  "id": "T0014",
   "de": "edicao",
   "para": "estudio_animacao",
   "tipo": "tarefa",
@@ -283,12 +219,12 @@
   "prioridade": "media",
   "status": "aberta",
   "resultado": null,
-  "origem": "T0013",
-  "criado": "2026-12-26 09:09",
-  "atualizado": "2026-12-26 09:09"
+  "origem": "T0009",
+  "criado": "2026-12-26 09:23",
+  "atualizado": "2026-12-26 09:23"
  },
  {
-  "id": "T0019",
+  "id": "T0015",
   "de": "edicao",
   "para": "estudio_animacao",
   "tipo": "tarefa",
@@ -299,12 +235,12 @@
   "prioridade": "baixa",
   "status": "aberta",
   "resultado": null,
-  "origem": "T0011",
-  "criado": "2026-12-26 09:09",
-  "atualizado": "2026-12-26 09:09"
+  "origem": "T0007",
+  "criado": "2026-12-26 09:23",
+  "atualizado": "2026-12-26 09:23"
  },
  {
-  "id": "T0020",
+  "id": "T0016",
   "de": "storytelling",
   "para": "roteirista",
   "tipo": "tarefa",
@@ -315,28 +251,12 @@
   "prioridade": "alta",
   "status": "aberta",
   "resultado": null,
-  "origem": "T0007",
-  "criado": "2026-12-26 09:09",
-  "atualizado": "2026-12-26 09:09"
+  "origem": "T0005",
+  "criado": "2026-12-26 09:23",
+  "atualizado": "2026-12-26 09:23"
  },
  {
-  "id": "T0021",
-  "de": "storytelling",
-  "para": "roteirista",
-  "tipo": "tarefa",
-  "episodio": "ep1",
-  "problema": "Episódio longo para a retenção atual",
-  "evidencia": "Ep. dura 65s; nosso público assiste em média 2.9s",
-  "tarefa": "Fazer corte de 45s: manter golpe (0–15s), detetive + lição (15–35s), revelação + gancho (35–45s). Cortar repetições.",
-  "prioridade": "alta",
-  "status": "aberta",
-  "resultado": null,
-  "origem": "T0009",
-  "criado": "2026-12-26 09:09",
-  "atualizado": "2026-12-26 09:09"
- },
- {
-  "id": "T0022",
+  "id": "T0017",
   "de": "storytelling",
   "para": "roteirista",
   "tipo": "tarefa",
@@ -347,12 +267,12 @@
   "prioridade": "alta",
   "status": "aberta",
   "resultado": null,
-  "origem": "T0012",
-  "criado": "2026-12-26 09:09",
-  "atualizado": "2026-12-26 09:09"
+  "origem": "T0008",
+  "criado": "2026-12-26 09:23",
+  "atualizado": "2026-12-26 09:23"
  },
  {
-  "id": "T0023",
+  "id": "T0018",
   "de": "storytelling",
   "para": "roteirista",
   "tipo": "tarefa",
@@ -363,8 +283,8 @@
   "prioridade": "media",
   "status": "aberta",
   "resultado": null,
-  "origem": "T0010",
-  "criado": "2026-12-26 09:09",
-  "atualizado": "2026-12-26 09:09"
+  "origem": "T0006",
+  "criado": "2026-12-26 09:23",
+  "atualizado": "2026-12-26 09:23"
  }
 ]
