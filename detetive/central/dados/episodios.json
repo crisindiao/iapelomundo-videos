@@ -50,5 +50,109 @@
   },
   "analisado": "2026-12-26 09:23",
   "versao": 1
+ },
+ {
+  "ep": "ep2",
+  "titulo": "Episódio 2 · A ligação do banco",
+  "duracao": 48.4,
+  "personagens": [
+   "bene",
+   "golp",
+   "lia"
+  ],
+  "gancho": "Lia? Central do Banco Aurora. Saíram três mil reais da sua conta agora.",
+  "roteiro": [
+   "golp: Lia? Central do Banco Aurora. Saíram três mil reais da sua conta agora.",
+   "lia: Três mil? Eu não comprei nada!",
+   "golp: Calma, eu resolvo. Vou mandar seu saldo pra uma conta segura.",
+   "golp: Só me fala o código que chegou por SMS.",
+   "lia: É o número do banco mesmo...",
+   "bene: Desliga. Agora.",
+   "lia: Mas aparece o número do banco!",
+   "bene: Esse número dá pra falsificar.",
+   "bene: Banco nunca pede código, senha nem transferência.",
+   "bene: Ligaram assim? Desliga e liga você, no número atrás do cartão.",
+   "lia: Nenhuma compra. A conta tá normal.",
+   "bene: Ele sabia seu nome e seu banco.",
+   "lia: E sabia que eu trabalho aqui com o senhor.",
+   "bene: Igual ao apelido da sua avó. Alguém tá entregando a gente.",
+   "bene: No próximo episódio: a loja que sumiu."
+  ],
+  "tema": "falsa central do banco",
+  "estilo_edicao": "14 planos, -15.4 LUFS",
+  "publicado": "2026-12-27 19:00",
+  "plataformas": [
+   "tiktok",
+   "youtube"
+  ],
+  "nota": 8.4,
+  "notas": {
+   "gancho": 10,
+   "retencao": 7.0,
+   "storytelling": 8.5,
+   "emocao": 9.0,
+   "clareza": 8.5,
+   "originalidade": 8.0,
+   "animacao": 6.8,
+   "visual": 8.0,
+   "edicao": 7.8,
+   "compartilhamento": 9.0,
+   "comentarios": 9,
+   "seguidores": 9
+  },
+  "analisado": "2026-12-26 09:40",
+  "versao": 1
+ },
+ {
+  "ep": "ep2",
+  "titulo": "Episódio 2 · A ligação do banco",
+  "duracao": 48.4,
+  "personagens": [
+   "bene",
+   "golp",
+   "lia"
+  ],
+  "gancho": "Lia? Central do Banco Aurora. Saíram três mil reais da sua conta agora.",
+  "roteiro": [
+   "golp: Lia? Central do Banco Aurora. Saíram três mil reais da sua conta agora.",
+   "lia: Três mil? Eu não comprei nada!",
+   "golp: Calma, eu resolvo. Vou mandar seu saldo pra uma conta segura.",
+   "golp: Só me fala o código que chegou por SMS.",
+   "lia: É o número do banco mesmo...",
+   "bene: Desliga. Agora.",
+   "lia: Mas aparece o número do banco!",
+   "bene: Esse número dá pra falsificar.",
+   "bene: Banco nunca pede código, senha nem transferência.",
+   "bene: Ligaram assim? Desliga e liga você, no número atrás do cartão.",
+   "lia: Nenhuma compra. A conta tá normal.",
+   "bene: Ele sabia seu nome e seu banco.",
+   "lia: E sabia que eu trabalho aqui com o senhor.",
+   "bene: Igual ao apelido da sua avó. Alguém tá entregando a gente.",
+   "bene: No próximo episódio: a loja que sumiu."
+  ],
+  "tema": "falsa central do banco",
+  "estilo_edicao": "14 planos, -14.2 LUFS",
+  "publicado": null,
+  "plataformas": [
+   "tiktok",
+   "youtube"
+  ],
+  "nota": 8.4,
+  "notas": {
+   "gancho": 10,
+   "retencao": 7.0,
+   "storytelling": 8.5,
+   "emocao": 9.0,
+   "clareza": 8.5,
+   "originalidade": 8.0,
+   "animacao": 6.8,
+   "visual": 8.0,
+   "edicao": 8.4,
+   "compartilhamento": 9.0,
+   "comentarios": 9,
+   "seguidores": 9
+  },
+  "analisado": "2026-12-26 09:40",
+  "versao": 2
  }
 ]

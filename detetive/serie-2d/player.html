@@ -15,10 +15,13 @@ import * as OV from './lib/overlay2d.js';
 const C = document.getElementById('c'), X = C.getContext('2d'); usar(X); const W = 1080, H = 1920;
 const LEVE = !window.RENDER; if (LEVE) { C.width = 540; C.height = 960; }  // celular: metade da resolução
 const q = new URLSearchParams(location.search), EP = await (await fetch(q.get('ep') || 'episodios/ep1.json')).json();
+if (EP.nomes) for (const k in EP.nomes) OV.NOME[k] = [EP.nomes[k], (OV.NOME[k] || [0, '#ffffff'])[1]];
 const F = EP.falas; let GRAO = null, OFF = null;
 // objetos de cena seguros nas mãos
 const OBJ = {
   celular: c => { c.save(); c.translate(-6, 70); c.rotate(-0.08); c.beginPath(); c.roundRect(-52, -95, 104, 190, 20); c.fillStyle = '#f3a6c4'; c.fill(); c.strokeStyle = '#a05070'; c.lineWidth = 4; c.stroke(); c.beginPath(); c.roundRect(-42, -85, 84, 170, 14); c.fillStyle = '#0b141a'; c.fill();
+    const g = c.createLinearGradient(0, -85, 0, 85); g.addColorStop(0, 'rgba(150,210,255,0.55)'); g.addColorStop(1, 'rgba(60,120,200,0.25)'); c.fillStyle = g; c.fill(); c.restore(); },
+  celularAmarelo: c => { c.save(); c.translate(-6, 70); c.rotate(-0.08); c.beginPath(); c.roundRect(-52, -95, 104, 190, 20); c.fillStyle = '#f2c230'; c.fill(); c.strokeStyle = '#a8801a'; c.lineWidth = 4; c.stroke(); c.beginPath(); c.roundRect(-42, -85, 84, 170, 14); c.fillStyle = '#0b141a'; c.fill();
     const g = c.createLinearGradient(0, -85, 0, 85); g.addColorStop(0, 'rgba(150,210,255,0.55)'); g.addColorStop(1, 'rgba(60,120,200,0.25)'); c.fillStyle = g; c.fill(); c.restore(); },
   lupa: c => { c.save(); c.translate(-10, 60); c.rotate(0.3); c.lineCap = 'round'; c.strokeStyle = '#3a2312'; c.lineWidth = 22; c.beginPath(); c.moveTo(0, 0); c.lineTo(0, 90); c.stroke();
     c.beginPath(); c.arc(0, -70, 62, 0, 7); c.fillStyle = 'rgba(200,235,255,0.25)'; c.fill(); c.strokeStyle = '#c9a227'; c.lineWidth = 14; c.stroke(); c.beginPath(); c.arc(-14, -86, 26, 3.4, 4.6); c.strokeStyle = 'rgba(255,255,255,0.8)'; c.lineWidth = 6; c.stroke(); c.restore(); },

@@ -1,0 +1,17 @@
+{"ep": "ep2", "inicio": 0.15, "falas": [
+ {"quem": "golp", "txt": "Lia? Central do Banco Aurora. Saíram três mil reais da sua conta agora.", "telefone": true, "pausa": 0.25, "intencao": "alerta", "emocao": "seria", "enfase": ["três", "mil"]},
+ {"quem": "lia", "txt": "Três mil? Eu não comprei nada!", "pausa": 0.3, "intencao": "desabafa", "emocao": "medo", "enfase": ["nada"]},
+ {"quem": "golp", "txt": "Calma, eu resolvo. Vou mandar seu saldo pra uma conta segura.", "telefone": true, "pausa": 0.2, "intencao": "explica", "emocao": "seria", "enfase": ["conta", "segura"]},
+ {"quem": "golp", "txt": "Só me fala o código que chegou por SMS.", "telefone": true, "pausa": 0.5, "intencao": "pede", "emocao": "seria", "enfase": ["código"]},
+ {"quem": "lia", "txt": "É o número do banco mesmo...", "pausa": 0.25, "intencao": "pergunta", "emocao": "preocupacao"},
+ {"quem": "bene", "txt": "Desliga. Agora.", "pausa": 0.35, "intencao": "alerta", "emocao": "decidida", "alvo": "lia", "enfase": ["Desliga"]},
+ {"quem": "lia", "txt": "Mas aparece o número do banco!", "pausa": 0.3, "intencao": "pergunta", "emocao": "surpresa", "alvo": "bene", "enfase": ["banco"]},
+ {"quem": "bene", "txt": "Esse número dá pra falsificar.", "pausa": 0.25, "intencao": "explica", "emocao": "seria", "alvo": "lia", "enfase": ["falsificar"]},
+ {"quem": "bene", "txt": "Banco nunca pede código, senha nem transferência.", "pausa": 0.4, "intencao": "conta", "emocao": "decidida", "enfase": ["nunca", "código", "senha", "transferência"]},
+ {"quem": "bene", "txt": "Ligaram assim? Desliga e liga você, no número atrás do cartão.", "pausa": 0.6, "intencao": "alerta", "emocao": "decidida", "enfase": ["Desliga", "cartão"]},
+ {"quem": "lia", "txt": "Nenhuma compra. A conta tá normal.", "pausa": 0.35, "intencao": "desabafa", "emocao": "alegria", "alvo": "bene"},
+ {"quem": "bene", "txt": "Ele sabia seu nome e seu banco.", "pausa": 0.3, "intencao": "pergunta", "emocao": "desconfianca", "alvo": "lia", "enfase": ["nome", "banco"]},
+ {"quem": "lia", "txt": "E sabia que eu trabalho aqui com o senhor.", "pausa": 0.35, "intencao": "revela", "emocao": "medo", "alvo": "bene", "enfase": ["aqui"]},
+ {"quem": "bene", "txt": "Igual ao apelido da sua avó. Alguém tá entregando a gente.", "pausa": 0.9, "intencao": "revela", "emocao": "desconfianca", "enfase": ["entregando"]},
+ {"quem": "bene", "txt": "No próximo episódio: a loja que sumiu.", "pausa": 0.2, "intencao": "narra"}
+]}
