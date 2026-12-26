@@ -45,7 +45,7 @@ Emoções: `neutra, alegria, carinho, tristeza, medo, surpresa, desconfianca, ra
 
 ## Desempenho (medido)
 - Render 1080x1920: cerca de 60–110 ms por quadro; episódio de 65 s fica pronto em ~3 min.
-- Celular (emulação Pixel 7, CPU 4x mais lenta, sem placa de vídeo): ~15 quadros por segundo no modo leve. Num celular real o canvas usa a placa de vídeo, então deve ser mais rápido, mas isso não foi medido num aparelho de verdade.
+- Celular (emulação Pixel 7, CPU 4x mais lenta, sem placa de vídeo): ~10 quadros por segundo no modo leve (v2; era ~15 na v1). Num celular real o canvas usa a placa de vídeo, então deve ser mais rápido, mas isso não foi medido num aparelho de verdade.
 
 ## Limitações
 - Os personagens ficam sempre de frente (giro leve de cabeça); não há vista de perfil nem caminhada de lado.
