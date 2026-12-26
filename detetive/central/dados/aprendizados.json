@@ -1,0 +1,32 @@
+[
+ {
+  "tipo": "fato",
+  "texto": "TikTok: tempo médio assistido 2.9s; os vídeos têm 30–44s (fato, 14 vídeos).",
+  "episodio": "ep1",
+  "quando": "2026-12-26 09:09"
+ },
+ {
+  "tipo": "fato",
+  "texto": "92% das views vêm do Para Você: o algoritmo entrega, o público sai cedo (fato).",
+  "episodio": "ep1",
+  "quando": "2026-12-26 09:09"
+ },
+ {
+  "tipo": "fato",
+  "texto": "Total de 1 compartilhamentos e 1 comentários no período (fato).",
+  "episodio": "ep1",
+  "quando": "2026-12-26 09:09"
+ },
+ {
+  "tipo": "correlação",
+  "texto": "Vídeos com gancho de data/valor imediato (gasolina, salário mínimo) tiveram mais views (correlação, amostra pequena).",
+  "episodio": "ep1",
+  "quando": "2026-12-26 09:09"
+ },
+ {
+  "tipo": "hipótese",
+  "texto": "Abrir com o conflito no 1º segundo deve subir o tempo médio (hipótese a testar no Ep. 2).",
+  "episodio": "ep1",
+  "quando": "2026-12-26 09:09"
+ }
+]

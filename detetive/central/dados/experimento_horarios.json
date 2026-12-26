@@ -1,0 +1,40 @@
+{
+ "nome": "Teste de horários — 2 semanas (episódios da T1)",
+ "inicio": "2026-12-27",
+ "regra": "1 episódio/dia, mesmo horário nas 2 plataformas por dia; comparar views 24h/48h/7d, tempo médio e seguidores; só concluir com ≥3 vídeos por faixa",
+ "plano": [
+  {
+   "dia": "Domingo 27/12",
+   "hora": "19:00"
+  },
+  {
+   "dia": "Segunda 28/12",
+   "hora": "12:00"
+  },
+  {
+   "dia": "Terça 29/12",
+   "hora": "19:00"
+  },
+  {
+   "dia": "Quarta 30/12",
+   "hora": "18:00"
+  },
+  {
+   "dia": "Quinta 31/12",
+   "hora": "10:00"
+  },
+  {
+   "dia": "Sexta 01/01",
+   "hora": "18:00"
+  },
+  {
+   "dia": "Sábado 02/01",
+   "hora": "11:00"
+  },
+  {
+   "dia": "Domingo 03/01",
+   "hora": "10:00"
+  }
+ ],
+ "obs": "Hipóteses de teste, não recomendações comprovadas. Feriados (31/12 e 01/01) distorcem o resultado e serão marcados."
+}

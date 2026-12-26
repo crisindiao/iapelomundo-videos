@@ -1,0 +1,54 @@
+[
+ {
+  "assunto": "Golpe do falso parente / número novo",
+  "tema": "golpes",
+  "data_pesquisa": "2026-12-26",
+  "por_que": "Citado como golpe mais comum de fim de ano pela Polícia Civil de SE (matéria de 21/12/2026)",
+  "publico": "Mães, avós e famílias com idosos no WhatsApp",
+  "concorrencia": "alta (tema muito explorado)",
+  "potencial": 6,
+  "abordagem": "Já é o Ep. 1; continuar o mistério de quem vazou o apelido",
+  "fontes": [
+   "https://www.brasil247.com/tendencias/2026/12/21/golpes-de-fim-de-ano-no-pix-e-no-whatsapp-os-mais-comuns-e-como-se-proteger/"
+  ]
+ },
+ {
+  "assunto": "Conta de WhatsApp clonada pedindo dinheiro",
+  "tema": "golpes",
+  "data_pesquisa": "2026-12-26",
+  "por_que": "Listado pela Polícia Civil de SE entre os golpes de fim de ano (21/12/2026)",
+  "publico": "Qualquer usuário de WhatsApp",
+  "concorrencia": "média",
+  "potencial": 8,
+  "abordagem": "Episódio em que o próprio Benê tem a conta clonada: o detetive vira vítima",
+  "fontes": [
+   "https://www.brasil247.com/tendencias/2026/12/21/golpes-de-fim-de-ano-no-pix-e-no-whatsapp-os-mais-comuns-e-como-se-proteger/"
+  ]
+ },
+ {
+  "assunto": "Cobrança falsa em nome do governo (CPF bloqueado)",
+  "tema": "golpes",
+  "data_pesquisa": "2026-12-26",
+  "por_que": "Secom alerta: Receita e PGFN não cobram por aplicativo de mensagem (21/12/2026)",
+  "publico": "Trabalhadores, MEIs e aposentados",
+  "concorrencia": "média",
+  "potencial": 7,
+  "abordagem": "Mensagem com 'CPF será bloqueado hoje' e contagem regressiva na tela",
+  "fontes": [
+   "https://www.brasil247.com/tendencias/2026/12/21/golpes-de-fim-de-ano-no-pix-e-no-whatsapp-os-mais-comuns-e-como-se-proteger/"
+  ]
+ },
+ {
+  "assunto": "Anúncio ou perfil falso em redes sociais",
+  "tema": "golpes",
+  "data_pesquisa": "2026-12-26",
+  "por_que": "Senado Verifica citado na matéria de 21/12/2026",
+  "publico": "Compradores online",
+  "concorrencia": "alta",
+  "potencial": 6,
+  "abordagem": "Loja 'Conecta Já' (já no universo da série) com perfil verificado falso",
+  "fontes": [
+   "https://www.brasil247.com/tendencias/2026/12/21/golpes-de-fim-de-ano-no-pix-e-no-whatsapp-os-mais-comuns-e-como-se-proteger/"
+  ]
+ }
+]

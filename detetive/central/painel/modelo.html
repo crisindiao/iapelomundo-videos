@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Central de inteligência · O Maestro dos Golpes</title>
+<meta name="claude:search" content="Painel de controle da central de agentes da série O Maestro dos Golpes. Mostra a análise segundo a segundo de cada episódio, notas, tarefas trocadas entre agentes, métricas reais do TikTok e YouTube, horários de publicação e tendências. Parece um painel de redação com linha do tempo do vídeo e quadro de tarefas.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#f3eff8,#1b1027);--card:light-dark(#fff,#261836);--ink:light-dark(#241433,#f3eef9);--mut:light-dark(#6b5d7a,#b6a8c6);--line:light-dark(#e0d8ea,#3a2a4c);--coral:#ff6b57;--hi:#e8ff59;--hiInk:#241433;--ok:light-dark(#1d7a52,#5fd39b);--bad:light-dark(#c6331f,#ff8a78)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Poppins,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Anton,Impact,sans-serif;font-weight:400;line-height:1.05;letter-spacing:.01em;margin:0 0 .4em}
+h1{font-size:clamp(32px,5.4vw,52px)}h2{font-size:clamp(26px,3.4vw,36px);margin-top:1.2em}h3{font-size:21px}
+pre,.scroll{overflow-x:auto}code{overflow-wrap:anywhere}html{scroll-padding-top:72px}
+a{color:inherit}
+.wrap{max-width:1240px;margin:0 auto;padding:0 18px}
+header.top{background:#241433;color:#f3eef9;padding:26px 0 30px}
+.marca{display:flex;gap:10px;align-items:baseline;flex-wrap:wrap;font-size:14px;color:#cdbfe0}
+.marca b{font-family:Anton,sans-serif;font-weight:400;font-size:22px;color:#fff;letter-spacing:.02em}
+.marca b span{color:var(--hi)}
+.hero{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:28px;align-items:end;margin-top:16px}
+.hero p{color:#d9cdea;max-width:62ch;margin:.2em 0 0}
+.kpis{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.kpi{background:#33204a;border-radius:14px;padding:12px 14px}
+.kpi .v{font-family:Anton,sans-serif;font-size:34px;line-height:1}
+.kpi .l{font-size:13px;color:#cdbfe0}
+.kpi.alerta .v{color:var(--hi)}
+.linha{margin-top:22px;background:#2e1c42;border-radius:16px;padding:16px}
+.linha .tit{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;font-size:13px;color:#cdbfe0;margin-bottom:8px}
+.trilha{position:relative;height:54px;border-radius:8px;overflow:hidden;background:#1b1027}
+.seg{position:absolute;top:0;bottom:22px;border-right:2px solid #1b1027;background:#5b3f7c}
+.seg.al{background:var(--coral)}
+.seg span{position:absolute;left:4px;top:4px;font-size:11px;color:#fff;white-space:nowrap;overflow:hidden;max-width:calc(100% - 6px)}
+.fala{position:absolute;bottom:4px;height:12px;background:var(--hi);border-radius:3px;opacity:.85}
+.sai{position:absolute;top:0;bottom:0;border-left:3px solid var(--hi)}
+.sai i{position:absolute;left:6px;bottom:20px;font-style:normal;font-size:12px;font-weight:700;color:var(--hi);white-space:nowrap}
+.leg{display:flex;gap:14px;flex-wrap:wrap;font-size:12px;color:#cdbfe0;margin-top:8px}
+.leg span::before{content:"";display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:5px;vertical-align:-1px;background:var(--c)}
+nav.abas{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+nav.abas .wrap{display:flex;gap:4px;overflow-x:auto;padding-block:8px}
+nav.abas a{flex:none;text-decoration:none;padding:10px 14px;border-radius:999px;font-weight:600;font-size:14px;min-height:44px;display:flex;align-items:center}
+nav.abas a[aria-current=page]{background:var(--coral);color:#241433}
+main section{display:none;padding:10px 0 50px}main section.on{display:block}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:14px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px}
+.card p{margin:.3em 0}
+.mut{color:var(--mut);font-size:14px}
+.barra{display:grid;grid-template-columns:9.5em minmax(0,1fr) 2.6em;gap:8px;align-items:center;font-size:14px;margin:6px 0}
+.barra .b{height:12px;background:var(--line);border-radius:6px;overflow:hidden}
+.barra .b i{display:block;height:100%;background:var(--ink);border-radius:6px}
+.barra.baixo .b i{background:var(--coral)}
+.barra .n{font-weight:700;text-align:end}
+.selo{display:inline-block;padding:3px 10px;border-radius:999px;font-size:13px;font-weight:700}
+.selo.ok{background:var(--ok);color:#fff}.selo.no{background:var(--coral);color:#241433}
+table{border-collapse:collapse;width:100%;font-size:14px}
+th,td{text-align:start;padding:8px 8px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:13px;color:var(--mut);font-weight:600}
+.st{font-size:12px;font-weight:700;padding:2px 8px;border-radius:999px;white-space:nowrap;background:var(--line)}
+.st.aberta{background:var(--coral);color:#241433}.st.concluida{background:var(--ok);color:#fff}.st.em_andamento{background:var(--hi);color:var(--hiInk)}
+.filtros{display:flex;gap:8px;flex-wrap:wrap;margin:8px 0 12px}
+select,input,button,textarea{font:inherit;font-size:16px;min-height:44px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--ink);padding:8px 12px}
+button{background:#241433;color:#fff;border:0;font-weight:600;cursor:pointer}
+:focus-visible{outline:3px solid var(--coral);outline-offset:2px}
+ol.rel{padding-left:1.3em}ol.rel li{margin:.55em 0}ol.rel b{display:block}
+.mapa{display:grid;grid-template-columns:5.4em repeat(7,minmax(0,1fr));gap:3px;font-size:12px}.mapa>div:nth-child(8n+1){text-align:start;font-size:11px}
+.mapa div{padding:6px 2px;text-align:center;border-radius:6px}
+.form{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,180px),1fr));gap:10px}
+.form label{display:grid;gap:4px;font-size:13px;color:var(--mut)}
+footer{padding:24px 0 40px;font-size:13px;color:var(--mut)}
+@media(max-width:820px){.hero{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--mut)}.stack td:empty{display:none}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+<header class="top"><div class="wrap">
+ <div class="marca"><b>DETETIVE <span>DA GRANA</span></b> Central de inteligência · Temporada 1 · O Maestro dos Golpes</div>
+ <div class="hero">
+  <div><h1 id="manchete">Carregando…</h1><p id="sub"></p></div>
+  <div class="kpis" id="kpis"></div>
+ </div>
+ <div class="linha"><div class="tit"><span id="trilhaTit">Linha do tempo do episódio</span><span>cada bloco é um plano · coral = alerta do Auditor de Retenção</span></div>
+  <div class="trilha" id="trilha"></div>
+  <div class="leg"><span style="--c:#5b3f7c">plano</span><span style="--c:#ff6b57">plano com alerta</span><span style="--c:#e8ff59">fala</span><span style="--c:transparent;border-left:3px solid #e8ff59;padding-left:4px">tempo médio que o público assiste (dado real)</span></div>
+ </div>
+</div></header>
+<nav class="abas"><div class="wrap" id="abas"></div></nav>
+<main class="wrap">
+ <section id="visao"></section>
+ <section id="video"></section>
+ <section id="agentes"></section>
+ <section id="tarefas"></section>
+ <section id="horarios"></section>
+ <section id="tendencias"></section>
+ <section id="historico"></section>
+ <section id="metricas"></section>
+</main>
+<footer class="wrap" id="rodape"></footer>
+<script>
+{
+const D=/*DADOS*/null;
+const E=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const $=i=>document.getElementById(i);
+const num=(v,d=1)=>Number(v).toLocaleString('pt-BR',{maximumFractionDigits:d});
+const NOMES={gancho:'Gancho inicial',retencao:'Retenção potencial',storytelling:'Storytelling',emocao:'Emoção',clareza:'Clareza',originalidade:'Originalidade',animacao:'Animação',visual:'Qualidade visual',edicao:'Edição',compartilhamento:'Compartilhamento',comentarios:'Comentários',seguidores:'Seguidores'};
+const est=D.estrategia||{},F=D.fatos||{},ret=D.retencao||{};
+const tk=(D.metricas&&D.metricas.plataformas&&D.metricas.plataformas.tiktok)||{};
+const abertas=D.tarefas.filter(t=>t.status==='aberta'||t.status==='em_andamento');
+const ABAS=[['visao','Visão geral'],['video','Análise do vídeo'],['agentes','Agentes'],['tarefas','Tarefas'],['horarios','Horários'],['tendencias','Tendências'],['historico','Histórico'],['metricas','Inserir métricas']];
+$('abas').innerHTML=ABAS.map(([k,n])=>`<a href="#${k}" data-k="${k}">${n}</a>`).join('');
+
+/* topo */
+const reprov=(est.reprovado_por||[]).map(k=>NOMES[k]).join(', ');
+$('manchete').textContent=est.geral!=null?(est.aprovado?`${D.ep.toUpperCase()} aprovado com nota ${num(est.geral)}`:`${D.ep.replace('ep','Ep. ')} reprovado no ${reprov.toLowerCase()}: o público sai em ${num(tk.tempo_medio_assistido)} s`):'Nenhum episódio analisado';
+$('sub').textContent=`${F.titulo||''} · nota geral ${num(est.geral)} · O vídeo dura ${num(F.duracao,0)} s, mas nos nossos vídeos do TikTok o público assiste em média ${num(tk.tempo_medio_assistido)} s. A prioridade da equipe é o gancho dos 3 primeiros segundos.`;
+const kp=[[num(est.geral),'nota geral (0–10)',!est.aprovado],[num(tk.tempo_medio_assistido)+' s','tempo médio assistido no TikTok (real)',true],[(tk.videos||0)+(D.episodios.length?' + '+new Set(D.episodios.map(e=>e.ep)).size:''),'vídeos com métricas + episódios analisados'],[abertas.length,'tarefas abertas entre agentes']];
+$('kpis').innerHTML=kp.map(([v,l,a])=>`<div class="kpi ${a?'alerta':''}"><div class="v">${E(v)}</div><div class="l">${E(l)}</div></div>`).join('');
+/* trilha */
+if(F.duracao){
+ const dur=F.duracao,pl=[...(F.planos||[]),dur],iv=ret.intervalos||[];
+ let h='';
+ for(let i=0;i<pl.length-1;i++){const a=pl[i],b=pl[i+1];const it=iv.find(x=>Math.abs(toS(x.de)-Math.floor(a))<=1&&x.alerta);
+  h+=`<div class="seg ${it?'al':''}" style="left:${a/dur*100}%;width:${(b-a)/dur*100}%" title="${E(it?it.alerta.join(', '):'')}"><span>${Math.floor(a)}s</span></div>`}
+ h+=(F.falas||[]).map(x=>`<div class="fala" style="left:${x.ini/dur*100}%;width:${(x.fim-x.ini)/dur*100}%" title="${E(x.quem+': '+x.txt)}"></div>`).join('');
+ if(tk.tempo_medio_assistido)h+=`<div class="sai" style="left:${tk.tempo_medio_assistido/dur*100}%"><i>público sai ~${num(tk.tempo_medio_assistido)} s</i></div>`;
+ $('trilha').innerHTML=h;$('trilhaTit').textContent=`${F.titulo} · ${num(dur,0)} s · ${F.planos?.length||0} planos`;
+}
+function toS(mm){const [m,s]=mm.split(':').map(Number);return m*60+s}
+
+/* visão geral */
+const barras=o=>Object.entries(o).map(([k,v])=>`<div class="barra ${v<6.5?'baixo':''}"><span>${E(NOMES[k]||k)}</span><div class="b"><i style="width:${v*10}%"></i></div><span class="n">${num(v)}</span></div>`).join('');
+const mel=(est.melhorias_obrigatorias||[]).map(m=>`<li><b>${E(m.problema)}</b>${E(m.tarefa)} <span class="mut">(${E(m.id)} → ${E(m.para)})</span></li>`).join('');
+$('visao').innerHTML=`<div class="grid" style="margin-top:16px">
+ <div class="card"><h3>Notas do ${E(D.ep.replace('ep','Ep. '))}</h3><p><span class="selo ${est.aprovado?'ok':'no'}">${est.aprovado?'APROVADO':'REPROVADO'}</span> ${reprov?'<span class="mut">abaixo do mínimo: '+E(reprov)+'</span>':''}</p>${barras(est.notas||{})}<p class="mut">${E(est.aviso)}</p></div>
+ <div class="card"><h3>As 3 melhorias obrigatórias</h3><ol class="rel">${mel}</ol>
+ <h3 style="margin-top:14px">O que os dados reais dizem</h3><ul>${(D.metricas?.fatos||[]).map(f=>`<li>${E(f)}</li>`).join('')}</ul>
+ <p class="mut">${(D.metricas?.correlacoes||[]).map(E).join(' ')} ${(D.metricas?.hipoteses||[]).map(E).join(' ')}</p></div>
+ <div class="card"><h3>Decisões do Diretor de Estratégia</h3>${(est.divergencias||[]).map(d=>`<p><b>${E(d.tema)}</b></p><p class="mut">${Object.entries(d.posicoes).map(([a,p])=>E(a)+': '+E(p)).join(' · ')}</p><p>Evidência: ${E(d.evidencia)}</p><p><b>Decisão:</b> ${E(d.decisao)}</p>`).join('')||'<p class="mut">Sem divergências nesta rodada.</p>'}
+ <h3 style="margin-top:14px">Melhores vídeos (TikTok)</h3>${(tk.melhores||[]).map(([t,v])=>`<div class="barra"><span>${E(t)}</span><div class="b"><i style="width:${v/(tk.melhores[0][1])*100}%"></i></div><span class="n">${v}</span></div>`).join('')}</div>
+</div>`;
+
+/* análise do vídeo */
+const fin=D.final||[];
+const iv=(ret.intervalos||[]).map(i=>`<tr><td>${E(i.de)}–${E(i.ate)}</td><td>${num(i.seg)} s</td><td>${E(i.quem.join(', '))}</td><td>${num(i.movimento)}</td><td>${Math.round(i.fala*100)}%</td><td>${E((i.alerta||[]).join(', '))}</td></tr>`).join('');
+$('video').innerHTML=`<h2>Relatório final do ${E(D.ep.replace('ep','Ep. '))}</h2><p class="mut">Vídeo examinado inteiro: ${E(F.arquivo)}, ${F.largura}×${F.altura}, ${num(F.duracao)} s, ${E(F.lufs)} LUFS. Medições automáticas (ffmpeg) + leitura dos agentes.</p>
+<div class="card"><ol class="rel">${fin.map(([t,x])=>`<li><b>${E(t)}</b>${E(x)}</li>`).join('')}</ol></div>
+<h2>Intervalos (Auditor de Retenção)</h2><div class="card"><table class="stack"><thead><tr><th>Trecho</th><th>Duração</th><th>Quem fala</th><th>Movimento</th><th>Fala</th><th>Alerta</th></tr></thead><tbody>${iv}</tbody></table>
+<p class="mut">${E(ret.curva_aviso)}</p></div>
+<h2>Curva emocional (Psicólogo do Público)</h2><div class="card">${(D.psicologo?.curva_emocional||[]).map(c=>`<div class="barra"><span>${E(c.t)} ${E(c.quem)}</span><div class="b"><i style="width:${c.intensidade*100}%;background:${c.valencia<0?'var(--coral)':'var(--ink)'}"></i></div><span class="n">${E(c.emocao)}</span></div>`).join('')}<p class="mut">Barra = intensidade; coral = emoção negativa. ${E(D.psicologo?.empatia)}</p></div>
+<h2>Recomendações de edição com tempo</h2><div class="card"><ul>${(D.edicao?.recomendacoes||[]).map(r=>`<li>${E(r)}</li>`).join('')}</ul></div>
+<h2>Estrutura (Diretor de Storytelling)</h2><div class="card"><table class="stack"><thead><tr><th>Etapa</th><th>Onde</th></tr></thead><tbody>${Object.entries(D.storytelling?.estrutura||{}).map(([k,v])=>`<tr><td>${E(k)}</td><td>${E(v)}</td></tr>`).join('')}</tbody></table></div>`;
+
+/* agentes */
+$('agentes').innerHTML=`<h2>Equipe</h2><div class="grid">${D.agentes.map(a=>`<div class="card"><h3>${E(a.nome)}</h3><p class="mut">${E(a.esp)}</p><p>${E(a.resumo)}</p><p class="mut">Última atividade: ${E(a.ultima||'—')} · Tarefas pendentes: <b>${a.pend}</b></p></div>`).join('')}</div>`;
+
+/* tarefas */
+const ags=[...new Set(D.tarefas.flatMap(t=>[t.de,t.para]))].sort();
+$('tarefas').innerHTML=`<h2>Mensagens e tarefas entre agentes</h2><p class="mut">Cada linha é uma mensagem real do barramento (dados/tarefas.json): quem mandou, para quem, evidência, tarefa, prioridade, status e resultado.</p>
+<div class="filtros"><select id="fAg" aria-label="Agente"><option value="">Todos os agentes</option>${ags.map(a=>`<option>${E(a)}</option>`).join('')}</select><select id="fSt" aria-label="Status"><option value="">Todos os status</option><option>aberta</option><option>em_andamento</option><option>concluida</option></select></div>
+<div class="card"><table class="stack"><thead><tr><th>ID</th><th>De → Para</th><th>Problema</th><th>Evidência</th><th>Tarefa</th><th>Prioridade</th><th>Status</th><th>Resultado</th></tr></thead><tbody id="tbT"></tbody></table></div>`;
+const desenhaT=()=>{const a=$('fAg').value,s=$('fSt').value;$('tbT').innerHTML=D.tarefas.filter(t=>(!a||t.de===a||t.para===a)&&(!s||t.status===s)).map(t=>`<tr><td>${E(t.id)}</td><td>${E(t.de)} → ${E(t.para)}</td><td>${E(t.problema)}</td><td>${E(t.evidencia)}</td><td>${E(t.tarefa)}</td><td>${E(t.prioridade)}</td><td><span class="st ${E(t.status)}">${E(t.status)}</span></td><td>${E(t.resultado||'')}</td></tr>`).join('')};
+$('fAg').onchange=desenhaT;$('fSt').onchange=desenhaT;desenhaT();
+
+/* horários */
+const H=D.horarios?.plataformas||{},C=D.calendario||{},X=D.experimento||{};
+const dias=['Segunda','Terça','Quarta','Quinta','Sexta','Sábado','Domingo'];
+const prop=p=>{const d=H[p]?.nossos_dados;return typeof d==='object'?Object.entries(d).map(([k,v])=>`<div class="barra"><span>${E(k)}</span><div class="b"><i style="width:${Math.min(100,v.media_views/3)}%"></i></div><span class="n">${num(v.media_views,0)}</span></div><p class="mut" style="margin:-4px 0 6px 0">${v.n} vídeos</p>`).join(''):`<p class="mut">${E(d)}</p>`};
+$('horarios').innerHTML=`<h2>Calendário (provisório)</h2><p class="mut">${E(D.horarios?.resumo)}. ${E(C.motivo)}</p>
+<div class="card scroll"><div class="mapa"><div></div>${dias.map(d=>`<div><b>${d.slice(0,3)}</b></div>`).join('')}
+${['tiktok','youtube'].map(p=>`<div><b>${p==='tiktok'?'TikTok':'YouTube'}</b></div>${dias.map(d=>`<div style="background:var(--hi);color:var(--hiInk);font-weight:700">${E(C[p]?.[d]||'—')}</div>`).join('')}`).join('')}
+<div><b>Instagram</b></div><div style="grid-column:span 7;background:var(--line)">inativo — o canal não publica no Instagram</div></div></div>
+<div class="grid" style="margin-top:14px">${['tiktok','youtube'].map(p=>`<div class="card"><h3>${p==='tiktok'?'TikTok':'YouTube Shorts'}</h3><p>Confiança: <b>${E(H[p]?.confianca)}</b>. ${E(H[p]?.leitura)}</p><p><b>Nossos dados (média de views por faixa)</b></p>${prop(p)}<p><b>Estudos externos (referência inicial)</b></p>${(D.refs[p]?.estudos||[]).map(s=>`<p>${E(s.fonte)}: ${E(s.melhores)}. <span class="mut">${E(s.ressalva)}</span>${/^https/.test(s.url)?` <a href="${E(s.url)}">fonte</a>`:''}</p>`).join('')}</div>`).join('')}
+<div class="card"><h3>${E(X.nome)}</h3><p class="mut">${E(X.regra)}</p><table class="stack"><thead><tr><th>Dia</th><th>Horário</th></tr></thead><tbody>${(X.plano||[]).map(x=>`<tr><td>${E(x.dia)}</td><td>${E(x.hora)}</td></tr>`).join('')}</tbody></table><p class="mut">${E(X.obs)}</p></div></div>
+<p class="mut">${E(D.horarios?.honestidade)}</p>`;
+
+/* tendências */
+const T=D.tendencias?.ranking||[];
+$('tendencias').innerHTML=`<h2>Assuntos em alta (com fonte)</h2><div class="grid">${T.map(t=>`<div class="card"><h3>${E(t.assunto)}</h3><p>${E(t.por_que)}</p><p class="mut">Público: ${E(t.publico)} · Concorrência: ${E(t.concorrencia)} · Potencial editorial: ${E(t.potencial)}/10</p><p><b>Abordagem original:</b> ${E(t.abordagem)}</p><p class="mut">${E(t.evidencia_propria)} · ${(t.fontes||[]).map(u=>`<a href="${E(u)}">fonte</a>`).join(' ')}</p></div>`).join('')}</div>
+<h2>Concorrência</h2><div class="card"><p>${E(D.concorrencia?.resumo)}. ${E(D.concorrencia?.regra)}</p>${(D.concorrencia?.perfis||[]).length?'':'<p class="mut">Mapa ainda vazio: tarefa aberta para o pesquisador.</p>'}</div>`;
+
+/* histórico */
+$('historico').innerHTML=`<h2>Episódios analisados</h2><div class="card"><table class="stack"><thead><tr><th>Episódio</th><th>Versão</th><th>Duração</th><th>Nota</th><th>Gancho</th><th>Publicado</th><th>Analisado</th></tr></thead><tbody>${D.episodios.map(e=>`<tr><td>${E(e.titulo)}</td><td>v${e.versao}</td><td>${num(e.duracao)} s</td><td>${num(e.nota)}</td><td>${E(e.gancho)}</td><td>${E(e.publicado||'—')}</td><td>${E(e.analisado)}</td></tr>`).join('')}</tbody></table></div>
+<h2>Mudanças e resultados</h2><div class="card">${D.mudancas.length?D.mudancas.map(m=>`<p>${E(m.ep)} ${E(m.quando)}: nota ${num(m.antes)} → ${num(m.depois)}</p>`).join(''):'<p class="mut">Nenhuma versão revisada ainda. Quando uma correção for feita, a reavaliação registra aqui o antes e depois.</p>'}</div>
+<h2>Aprendizados acumulados</h2><div class="card"><table class="stack"><thead><tr><th>Tipo</th><th>Aprendizado</th><th>Quando</th></tr></thead><tbody>${D.aprendizados.map(a=>`<tr><td><b>${E(a.tipo)}</b></td><td>${E(a.texto)}</td><td>${E(a.quando)}</td></tr>`).join('')}</tbody></table></div>
+<h2>Métricas importadas</h2><div class="card scroll"><table><thead><tr><th class="name">Vídeo</th><th>Plataforma</th><th>Publicado</th><th>Duração</th><th>Views</th><th>Tempo médio</th><th>Curtidas</th><th>Compart.</th><th>Para Você</th></tr></thead><tbody>${D.metricas_raw.map(m=>`<tr><td class="name">${E(m.titulo)}</td><td>${E(m.plataforma)}</td><td>${E(m.data_hora)}</td><td>${E(m.duracao)} s</td><td>${E(m.views)}</td><td>${E(m.tempo_medio)} s</td><td>${E(m.likes)}</td><td>${E(m.compart)}</td><td>${Math.round((m.foryou||0)*100)}%</td></tr>`).join('')}</tbody></table></div>`;
+
+/* inserir métricas */
+$('metricas').innerHTML=`<h2>Inserir métricas à mão</h2><p class="mut">Para dados que o Metricool não traz (YouTube Studio, TikTok Studio). O painel não grava no sistema sozinho: preencha, toque em Copiar e cole a linha na conversa, ou salve num arquivo .csv em central/importar/.</p>
+<form class="card form" id="fm">${[['plataforma','Plataforma','tiktok'],['data_hora','Publicado (AAAA-MM-DD HH:MM)','2026-12-26 10:00'],['titulo','Título','O filho de número novo | Ep. 1'],['duracao','Duração (s)',65],['views','Views',''],['likes','Curtidas',''],['comentarios','Comentários',''],['compart','Compartilhamentos',''],['alcance','Alcance',''],['tempo_medio','Tempo médio (s)',''],['seguidores_novos','Seguidores novos','']].map(([k,l,v])=>`<label>${l}<input id="m_${k}" value="${E(v)}"></label>`).join('')}
+<div style="display:flex;gap:8px;align-items:end"><button type="submit">Gerar linha</button><button type="button" id="cp">Copiar</button></div></form>
+<pre class="card" id="saida">plataforma,data_hora,titulo,duracao,views,likes,comentarios,compart,alcance,tempo_medio,seguidores_novos</pre>`;
+const CAMPOS=['plataforma','data_hora','titulo','duracao','views','likes','comentarios','compart','alcance','tempo_medio','seguidores_novos'];
+$('fm').onsubmit=e=>{e.preventDefault();$('saida').textContent=CAMPOS.join(',')+'\n'+CAMPOS.map(k=>{const v=$('m_'+k).value.replace(/"/g,'""');return /,/.test(v)?`"${v}"`:v}).join(',')};
+$('cp').onclick=()=>navigator.clipboard.writeText($('saida').textContent).then(()=>$('cp').textContent='Copiado',()=>$('cp').textContent='Selecione e copie');
+
+$('rodape').textContent=`Gerado em ${D.gerado} a partir de central/dados/*.json. Notas são avaliação editorial, não previsão de viralização. Métricas: Metricool.`;
+const rota=()=>{const k=(location.hash||'#visao').slice(1);const ok=ABAS.some(a=>a[0]===k)?k:'visao';document.querySelectorAll('main section').forEach(s=>s.classList.toggle('on',s.id===ok));document.querySelectorAll('#abas a').forEach(a=>a.dataset.k===ok?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'))};
+addEventListener('hashchange',rota);rota();
+}
+</script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>

@@ -1,0 +1,10 @@
+[
+ {
+  "episodio": "ep1",
+  "status": "aberto",
+  "prioridade": "media",
+  "problema": "Olhos do Benê parecem semicerrados na surpresa",
+  "evidencia": "00:47 ('Espera… Juninho Pé de Pano?'): pálpebra acompanha olhar para baixo (olhar y 0.4)",
+  "correcao": "Na emoção 'surpresa', abrir pálpebras acima do neutro e limitar o acompanhamento da pálpebra ao olhar (rig2d/motion2d)."
+ }
+]

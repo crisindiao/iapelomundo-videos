@@ -1,0 +1,24 @@
+{
+ "provisorio": true,
+ "atualizado": "2026-12-26",
+ "tiktok": {
+  "Segunda": "12:00",
+  "Terça": "19:00",
+  "Quarta": "18:00",
+  "Quinta": "18:00",
+  "Sexta": "18:00",
+  "Sábado": "11:00",
+  "Domingo": "19:00"
+ },
+ "youtube": {
+  "Segunda": "12:00",
+  "Terça": "19:00",
+  "Quarta": "18:00",
+  "Quinta": "18:00",
+  "Sexta": "18:00",
+  "Sábado": "11:00",
+  "Domingo": "19:00"
+ },
+ "instagram": "inativo — o canal não publica no Instagram",
+ "motivo": "Mesmo horário nas duas redes porque o Metricool agenda um post para ambas; separar quando houver dados próprios por plataforma."
+}

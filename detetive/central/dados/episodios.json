@@ -1,0 +1,54 @@
+[
+ {
+  "ep": "ep1",
+  "titulo": "Episódio 1 · O filho de número novo",
+  "duracao": 65.5,
+  "personagens": [
+   "bene",
+   "cida",
+   "golp",
+   "lia"
+  ],
+  "gancho": "Juninho? Número novo de novo, menino?",
+  "roteiro": [
+   "cida: Juninho? Número novo de novo, menino?",
+   "golp: Mãe, sou eu, o Ju. Tô sem limite no banco e preciso pagar um fornecedor hoje. Faz um Pix pra mim? Amanhã te devolvo.",
+   "cida: Quanto, filho?",
+   "golp: Quatro mil e oitocentos. É urgente, mãe. Não liga, tô em reunião.",
+   "bene: Cinco minutos. Foi o tempo que levou.",
+   "lia: Detetive! Minha vó caiu num golpe. Quase cinco mil reais!",
+   "bene: Calma. Me mostra a conversa.",
+   "bene: Número novo, pressa, e não liga. É a receita do golpe do falso parente.",
+   "lia: Mas ela sempre liga pro meu tio...",
+   "bene: Antes de qualquer Pix, liga pro número antigo. E combina uma palavra-senha com a sua família.",
+   "bene: Espera... Juninho Pé de Pano?",
+   "cida: Esse apelido... só a família sabe.",
+   "bene: Então o golpista não chutou. Alguém contou pra ele.",
+   "bene: No próximo episódio: a ligação do banco."
+  ],
+  "tema": "golpe do falso parente",
+  "estilo_edicao": "16 planos, -15.5 LUFS",
+  "publicado": "2026-12-26 10:00",
+  "plataformas": [
+   "tiktok",
+   "youtube"
+  ],
+  "nota": 7.6,
+  "notas": {
+   "gancho": 5.7,
+   "retencao": 5.5,
+   "storytelling": 8.0,
+   "emocao": 9.2,
+   "clareza": 9,
+   "originalidade": 8.0,
+   "animacao": 7.5,
+   "visual": 8.0,
+   "edicao": 7.6,
+   "compartilhamento": 7.5,
+   "comentarios": 7.5,
+   "seguidores": 7.5
+  },
+  "analisado": "2026-12-26 09:09",
+  "versao": 1
+ }
+]

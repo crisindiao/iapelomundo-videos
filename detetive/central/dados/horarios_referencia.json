@@ -1,0 +1,34 @@
+{
+ "tiktok": {
+  "estudos": [
+   {
+    "fonte": "Buffer, 7,1 mi de posts (2026)",
+    "url": "https://buffer.com/pt/resources/melhor-horario-para-postar-no-tiktok",
+    "melhores": "dom 9h, seg 13h, dom 13h; por dia: seg 13h, ter 6h, qua 22h, qui 13h, sex 18h, sáb 17h, dom 9h; noite 18–23h forte",
+    "ressalva": "dados globais de usuários da Buffer; fornecedor de agendamento"
+   },
+   {
+    "fonte": "Metricool (melhor horário agregado, consultado 26/12/2026)",
+    "url": "Metricool getBestTimeToPostByNetwork",
+    "melhores": "picos diários às 10h, 12h e 18h (horário de Brasília); qua e qui os dias mais fortes; sáb/dom mais fracos",
+    "ressalva": "valores agregados da plataforma, não do nosso público"
+   }
+  ]
+ },
+ "youtube": {
+  "estudos": [
+   {
+    "fonte": "Buffer, ~1,8 mi de vídeos (2026)",
+    "url": "https://buffer.com/resources/best-time-to-post-on-youtube/",
+    "melhores": "Shorts: sex 16h, 18h, 19h; demais dias 19h–21h; pior faixa 12h–17h (exceto sexta)",
+    "ressalva": "Shorts são redistribuídos por dias; horário pesa menos"
+   },
+   {
+    "fonte": "Metricool (agregado, 26/12/2026)",
+    "url": "Metricool getBestTimeToPostByNetwork",
+    "melhores": "pico às 16h em quase todos os dias; 10h segundo pico; qua/qui mais fortes",
+    "ressalva": "valores agregados da plataforma, não do nosso público"
+   }
+  ]
+ }
+}

@@ -1,0 +1,832 @@
+[
+ {
+  "agente": "tendencias",
+  "episodio": "ep1",
+  "quando": "2026-12-26 09:09",
+  "mensagens": [
+   "T0001",
+   "T0002"
+  ],
+  "resumo": "4 tendências válidas, 0 desatualizadas, 0 sem fonte",
+  "ranking": [
+   {
+    "assunto": "Conta de WhatsApp clonada pedindo dinheiro",
+    "por_que": "Listado pela Polícia Civil de SE entre os golpes de fim de ano (21/12/2026)",
+    "publico": "Qualquer usuário de WhatsApp",
+    "concorrencia": "média",
+    "potencial": 8,
+    "abordagem": "Episódio em que o próprio Benê tem a conta clonada: o detetive vira vítima",
+    "fontes": [
+     "https://www.brasil247.com/tendencias/2026/12/21/golpes-de-fim-de-ano-no-pix-e-no-whatsapp-os-mais-comuns-e-como-se-proteger/"
+    ],
+    "evidencia_propria": "média de 152 views nos nossos vídeos do tema"
+   },
+   {
+    "assunto": "Cobrança falsa em nome do governo (CPF bloqueado)",
+    "por_que": "Secom alerta: Receita e PGFN não cobram por aplicativo de mensagem (21/12/2026)",
+    "publico": "Trabalhadores, MEIs e aposentados",
+    "concorrencia": "média",
+    "potencial": 7,
+    "abordagem": "Mensagem com 'CPF será bloqueado hoje' e contagem regressiva na tela",
+    "fontes": [
+     "https://www.brasil247.com/tendencias/2026/12/21/golpes-de-fim-de-ano-no-pix-e-no-whatsapp-os-mais-comuns-e-como-se-proteger/"
+    ],
+    "evidencia_propria": "média de 152 views nos nossos vídeos do tema"
+   },
+   {
+    "assunto": "Golpe do falso parente / número novo",
+    "por_que": "Citado como golpe mais comum de fim de ano pela Polícia Civil de SE (matéria de 21/12/2026)",
+    "publico": "Mães, avós e famílias com idosos no WhatsApp",
+    "concorrencia": "alta (tema muito explorado)",
+    "potencial": 6,
+    "abordagem": "Já é o Ep. 1; continuar o mistério de quem vazou o apelido",
+    "fontes": [
+     "https://www.brasil247.com/tendencias/2026/12/21/golpes-de-fim-de-ano-no-pix-e-no-whatsapp-os-mais-comuns-e-como-se-proteger/"
+    ],
+    "evidencia_propria": "média de 152 views nos nossos vídeos do tema"
+   },
+   {
+    "assunto": "Anúncio ou perfil falso em redes sociais",
+    "por_que": "Senado Verifica citado na matéria de 21/12/2026",
+    "publico": "Compradores online",
+    "concorrencia": "alta",
+    "potencial": 6,
+    "abordagem": "Loja 'Conecta Já' (já no universo da série) com perfil verificado falso",
+    "fontes": [
+     "https://www.brasil247.com/tendencias/2026/12/21/golpes-de-fim-de-ano-no-pix-e-no-whatsapp-os-mais-comuns-e-como-se-proteger/"
+    ],
+    "evidencia_propria": "média de 152 views nos nossos vídeos do tema"
+   }
+  ]
+ },
+ {
+  "agente": "concorrencia",
+  "episodio": "ep1",
+  "quando": "2026-12-26 09:09",
+  "mensagens": [
+   "T0003"
+  ],
+  "resumo": "0 perfis mapeados",
+  "formatos": {},
+  "oportunidades": [],
+  "perfis": [],
+  "regra": "Aprender com o mercado, nunca copiar personagens, roteiros ou identidade."
+ },
+ {
+  "agente": "metricas",
+  "episodio": "ep1",
+  "quando": "2026-12-26 09:09",
+  "mensagens": [
+   "T0004",
+   "T0005"
+  ],
+  "resumo": "Métricas reais consolidadas (Metricool)",
+  "plataformas": {
+   "tiktok": {
+    "videos": 16,
+    "com_dados_completos": 14,
+    "aguardando_atualizacao": [
+     "Autônomo vai precisar de CNPJ em 2027? (MEI/nano)",
+     "Bet como renda extra?"
+    ],
+    "media_views": 143.4,
+    "mediana_views": 139.5,
+    "tempo_medio_assistido": 2.9,
+    "fracao_assistida": 0.077,
+    "compartilhamentos": 1,
+    "comentarios": 1,
+    "origem_foryou": 0.92,
+    "melhores": [
+     [
+      "Salário mínimo de R$ 1.743",
+      280
+     ],
+     [
+      "Gasolina vai subir na quarta?",
+      274
+     ],
+     [
+      "Golpe da falsa entrega de Natal",
+      160
+     ]
+    ],
+    "piores": [
+     [
+      "Dinheiro esquecido no banco",
+      89
+     ],
+     [
+      "13º na poupança rende quanto? (v3)",
+      74
+     ],
+     [
+      "13º na poupança rende quanto? (v2)",
+      60
+     ]
+    ]
+   },
+   "youtube": "sem dados de vídeos",
+   "instagram": "sem dados de vídeos (canal não publica no Instagram)",
+   "youtube_canal": {
+    "inscritos": 56,
+    "ganhos": 1,
+    "views_periodo": 2053,
+    "obs": "Metricool não trouxe métricas por Short; só a evolução do canal."
+   }
+  },
+  "fatos": [
+   "TikTok: tempo médio assistido 2.9s; os vídeos têm 30–44s (fato, 14 vídeos).",
+   "92% das views vêm do Para Você: o algoritmo entrega, o público sai cedo (fato).",
+   "Total de 1 compartilhamentos e 1 comentários no período (fato)."
+  ],
+  "correlacoes": [
+   "Vídeos com gancho de data/valor imediato (gasolina, salário mínimo) tiveram mais views (correlação, amostra pequena)."
+  ],
+  "hipoteses": [
+   "Abrir com o conflito no 1º segundo deve subir o tempo médio (hipótese a testar no Ep. 2)."
+  ]
+ },
+ {
+  "agente": "horarios",
+  "episodio": "ep1",
+  "quando": "2026-12-26 09:09",
+  "mensagens": [],
+  "resumo": "Recomendação PROVISÓRIA: estudos externos + experimento de 2 semanas; amostra própria pequena",
+  "plataformas": {
+   "tiktok": {
+    "referencia_externa": {
+     "estudos": [
+      {
+       "fonte": "Buffer, 7,1 mi de posts (2026)",
+       "url": "https://buffer.com/pt/resources/melhor-horario-para-postar-no-tiktok",
+       "melhores": "dom 9h, seg 13h, dom 13h; por dia: seg 13h, ter 6h, qua 22h, qui 13h, sex 18h, sáb 17h, dom 9h; noite 18–23h forte",
+       "ressalva": "dados globais de usuários da Buffer; fornecedor de agendamento"
+      },
+      {
+       "fonte": "Metricool (melhor horário agregado, consultado 26/12/2026)",
+       "url": "Metricool getBestTimeToPostByNetwork",
+       "melhores": "picos diários às 10h, 12h e 18h (horário de Brasília); qua e qui os dias mais fortes; sáb/dom mais fracos",
+       "ressalva": "valores agregados da plataforma, não do nosso público"
+      }
+     ]
+    },
+    "nossos_dados": {
+     "noite (18–23h)": {
+      "n": 8,
+      "media_views": 134
+     },
+     "tarde (12–17h)": {
+      "n": 5,
+      "media_views": 169.4
+     },
+     "manhã (6–11h)": {
+      "n": 1,
+      "media_views": 89
+     }
+    },
+    "confianca": "baixa",
+    "leitura": "Nossos dados por faixa ainda não têm amostra suficiente; usar o experimento."
+   },
+   "youtube": {
+    "referencia_externa": {
+     "estudos": [
+      {
+       "fonte": "Buffer, ~1,8 mi de vídeos (2026)",
+       "url": "https://buffer.com/resources/best-time-to-post-on-youtube/",
+       "melhores": "Shorts: sex 16h, 18h, 19h; demais dias 19h–21h; pior faixa 12h–17h (exceto sexta)",
+       "ressalva": "Shorts são redistribuídos por dias; horário pesa menos"
+      },
+      {
+       "fonte": "Metricool (agregado, 26/12/2026)",
+       "url": "Metricool getBestTimeToPostByNetwork",
+       "melhores": "pico às 16h em quase todos os dias; 10h segundo pico; qua/qui mais fortes",
+       "ressalva": "valores agregados da plataforma, não do nosso público"
+      }
+     ]
+    },
+    "nossos_dados": "sem dados por vídeo",
+    "confianca": "baixa",
+    "leitura": "Nossos dados por faixa ainda não têm amostra suficiente; usar o experimento."
+   },
+   "instagram": "Não publicamos no Instagram (regra do canal). Calendário inativo."
+  },
+  "calendario": {
+   "provisorio": true,
+   "atualizado": "2026-12-26",
+   "tiktok": {
+    "Segunda": "12:00",
+    "Terça": "19:00",
+    "Quarta": "18:00",
+    "Quinta": "18:00",
+    "Sexta": "18:00",
+    "Sábado": "11:00",
+    "Domingo": "19:00"
+   },
+   "youtube": {
+    "Segunda": "12:00",
+    "Terça": "19:00",
+    "Quarta": "18:00",
+    "Quinta": "18:00",
+    "Sexta": "18:00",
+    "Sábado": "11:00",
+    "Domingo": "19:00"
+   },
+   "instagram": "inativo — o canal não publica no Instagram",
+   "motivo": "Mesmo horário nas duas redes porque o Metricool agenda um post para ambas; separar quando houver dados próprios por plataforma."
+  },
+  "experimento": {
+   "nome": "Teste de horários — 2 semanas (episódios da T1)",
+   "inicio": "2026-12-27",
+   "regra": "1 episódio/dia, mesmo horário nas 2 plataformas por dia; comparar views 24h/48h/7d, tempo médio e seguidores; só concluir com ≥3 vídeos por faixa",
+   "plano": [
+    {
+     "dia": "Domingo 27/12",
+     "hora": "19:00"
+    },
+    {
+     "dia": "Segunda 28/12",
+     "hora": "12:00"
+    },
+    {
+     "dia": "Terça 29/12",
+     "hora": "19:00"
+    },
+    {
+     "dia": "Quarta 30/12",
+     "hora": "18:00"
+    },
+    {
+     "dia": "Quinta 31/12",
+     "hora": "10:00"
+    },
+    {
+     "dia": "Sexta 01/01",
+     "hora": "18:00"
+    },
+    {
+     "dia": "Sábado 02/01",
+     "hora": "11:00"
+    },
+    {
+     "dia": "Domingo 03/01",
+     "hora": "10:00"
+    }
+   ],
+   "obs": "Hipóteses de teste, não recomendações comprovadas. Feriados (31/12 e 01/01) distorcem o resultado e serão marcados."
+  },
+  "honestidade": "Horário ativo ≠ alcance garantido. Resultado de um vídeo não se explica só pelo horário."
+ },
+ {
+  "agente": "retencao",
+  "episodio": "ep1",
+  "quando": "2026-12-26 09:09",
+  "mensagens": [
+   "T0006",
+   "T0007",
+   "T0008",
+   "T0009"
+  ],
+  "resumo": "16 intervalos, 2 com alerta; primeira fala em 1.2s",
+  "intervalos": [
+   {
+    "de": "00:00",
+    "ate": "00:04",
+    "seg": 4.7,
+    "movimento": 4.3,
+    "fala": 0.75,
+    "quem": [
+     "cida"
+    ],
+    "alerta": null
+   },
+   {
+    "de": "00:04",
+    "ate": "00:09",
+    "seg": 4.3,
+    "movimento": 6.2,
+    "fala": 1.0,
+    "quem": [
+     "golp"
+    ],
+    "alerta": null
+   },
+   {
+    "de": "00:09",
+    "ate": "00:13",
+    "seg": 4.2,
+    "movimento": 3.6,
+    "fala": 1.0,
+    "quem": [
+     "golp"
+    ],
+    "alerta": null
+   },
+   {
+    "de": "00:13",
+    "ate": "00:14",
+    "seg": 1.4,
+    "movimento": 11.8,
+    "fala": 1.0,
+    "quem": [
+     "cida"
+    ],
+    "alerta": null
+   },
+   {
+    "de": "00:14",
+    "ate": "00:19",
+    "seg": 4.7,
+    "movimento": 4.4,
+    "fala": 1.0,
+    "quem": [
+     "golp"
+    ],
+    "alerta": null
+   },
+   {
+    "de": "00:19",
+    "ate": "00:23",
+    "seg": 4.6,
+    "movimento": 2.3,
+    "fala": 1.0,
+    "quem": [
+     "bene"
+    ],
+    "alerta": null
+   },
+   {
+    "de": "00:23",
+    "ate": "00:26",
+    "seg": 2.7,
+    "movimento": 9.0,
+    "fala": 0.67,
+    "quem": [
+     "lia"
+    ],
+    "alerta": null
+   },
+   {
+    "de": "00:26",
+    "ate": "00:29",
+    "seg": 2.6,
+    "movimento": 5.1,
+    "fala": 1.0,
+    "quem": [
+     "lia"
+    ],
+    "alerta": null
+   },
+   {
+    "de": "00:29",
+    "ate": "00:31",
+    "seg": 2.7,
+    "movimento": 5.2,
+    "fala": 1.0,
+    "quem": [
+     "bene"
+    ],
+    "alerta": null
+   },
+   {
+    "de": "00:31",
+    "ate": "00:37",
+    "seg": 5.7,
+    "movimento": 3.5,
+    "fala": 1.0,
+    "quem": [
+     "bene"
+    ],
+    "alerta": null
+   },
+   {
+    "de": "00:37",
+    "ate": "00:40",
+    "seg": 2.5,
+    "movimento": 5.6,
+    "fala": 1.0,
+    "quem": [
+     "lia"
+    ],
+    "alerta": null
+   },
+   {
+    "de": "00:40",
+    "ate": "00:46",
+    "seg": 6.8,
+    "movimento": 4.4,
+    "fala": 1.0,
+    "quem": [
+     "bene"
+    ],
+    "alerta": [
+     "plano longo (6.8s)"
+    ]
+   },
+   {
+    "de": "00:46",
+    "ate": "00:49",
+    "seg": 3.0,
+    "movimento": 7.8,
+    "fala": 1.0,
+    "quem": [
+     "bene"
+    ],
+    "alerta": null
+   },
+   {
+    "de": "00:49",
+    "ate": "00:53",
+    "seg": 3.3,
+    "movimento": 4.7,
+    "fala": 1.0,
+    "quem": [
+     "cida"
+    ],
+    "alerta": null
+   },
+   {
+    "de": "00:53",
+    "ate": "00:58",
+    "seg": 5.2,
+    "movimento": 5.3,
+    "fala": 1.0,
+    "quem": [
+     "bene"
+    ],
+    "alerta": null
+   },
+   {
+    "de": "00:58",
+    "ate": "01:05",
+    "seg": 7.1,
+    "movimento": 4.6,
+    "fala": 0.57,
+    "quem": [
+     "bene"
+    ],
+    "alerta": [
+     "plano longo (7.1s)"
+    ]
+   }
+  ],
+  "curva_potencial": [
+   98.4,
+   97.2,
+   96.0,
+   95.1,
+   94.6,
+   93.2,
+   92.3,
+   90.9,
+   90.0,
+   89.5,
+   88.6,
+   87.7,
+   86.8,
+   86.3,
+   85.8,
+   84.4,
+   83.0,
+   82.1,
+   80.7,
+   80.2,
+   79.3,
+   78.4,
+   77.5,
+   76.2,
+   75.3,
+   74.4,
+   73.9,
+   73.0,
+   72.1,
+   71.6,
+   70.7,
+   70.2,
+   69.3,
+   68.4,
+   67.5,
+   66.6,
+   65.7,
+   65.2,
+   64.3,
+   63.4,
+   62.9,
+   62.0,
+   61.1,
+   60.2,
+   59.3,
+   58.4,
+   57.9,
+   57.0,
+   56.1,
+   55.6,
+   54.7,
+   53.8,
+   52.9,
+   52.4,
+   51.5,
+   50.6,
+   49.7,
+   48.8,
+   48.3,
+   46.9,
+   45.5,
+   44.6,
+   42.9,
+   40.7,
+   38.5
+  ],
+  "curva_aviso": "Curva potencial = modelo heurístico do roteiro/ritmo, não é retenção real.",
+  "retencao_real": {
+   "tiktok_tempo_medio": 2.9,
+   "tiktok_duracao_media": 38.214285714285715,
+   "n": 14,
+   "fonte": "Metricool (TikTok > Average time watched)"
+  }
+ },
+ {
+  "agente": "psicologo",
+  "episodio": "ep1",
+  "quando": "2026-12-26 09:09",
+  "mensagens": [
+   "T0010",
+   "T0011"
+  ],
+  "resumo": "3 picos emocionais, 9 emoções diferentes, tempo de fala das vítimas 14s",
+  "curva_emocional": [
+   {
+    "t": "00:01",
+    "quem": "cida",
+    "emocao": "carinho",
+    "valencia": 0.6,
+    "intensidade": 0.3
+   },
+   {
+    "t": "00:04",
+    "quem": "golp",
+    "emocao": "neutra",
+    "valencia": 0,
+    "intensidade": 0.35
+   },
+   {
+    "t": "00:13",
+    "quem": "cida",
+    "emocao": "preocupacao",
+    "valencia": -0.4,
+    "intensidade": 0.5
+   },
+   {
+    "t": "00:14",
+    "quem": "golp",
+    "emocao": "neutra",
+    "valencia": 0,
+    "intensidade": 0.35
+   },
+   {
+    "t": "00:20",
+    "quem": "bene",
+    "emocao": "neutra",
+    "valencia": 0,
+    "intensidade": 0.35
+   },
+   {
+    "t": "00:24",
+    "quem": "lia",
+    "emocao": "medo",
+    "valencia": -0.8,
+    "intensidade": 0.9
+   },
+   {
+    "t": "00:29",
+    "quem": "bene",
+    "emocao": "seria",
+    "valencia": 0,
+    "intensidade": 0.4
+   },
+   {
+    "t": "00:32",
+    "quem": "bene",
+    "emocao": "decidida",
+    "valencia": 0.3,
+    "intensidade": 0.6
+   },
+   {
+    "t": "00:37",
+    "quem": "lia",
+    "emocao": "tristeza",
+    "valencia": -0.6,
+    "intensidade": 0.5
+   },
+   {
+    "t": "00:40",
+    "quem": "bene",
+    "emocao": "decidida",
+    "valencia": 0.3,
+    "intensidade": 0.6
+   },
+   {
+    "t": "00:47",
+    "quem": "bene",
+    "emocao": "surpresa",
+    "valencia": 0.1,
+    "intensidade": 0.9
+   },
+   {
+    "t": "00:50",
+    "quem": "cida",
+    "emocao": "medo",
+    "valencia": -0.8,
+    "intensidade": 0.9
+   },
+   {
+    "t": "00:53",
+    "quem": "bene",
+    "emocao": "desconfianca",
+    "valencia": -0.3,
+    "intensidade": 0.7
+   },
+   {
+    "t": "00:58",
+    "quem": "bene",
+    "emocao": "neutra",
+    "valencia": 0,
+    "intensidade": 0.35
+   }
+  ],
+  "picos": [
+   "00:24 medo",
+   "00:47 surpresa",
+   "00:50 medo"
+  ],
+  "compreensao": {
+   "palavras_por_segundo": 2.44,
+   "jargao": "nenhum"
+  },
+  "empatia": "Vítimas (Cida e Lia) falam 14s; o espectador vê o golpe acontecer antes da explicação."
+ },
+ {
+  "agente": "viralizacao",
+  "episodio": "ep1",
+  "quando": "2026-12-26 09:09",
+  "mensagens": [
+   "T0012",
+   "T0013"
+  ],
+  "resumo": "Potencial bom em compartilhamento (tema família) — limitado pelo início",
+  "notas": {
+   "ideia": 9,
+   "curiosidade": 9,
+   "compartilhamento": 9.0,
+   "comentarios": 9,
+   "seguidores": 9
+  },
+  "porque": {
+   "assistir": "Situação reconhecível (mensagem de 'número novo' de um filho)",
+   "continuar": "O pedido de dinheiro aparece em 00:04",
+   "compartilhar": "A dica (ligar no número antigo / palavra-senha) é útil para mandar à família",
+   "seguir": "Cliffhanger + 'próximo episódio' criam motivo para seguir"
+  },
+  "limites": "Avaliação editorial; não prevê viralização."
+ },
+ {
+  "agente": "storytelling",
+  "episodio": "ep1",
+  "quando": "2026-12-26 09:09",
+  "mensagens": [
+   "T0014"
+  ],
+  "resumo": "Estrutura completa: conflito → detetive → lição → revelação → gancho",
+  "estrutura": {
+   "introducao": "00:01 cida: Juninho? Número novo de novo, menino?",
+   "conflito": "00:04",
+   "entrada_detetive": "00:20",
+   "licao": "00:14: Quatro mil e oitocentos. É urgente, mãe. Não liga, tô em reunião.",
+   "revelacao": "00:47: Espera... Juninho Pé de Pano?",
+   "desfecho": "Então o golpista não chutou. Alguém contou pra ele. / No próximo episódio: a ligação do banco."
+  },
+  "falas_longas": 1
+ },
+ {
+  "agente": "animacao",
+  "episodio": "ep1",
+  "quando": "2026-12-26 09:09",
+  "mensagens": [
+   "T0015"
+  ],
+  "resumo": "0 planos com pouca ação durante fala; 1 problemas conhecidos abertos",
+  "planos_estaticos": [],
+  "repeticao_enquadramento": [
+   "cida",
+   "cida",
+   "cida",
+   "cida"
+  ],
+  "identidade": "Preservar a direção visual v2 aprovada (folha_modelo.png)."
+ },
+ {
+  "agente": "edicao",
+  "episodio": "ep1",
+  "quando": "2026-12-26 09:09",
+  "mensagens": [
+   "T0016",
+   "T0017",
+   "T0018",
+   "T0019"
+  ],
+  "resumo": "16 planos, média 4.1s, mais longo 7.1s; -15.5 LUFS",
+  "cortes_por_10s": 2.4,
+  "recomendacoes": [
+   "[psicologo] Dar mais tempo na tela ou destacar a frase na legenda. (lia em 00:37: 3.3 palavras/s)",
+   "[viralizacao] Destacar na legenda as palavras PIX, valor em R$ e GOLPE quando aparecem. (valores e a palavra 'Pix' são os gatilhos mais concretos do roteiro)",
+   "[retencao] Começar a voz no primeiro quadro (cortar o respiro inicial). (primeira fala em 1.2s; o público decide em ~1-2s)",
+   "00:34 — Inserir reação ou aproximação (plano de 5.7s)",
+   "00:43 — Inserir reação ou aproximação (plano de 6.8s)",
+   "01:01 — Inserir reação ou aproximação (plano de 7.1s)",
+   "00:04 — Destacar \"PIX\" na legenda",
+   "00:14 — Destacar \"MIL\" na legenda",
+   "00:24 — Destacar \"GOLPE\" na legenda",
+   "00:32 — Destacar \"GOLPE\" na legenda",
+   "00:40 — Destacar \"PIX\" na legenda",
+   "00:46 — Queda de volume (-25.8 LUFS): confirmar se a pausa é intencional",
+   "00:57 — Queda de volume (-25.0 LUFS): confirmar se a pausa é intencional"
+  ]
+ },
+ {
+  "agente": "estrategia",
+  "episodio": "ep1",
+  "quando": "2026-12-26 09:09",
+  "mensagens": [],
+  "resumo": "Nota geral 7.6 — REPROVADO (abaixo do mínimo: gancho)",
+  "notas": {
+   "gancho": 5.7,
+   "retencao": 5.5,
+   "storytelling": 8.0,
+   "emocao": 9.2,
+   "clareza": 9,
+   "originalidade": 8.0,
+   "animacao": 7.5,
+   "visual": 8.0,
+   "edicao": 7.6,
+   "compartilhamento": 7.5,
+   "comentarios": 7.5,
+   "seguidores": 7.5
+  },
+  "motivos": {
+   "gancho": "primeira fala em 1.2s; conflito em 00:04",
+   "retencao": "2 intervalos com alerta; duração 65s vs tempo médio real 2.9s",
+   "storytelling": "estrutura completa; 1 falas >18 palavras",
+   "emocao": "picos: 00:24 medo, 00:47 surpresa, 00:50 medo",
+   "clareza": "2.44 palavras/s; jargão: nenhum",
+   "originalidade": "personagens e universo próprios (avaliação editorial)",
+   "animacao": "planos parados: 0",
+   "visual": "direção visual oficial v2 preservada (avaliação editorial)",
+   "edicao": "-15.5 LUFS; 2.4 cortes/10s",
+   "compartilhamento": "A dica (ligar no número antigo / palavra-senha) é útil para mandar à família — descontado: histórico real de compartilhamentos quase zero",
+   "comentarios": "pergunta final na cartela — descontado: histórico real de comentários quase zero",
+   "seguidores": "Cliffhanger + 'próximo episódio' criam motivo para seguir — descontado: público sai antes do gancho final"
+  },
+  "geral": 7.6,
+  "aprovado": false,
+  "minimos": {
+   "gancho": 6,
+   "clareza": 6,
+   "storytelling": 6,
+   "edicao": 5
+  },
+  "reprovado_por": [
+   "gancho"
+  ],
+  "divergencias": [
+   {
+    "tema": "Duração do episódio",
+    "posicoes": {
+     "retencao": "encurtar para 40–45s",
+     "storytelling": "manter todas as etapas da história"
+    },
+    "evidencia": "tempo médio real 2.9s em vídeos de 30–44s; abandono acontece no início, não no fim",
+    "decisao": "Prioridade 1 é o gancho (onde o público sai). Ep. 2 testa 45–50s com conflito no 1º segundo; comparar tempo médio com o Ep. 1."
+   }
+  ],
+  "melhorias_obrigatorias": [
+   {
+    "id": "T0017",
+    "para": "estudio_animacao",
+    "problema": "Primeira fala começa tarde",
+    "tarefa": "Começar a voz no primeiro quadro (cortar o respiro inicial)."
+   },
+   {
+    "id": "T0022",
+    "para": "roteirista",
+    "problema": "Conflito demora a aparecer",
+    "tarefa": "Reescrever a abertura: a 1ª fala já contém o pedido ou o valor ('Mãe, faz um Pix de 4.800 pra mim?')."
+   },
+   {
+    "id": "T0020",
+    "para": "roteirista",
+    "problema": "Fala longa sem respiro",
+    "tarefa": "Reescrever: dividir a fala no ponto de virada, inserir 1 reação da vítima entre as partes. Manter o sentido."
+   }
+  ],
+  "aviso": "Nota = avaliação editorial, não previsão de viralização."
+ }
+]
