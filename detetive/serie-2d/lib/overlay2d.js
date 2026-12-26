@@ -1,0 +1,48 @@
+// Camada de interface: legenda de novela (nome + fala palavra a palavra), abertura, cartela final, insert da tela do celular.
+import { cl, sm, lerp, forma, elipse, lg, rg, texto } from './draw.js';
+const NOME = { cida: ['DONA CIDA', '#c9a6ff'], golp: ['NÚMERO NOVO', '#ff8a80'], bene: ['BENÊ', '#7dffb0'], lia: ['LIA', '#ffd54f'] };
+export function legenda(X, W, H, f, t, narra) {
+  if (!f) return; const pal = f.txt.split(' '), tot = pal.reduce((a, p) => a + p.length + 2, 0), k = (t - f.ini) / f.dur; let acc = 0, n = 0;
+  pal.forEach((p, i) => { if (k >= acc / tot) n = i + 1; acc += p.length + 2; });
+  const bl = Math.floor((n - 1) / 7), vis = pal.slice(bl * 7, bl * 7 + 7), atual = (n - 1) % 7; X.font = '600 48px Poppins'; X.textAlign = 'center';
+  const lin = []; let l = []; vis.forEach(p => { if (X.measureText([...l, p].join(' ')).width > 860 && l.length) { lin.push(l); l = [p]; } else l.push(p); }); lin.push(l);
+  const y0 = H - 330, hh = lin.length * 64 + 40; X.fillStyle = 'rgba(10,8,14,0.62)'; X.beginPath(); X.roundRect(80, y0 - 20, W - 160, hh, 28); X.fill();
+  const [nome, cor] = NOME[f.quem]; X.font = 'bold 28px Poppins'; const nw = X.measureText(narra ? nome + ' · NARRAÇÃO' : nome).width + 44;
+  X.fillStyle = cor; X.beginPath(); X.roundRect(W / 2 - nw / 2, y0 - 44, nw, 46, 23); X.fill(); texto(narra ? nome + ' · NARRAÇÃO' : nome, W / 2, y0 - 21, 'bold 28px Poppins', '#14101a');
+  let idx = 0; lin.forEach((ws, li) => { const y = y0 + 44 + li * 64; X.font = '600 48px Poppins'; let x = W / 2 - X.measureText(ws.join(' ')).width / 2;
+    ws.forEach(w => { const wd = X.measureText(w + ' ').width; X.fillStyle = idx === atual ? '#ffe27a' : idx < atual ? '#ffffff' : 'rgba(255,255,255,0.55)'; X.textAlign = 'left'; X.fillText(w, x, y); x += wd; idx++; }); });
+  X.textAlign = 'center';
+}
+export function abertura(X, W, H, t, titulo) {
+  if (t > 3.9) return; const a = t < 0.4 ? t / 0.4 : t > 3.2 ? 1 - (t - 3.2) / 0.7 : 1, s = 0.92 + 0.08 * sm(t / 0.8);
+  X.save(); X.globalAlpha = a; X.translate(W / 2, 250); X.scale(s, s); X.shadowColor = 'rgba(0,0,0,0.7)'; X.shadowBlur = 24;
+  texto('O MAESTRO', 0, -40, '96px Anton', '#f2d06b'); texto('DOS GOLPES', 0, 52, '96px Anton', '#f2d06b'); X.shadowBlur = 0;
+  X.fillStyle = '#f2d06b'; X.fillRect(-220, 112, 440, 4); texto(titulo, 0, 150, '600 32px Poppins', '#fff'); X.restore();
+}
+export function cartela(X, W, H, t, c) {
+  if (t < c.t) return; const a = cl((t - c.t) / 0.6); X.fillStyle = `rgba(6,4,10,${0.82 * a})`; X.fillRect(0, 0, W, H); X.globalAlpha = a;
+  texto('O MAESTRO', W / 2, H / 2 - 170, '92px Anton', '#f2d06b'); texto('DOS GOLPES', W / 2, H / 2 - 80, '92px Anton', '#f2d06b');
+  texto(c.texto, W / 2, H / 2 + 20, '600 40px Poppins', '#fff'); texto(c.pergunta || '', W / 2, H / 2 + 110, '600 34px Poppins', '#ffe27a'); texto('História de ficção. Conteúdo educativo.', W / 2, H / 2 + 200, '600 26px Poppins', '#aaa'); X.globalAlpha = 1;
+}
+// tela do WhatsApp genérico + celular grande com a mão segurando
+export function insertCelular(X, W, H, t, k, cel, escuro) {
+  X.fillStyle = escuro ? 'rgba(3,3,8,0.88)' : 'rgba(8,6,14,0.6)'; X.fillRect(0, 0, W, H);
+  const z = 1 + 0.05 * k; X.save(); X.translate(W / 2 + 6 * Math.sin(t * 0.7), 860 + 5 * Math.sin(t * 0.5)); X.scale(z, z); X.rotate(0.015 * Math.sin(t * 0.6));
+  X.save(); X.shadowColor = 'rgba(0,0,0,0.6)'; X.shadowBlur = 60; X.shadowOffsetY = 20; X.beginPath(); X.roundRect(-290, -560, 580, 1120, 84); X.fillStyle = '#f3a6c4'; X.fill(); X.restore();
+  X.beginPath(); X.roundRect(-290, -560, 580, 1120, 84); X.strokeStyle = '#b8607f'; X.lineWidth = 6; X.stroke();
+  X.beginPath(); X.roundRect(-264, -534, 528, 1068, 64); X.fillStyle = '#0b141a'; X.fill(); X.save(); X.clip();
+  X.fillStyle = '#1f2c33'; X.fillRect(-264, -534, 528, 130); elipse(-196, -466, 36, 36, '#5b7a6e'); texto('+55 11 9****-**21', -144, -480, 'bold 32px Poppins', '#e9edef', 'left'); texto('online', -144, -440, '24px Poppins', '#8696a0', 'left');
+  let y = -370; for (const m of cel.msgs) { if (t < m.t) continue; X.font = '28px Poppins'; const tw = m.audio ? 420 : Math.min(470, X.measureText(m.txt).width + 44), x = m.eu ? 244 - tw : -244;
+    const ap = cl((t - m.t) / 0.25); X.globalAlpha = ap; X.beginPath(); X.roundRect(x, y + (1 - ap) * 20, tw, 76, 20); X.fillStyle = m.eu ? '#005c4b' : '#202c33'; X.fill();
+    if (m.audio) { const pr = cl((t - m.t) / m.dur); texto('▶', x + 30, y + 38, '34px Poppins', '#e9edef'); X.fillStyle = '#8696a0'; X.fillRect(x + 70, y + 36, 300, 6); X.fillStyle = '#53bdeb'; X.fillRect(x + 70, y + 36, 300 * pr, 6); elipse(x + 70 + 300 * pr, y + 39, 13, 13, '#53bdeb'); }
+    else texto(m.txt, x + 22, y + 39, '28px Poppins', '#e9edef', 'left'); X.globalAlpha = 1; y += 92; }
+  const p = cel.pix; if (p && t > p.t) { X.fillStyle = 'rgba(0,0,0,0.9)'; X.fillRect(-264, -534, 528, 1068);
+    if (t < p.ok) { texto(p.valor, 0, -140, 'bold 44px Poppins', '#e9edef'); texto(p.para, 0, -80, '30px Poppins', '#8696a0'); X.beginPath(); X.roundRect(-190, 80, 380, 100, 50); X.fillStyle = '#00a884'; X.fill(); texto('CONFIRMAR PIX', 0, 130, 'bold 36px Poppins', '#fff');
+      const d = cl((t - p.t - 1.2) / (p.ok - p.t - 1.2)); elipse(60 + (1 - d) * 120, 150 + (1 - d) * 300, 46, 60, 'rgba(217,160,122,0.95)'); }
+    else { const s = sm((t - p.ok) / 0.3); elipse(0, -120, 90 * s, 90 * s, '#00a884'); X.beginPath(); X.moveTo(-40, -120); X.lineTo(-10, -88); X.lineTo(44, -150); X.strokeStyle = '#fff'; X.lineWidth = 16; X.lineCap = 'round'; X.stroke(); texto('Pix enviado', 0, 30, 'bold 44px Poppins', '#e9edef');
+      const r = (t - p.ok) * 700; if (r < 700) { X.strokeStyle = `rgba(255,255,255,${1 - r / 700})`; X.lineWidth = 8; X.beginPath(); X.arc(0, 130, r, 0, 7); X.stroke(); } } }
+  X.restore();
+  X.restore();
+  // mãos de quem segura (Dona Cida)
+  elipse(W / 2 + 300, 1460, 130, 160, '#d9a07a', '#8a5a3c', 5); elipse(W / 2 - 300, 1460, 130, 160, '#d9a07a', '#8a5a3c', 5); elipse(W / 2 - 236, 1250, 44, 74, '#d9a07a', '#8a5a3c', 5);
+}

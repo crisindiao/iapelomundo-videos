@@ -1,0 +1,43 @@
+# Estúdio 2D — O Maestro dos Golpes
+
+Série em animação 2D ilustrada, desenhada inteira em código (HTML5 Canvas + JavaScript). Sem bibliotecas pagas, sem IA de imagem ou vídeo. Vozes: Fish Audio (modelo grátis).
+
+## Por que Canvas puro (e não PixiJS/GSAP)
+- Canvas 2D já dá curvas de Bézier, gradientes, recortes, padrões de tecido e modos de mistura de luz, que é o que o estilo pede.
+- PixiJS ajudaria com milhares de sprites; aqui são poucos personagens desenhados por vetor, então não compensa a dependência.
+- GSAP serve para animar elementos da página; nossa animação é uma função do tempo (`render(t)`), o que permite gravar quadro a quadro com áudio exato. Usamos curvas de suavização próprias.
+
+## Estrutura
+```
+player.html            player genérico: lê o episódio, monta cenas, câmera, legendas; modo render (1080x1920) e modo celular (540x960 tocando com áudio)
+rec.js                 grava quadro a quadro (Playwright + ffmpeg), em partes paralelas
+mix.py                 mixagem: vozes + trilha gerada por cena + efeitos nos eventos + ducking
+teste_celular.js       teste de desempenho emulando Android (Pixel 7, CPU 4x mais lenta)
+lib/draw.js            primitivas: caminhos com contorno, gradientes, sombras, cápsulas de membros, cores
+lib/rig2d.js           rig compartilhado: esqueleto 2D, cabeça com giro, olhos com pálpebras, sobrancelhas, 6 bocas, mãos com 6 gestos
+lib/characters2d.js    fichas do elenco (Dona Cida, Lia, Benê): medidas, cores, roupas com padrão de tecido, cabelos, acessórios
+lib/motion2d.js        poses, caminhada, respiração, gestos na fala, reação de quem escuta, 12 emoções, piscadas, lip sync por sílaba
+lib/sets2d.js          cenários em camadas com paralaxe, luz e ambiente animado: cozinha (noite), escritório (manhã), loja (noite)
+lib/overlay2d.js       legenda de novela com destaque da palavra, abertura, cartela final, tela do celular
+episodios/ep1.json     roteiro do episódio 1: falas (com envelope da voz), elenco por cena, ações, emoções, olhar, planos de câmera
+```
+
+## Como fazer um episódio novo
+1. Gerar as vozes no Fish e o arquivo de falas (texto, quem fala, início, duração, envelope).
+2. Copiar `ep1.json`; mudar `falas`, `cenas` (quem está em cada cenário, posição), `acoes`, `emocoes`, `olhar`, `planos`.
+3. Personagem novo = uma ficha em `characters2d.js`. Cenário novo = uma função em `sets2d.js`. O rig e os movimentos são os mesmos.
+4. Conferir quadros: `node rec.js amostras "player.html?ep=episodios/epN.json" 2,10,20`.
+5. Vídeo: `node rec.js parte "player.html?ep=..." 0 1000 p0.mp4` (e as outras partes), `python3 mix.py ...`, juntar com ffmpeg.
+
+Referência rápida — planos: `{t, cena, alvo: "bene" | [x,y], dy, zoom: [de, para], tremor, transicao: "fade" | "flash", insert, escuro, narracao}`.
+Poses: `empe, celular, maosNaMesa, aflita, maosNaBoca, apontarR, queixo, caneta, lupa, maoNoPeito, andar`.
+Emoções: `neutra, alegria, carinho, tristeza, medo, surpresa, desconfianca, raiva, preocupacao, tensa, seria, decidida`.
+
+## Desempenho (medido)
+- Render 1080x1920: cerca de 60–110 ms por quadro; episódio de 65 s fica pronto em ~3 min.
+- Celular (emulação Pixel 7, CPU 4x mais lenta, sem placa de vídeo): ~15 quadros por segundo no modo leve. Num celular real o canvas usa a placa de vídeo, então deve ser mais rápido, mas isso não foi medido num aparelho de verdade.
+
+## Limitações
+- Os personagens ficam sempre de frente (giro leve de cabeça); não há vista de perfil nem caminhada de lado.
+- Lip sync por letra estimada no tempo da fala, não por análise fonética do áudio.
+- O acabamento depende de desenho em código: para um salto maior de qualidade, um ilustrador pode desenhar as peças (cabeça, olhos, bocas, mãos) em SVG e o rig passa a montar essas peças.
