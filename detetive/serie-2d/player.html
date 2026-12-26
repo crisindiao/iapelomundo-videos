@@ -73,8 +73,8 @@ function render(t) {
   if (tr === 'flash' && t - pl.t < 0.2) { X.fillStyle = `rgba(255,255,255,${0.8 * (1 - (t - pl.t) / 0.2)})`; X.fillRect(0, 0, W, H); }
   if (!GRAO) { GRAO = document.createElement('canvas'); GRAO.width = GRAO.height = 256; const g = GRAO.getContext('2d'), d = g.createImageData(256, 256); for (let i = 0; i < d.data.length; i += 4) { const v = Math.random() * 255; d.data[i] = d.data[i + 1] = d.data[i + 2] = v; d.data[i + 3] = 14; } g.putImageData(d, 0, 0); }
   X.save(); X.globalCompositeOperation = 'overlay'; X.fillStyle = X.createPattern(GRAO, 'repeat'); X.translate((t * 977) % 256, (t * 613) % 256); X.fillRect(-256, -256, W + 512, H + 512); X.restore();
-  OV.abertura(X, W, H, t, EP.titulo); const f = falaEm(t); OV.legenda(X, W, H, f, t, f && pl.narracao && f.quem === pl.narracao);
-  if (EP.cartela) OV.cartela(X, W, H, t, EP.cartela);
+  OV.abertura(X, W, H, t, EP.titulo, EP.temporada); const f = falaEm(t); OV.legenda(X, W, H, f, t, f && pl.narracao && f.quem === pl.narracao);
+  if (EP.cartela) OV.cartela(X, W, H, t, EP.cartela, EP.temporada);
   return C;
 }
 window.render = t => render(t).toDataURL('image/jpeg', 0.92);

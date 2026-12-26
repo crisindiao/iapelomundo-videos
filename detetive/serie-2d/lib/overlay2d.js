@@ -13,16 +13,19 @@ export function legenda(X, W, H, f, t, narra) {
     ws.forEach(w => { const wd = X.measureText(w + ' ').width; X.fillStyle = idx === atual ? '#ffe27a' : idx < atual ? '#ffffff' : 'rgba(255,255,255,0.55)'; X.textAlign = 'left'; X.fillText(w, x, y); x += wd; idx++; }); });
   X.textAlign = 'center';
 }
-export function abertura(X, W, H, t, titulo) {
+export function abertura(X, W, H, t, titulo, temporada = 'Temporada 1 · O Maestro dos Golpes', serie = 'DETETIVE DA GRANA') {
   if (t > 3.9) return; const a = t < 0.4 ? t / 0.4 : t > 3.2 ? 1 - (t - 3.2) / 0.7 : 1, s = 0.92 + 0.08 * sm(t / 0.8);
-  X.save(); X.globalAlpha = a; X.translate(W / 2, 250); X.scale(s, s); X.shadowColor = 'rgba(0,0,0,0.7)'; X.shadowBlur = 24;
-  texto('O MAESTRO', 0, -40, '96px Anton', '#f2d06b'); texto('DOS GOLPES', 0, 52, '96px Anton', '#f2d06b'); X.shadowBlur = 0;
-  X.fillStyle = '#f2d06b'; X.fillRect(-220, 112, 440, 4); texto(titulo, 0, 150, '600 32px Poppins', '#fff'); X.restore();
+  X.save(); X.globalAlpha = a; X.fillStyle = lg(0, 0, 0, 520, [[0, 'rgba(6,4,10,0.75)'], [0.7, 'rgba(6,4,10,0.45)'], [1, 'rgba(6,4,10,0)']]); X.fillRect(0, 0, W, 520); X.restore();
+  X.save(); X.globalAlpha = a; X.translate(W / 2, 230); X.scale(s, s); X.shadowColor = 'rgba(0,0,0,0.7)'; X.shadowBlur = 24;
+  texto('DETETIVE', 0, -46, '100px Anton', '#f2d06b'); texto('DA GRANA', 0, 50, '100px Anton', '#f2d06b'); X.shadowBlur = 0;
+  X.fillStyle = '#f2d06b'; X.fillRect(-230, 112, 460, 4);
+  texto(temporada, 0, 150, '600 32px Poppins', '#ffffff'); texto(titulo, 0, 196, '600 28px Poppins', 'rgba(255,255,255,0.85)'); X.restore();
 }
-export function cartela(X, W, H, t, c) {
+export function cartela(X, W, H, t, c, temporada = 'Temporada 1 · O Maestro dos Golpes') {
   if (t < c.t) return; const a = cl((t - c.t) / 0.6); X.fillStyle = `rgba(6,4,10,${0.82 * a})`; X.fillRect(0, 0, W, H); X.globalAlpha = a;
-  texto('O MAESTRO', W / 2, H / 2 - 170, '92px Anton', '#f2d06b'); texto('DOS GOLPES', W / 2, H / 2 - 80, '92px Anton', '#f2d06b');
-  texto(c.texto, W / 2, H / 2 + 20, '600 40px Poppins', '#fff'); texto(c.pergunta || '', W / 2, H / 2 + 110, '600 34px Poppins', '#ffe27a'); texto('História de ficção. Conteúdo educativo.', W / 2, H / 2 + 200, '600 26px Poppins', '#aaa'); X.globalAlpha = 1;
+  texto('DETETIVE', W / 2, H / 2 - 230, '96px Anton', '#f2d06b'); texto('DA GRANA', W / 2, H / 2 - 135, '96px Anton', '#f2d06b');
+  texto(temporada, W / 2, H / 2 - 50, '600 32px Poppins', '#ffffff');
+  texto(c.texto, W / 2, H / 2 + 40, '600 40px Poppins', '#fff'); texto(c.pergunta || '', W / 2, H / 2 + 125, '600 34px Poppins', '#ffe27a'); texto('História de ficção. Conteúdo educativo.', W / 2, H / 2 + 210, '600 26px Poppins', '#aaa'); X.globalAlpha = 1;
 }
 // tela do WhatsApp genérico + celular grande com a mão segurando
 export function insertCelular(X, W, H, t, k, cel, escuro) {
