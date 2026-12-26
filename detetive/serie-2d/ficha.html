@@ -1,0 +1,29 @@
+<!DOCTYPE html><html lang="pt-BR"><head><meta charset="utf-8"><title>Folha de modelo — O Maestro dos Golpes</title>
+<style>html,body{margin:0;background:#f4efe6}canvas{width:100%;height:auto;display:block}</style></head><body><canvas id="c" width="2400" height="3000"></canvas>
+<script type="module">
+// Folha de modelo (model sheet): cada personagem em pose neutra com régua de altura, 8 expressões e as 9 bocas.
+// Gerada pelo mesmo código dos episódios — se algo mudar no rig ou na ficha, muda aqui também (é a referência de consistência).
+import { usar, texto, traco } from './lib/draw.js';
+import { desenharPersonagem, desenharCabeca } from './lib/rig2d.js';
+import { ELENCO } from './lib/characters2d.js';
+import { EMOCOES, POSES } from './lib/motion2d.js';
+const C = document.getElementById('c'), X = C.getContext('2d'); usar(X);
+await Promise.all([new FontFace('Anton', 'url(Anton.ttf)').load(), new FontFace('Poppins', 'url(Poppins-Bold.ttf)', { weight: '600' }).load()].map(p => p.then(f => document.fonts.add(f))));
+X.fillStyle = '#f4efe6'; X.fillRect(0, 0, 2400, 3000);
+texto('O MAESTRO DOS GOLPES — FOLHA DE MODELO', 1200, 70, '70px Anton', '#2a2030');
+const ids = ['cida', 'lia', 'bene'], EMOS = ['neutra', 'alegria', 'tristeza', 'medo', 'surpresa', 'desconfianca', 'raiva', 'preocupacao'], BOCAS = ['A', 'E', 'I', 'O', 'U', 'M', 'F', 'L', '-'];
+const rosto = (e, forma = '-', aberto = 0) => ({ ...EMOCOES.neutra, ...EMOCOES[e], olhX: 0, olhY: 0, aberto, forma });
+ids.forEach((id, i) => {
+  const f = ELENCO[id], y0 = 160 + i * 950;
+  X.fillStyle = i % 2 ? '#ece5d8' : '#f8f3ea'; X.fillRect(0, y0 - 30, 2400, 930);
+  texto(f.nome.toUpperCase(), 760, y0 + 20, '54px Anton', '#2a2030');
+  // régua de altura e pose neutra (mesma escala para todos)
+  for (let k = 0; k <= 8; k++) { traco([[60, y0 + 870 - k * 100], [90, y0 + 870 - k * 100]], '#999', 3); }
+  desenharPersonagem(f, { ...POSES.empe, x: 330, y: y0 + 870, escala: 0.55, vira: 0 }, rosto('neutra'), 0);
+  // expressões (cabeça)
+  EMOS.forEach((e, k) => { X.save(); X.translate(760 + (k % 4) * 300, y0 + 210 + Math.floor(k / 4) * 330); X.scale(0.55, 0.55); desenharCabeca(f, rosto(e), { vira: 0 }, 0); X.restore(); texto(e, 760 + (k % 4) * 300, y0 + 370 + Math.floor(k / 4) * 330, '600 26px Poppins', '#444'); });
+  // bocas (lip sync)
+  BOCAS.forEach((b, k) => { X.save(); X.translate(2040 + (k % 3) * 120 - 120, y0 + 140 + Math.floor(k / 3) * 230); X.scale(0.32, 0.32); desenharCabeca(f, rosto('neutra', b, b === '-' || b === 'M' ? 0 : 0.9), { vira: 0 }, 0); X.restore(); texto(b === '-' ? 'repouso' : b, 2040 + (k % 3) * 120 - 120, y0 + 235 + Math.floor(k / 3) * 230, '600 22px Poppins', '#444'); });
+});
+window.ready = true;
+</script></body></html>

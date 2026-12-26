@@ -71,7 +71,7 @@ export function sobrancelha(x, y, w, st, lado, f) {
 // ---------- bocas (lip sync): A, E, I, O, U, M (b/m/p), F (f/v), L (l/n/t/d), descanso
 const BOCAS = { A: [1.0, 1.0], E: [0.5, 1.22], I: [0.32, 1.3], O: [0.78, 0.62], U: [0.45, 0.5], M: [0, 0.95], F: [0.2, 1.05], L: [0.42, 1.0], '-': [0, 1] };
 export function boca(x, y, w, st, f) {
-  const X = D.X, [abB, lgB] = BOCAS[st.forma || '-'], ab = abB * st.aberto, k = cl(st.aberto * 1.5);
+  const X = D.X, b1 = BOCAS[st.forma || '-'], b2 = BOCAS[st.formaB || st.forma || '-'], mx = st.mixB || 0, abB = lerp(b1[0], b2[0], mx), lgB = lerp(b1[1], b2[1], mx), ab = abB * st.aberto, k = cl(st.aberto * 1.5);
   const ww = w * lerp(1, lgB, k) * (1 + 0.12 * Math.max(0, st.sorriso)), sor = st.sorriso, as = st.assim || 0;
   const cyL = -sor * w * 0.3 + as * w * 0.15, cyR = -sor * w * 0.3 - as * w * 0.2, ah = ab * w * 0.95;
   X.save(); X.translate(x, y);
@@ -135,11 +135,12 @@ export function desenharPersonagem(f, p, st, t) {
   X.restore(); X.restore();
 }
 export function desenharCabeca(f, st, p, t) {
-  const X = D.X, C = f.cabeca, vira = p.vira || 0, L = escuro(f.pele, 0.45); st.pele = f.pele;
-  if (f.cabeloTras) f.cabeloTras(X, st, vira);
+  const X = D.X, C = f.cabeca, vira = cl(p.vira || 0, -0.42, 0.42), L = escuro(f.pele, 0.45); st.pele = f.pele;
+  const lag = cl(p.lagCabelo || 0, -0.08, 0.08), comAtraso = (fn, k = 1) => { X.save(); X.translate(0, -C.h * 0.6); X.rotate(-lag * k); X.translate(0, C.h * 0.6); fn(); X.restore(); };
+  if (f.cabeloTras) comAtraso(() => f.cabeloTras(X, st, vira), 1.4);
   [-1, 1].forEach(l => { const ex = l * C.w * 0.98 + vira * 18, ey = C.orelhaY || 10; forma([[ex, ey - 46], [ex + l * 38, ey - 40, ex + l * 40, ey + 30, ex + l * 6, ey + 46], [ex - l * 14, ey + 20, ex - l * 10, ey - 30, ex, ey - 46]], escuro(f.pele, 0.08), L, 5);
     traco([[ex + l * 6, ey - 26], [ex + l * 24, ey - 10, ex + l * 12, ey + 22]], escuro(f.pele, 0.3), 5); });
-  const w = C.w, h = C.h, mj = C.mandibula, qx = C.queixo, bo = C.bochecha || 1;
+  const w = C.w, h = C.h, mj = C.mandibula, qx = C.queixo + (st.aberto || 0) * 0.07, bo = C.bochecha || 1;
   const rosto = [[-w, -h * 0.25], [-w * 1.03 * bo, h * 0.42, -w * mj, h * 0.96, 0, h * qx], [w * mj, h * 0.96, w * 1.03 * bo, h * 0.42, w, -h * 0.25], [w * 0.98, -h * 1.04, -w * 0.98, -h * 1.04, -w, -h * 0.25]];
   forma(rosto, lg(-w, -h, w * 0.8, h, [[0, claro(f.pele, 0.14)], [0.6, f.pele], [1, escuro(f.pele, 0.1)]]));
   dentro(rosto, () => {
@@ -155,12 +156,12 @@ export function desenharCabeca(f, st, p, t) {
   forma(rosto, null, L, 6);
   // luz de recorte na borda do lado iluminado
   X.save(); caminho(rosto); X.clip(); X.strokeStyle = 'rgba(255,236,200,0.35)'; X.lineWidth = 14; X.beginPath(); X.moveTo(w * 0.4, -h * 0.98); X.bezierCurveTo(w * 0.95, -h * 0.85, w * 1.05, h * 0.1, w * 0.7, h * 0.75); X.stroke(); X.restore();
-  if (f.cabeloMeio) f.cabeloMeio(X, st, vira);
+  if (f.cabeloMeio) comAtraso(() => f.cabeloMeio(X, st, vira), 0.5);
   const ox = C.olhoX, oy = C.olhoY, dv = vira * w * 0.22;
   sobrancelha(-ox + dv, oy - C.olhoR * 2.1, C.olhoR * 1.45, st, -1, f); sobrancelha(ox + dv, oy - C.olhoR * 2.1, C.olhoR * 1.45, st, 1, f);
   olho(-ox + dv, oy, C.olhoR, st, -1, { ...f, esc: 1 - Math.max(0, vira) * 0.25 }); olho(ox + dv, oy, C.olhoR, st, 1, { ...f, esc: 1 + Math.min(0, vira) * 0.25 });
   f.nariz(X, dv * 1.3, C, L, st);
-  boca(dv * 1.1, C.bocaY, C.bocaW, st, f);
-  if (f.cabeloFrente) f.cabeloFrente(X, st, vira);
+  boca(dv * 1.1, C.bocaY + (st.aberto || 0) * 6, C.bocaW, st, f);
+  if (f.cabeloFrente) comAtraso(() => f.cabeloFrente(X, st, vira), 1.0);
   if (f.acessorios) f.acessorios(X, st, vira, dv);
 }

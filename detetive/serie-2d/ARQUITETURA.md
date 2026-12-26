@@ -43,6 +43,14 @@ Emoções: `neutra, alegria, carinho, tristeza, medo, surpresa, desconfianca, ra
 - Gestos escolhidos pela fala: pergunta → explica (palmas), "eu/minha" → mão no peito, contagem → conta nos dedos, exclamação → punho. Transições com leve passagem do ponto. Quem escuta acena.
 - Câmera: desfoque do fundo nos closes (fundo desenhado em resolução menor e ampliado, rápido no celular), inclinação de câmera nos momentos de tensão, grão de filme sutil.
 
+## Atuação e consistência (v3)
+- Cada fala no JSON pode ter `intencao` (pergunta, explica, alerta, revela, pede, consola, acusa, desabafa, narra), `emocao`, `alvo` (personagem ou "camera"), `enfase` (palavras-chave) e `reacoes` ({personagem: emoção}).
+- O motor transforma isso em atuação: respira antes de falar; olhos vão para o alvo antes da cabeça; gesto com fases (preparo → golpe na palavra de ênfase → pausa → retorno); aceno e sobrancelha na ênfase; inclina a cabeça na pergunta; "não" balança a cabeça; olha para cima "pensando" antes de revelar. Quem escuta olha para quem fala, pisca no início da fala do outro e reage com a emoção indicada, com atraso natural.
+- Sem anotação, o motor escolhe sozinho (pontuação, palavras fortes, números).
+- Ficha `atuacao` por personagem (mesma em todos os episódios): energia dos gestos, gestos preferidos por intenção, ritmo de piscar, inclinação habitual, inquietude e tique nas pausas (Benê ajeita os óculos, Dona Cida leva a mão ao peito, Lia é mais inquieta e expansiva).
+- Naturalidade: boca emenda uma forma na outra (coarticulação), queixo desce quando a boca abre, antebraço e mão chegam depois do braço, cabelo balança com atraso quando a cabeça mexe, microssacadas do olhar.
+- Consistência: giro de cabeça limitado (o rosto não deforma), proporções e cores fixas na ficha, e `ficha.html` gera a folha de modelo (pose neutra com régua, 8 expressões, 9 bocas) direto do código dos episódios.
+
 ## Desempenho (medido)
 - Render 1080x1920: cerca de 60–110 ms por quadro; episódio de 65 s fica pronto em ~3 min.
 - Celular (emulação Pixel 7, CPU 4x mais lenta, sem placa de vídeo): ~10 quadros por segundo no modo leve (v2; era ~15 na v1). Num celular real o canvas usa a placa de vídeo, então deve ser mais rápido, mas isso não foi medido num aparelho de verdade.

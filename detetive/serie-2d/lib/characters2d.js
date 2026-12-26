@@ -54,6 +54,7 @@ function narizOrg(X, dx, y, esc, pele, L, largura = 1, comp = 1) {
 export const ELENCO = {
   // ---------------- DONA CIDA, 67
   cida: {
+    atuacao: { energia: 0.55, piscar: 3.6, inclinaHabito: 0.03, gestos: { pergunta: 'pede', fala: 'peito', desabafa: 'peito', explica: 'maoMeia' }, tique: { cada: 9, gesto: 'peito' } },
     nome: 'Dona Cida', pele: '#d9a07a', olho: '#6b4426', labio: '#a4524a', corSobr: '#9a948c', gross: 13, largura: 1.15,
     cabeca: { w: 188, h: 196, mandibula: 0.62, queixo: 1.02, olhoX: 74, olhoY: 6, olhoR: 30, bocaY: 128, bocaW: 46, blush: true },
     tronco: 400, ombros: 175, braco: 220, antebraco: 205, perna: 250, pescoco: 52, punho: true,
@@ -83,6 +84,7 @@ export const ELENCO = {
   },
   // ---------------- LIA, 19
   lia: {
+    atuacao: { energia: 1.0, piscar: 2.4, inquieto: 1.8, gestos: { fala: 'explica', desabafa: 'pede' } },
     nome: 'Lia', pele: '#8a5533', olho: '#3a2414', labio: '#6b3a30', corSobr: '#1d120b', gross: 14, largura: 0.95, cilios: true,
     cabeca: { w: 172, h: 188, mandibula: 0.5, queixo: 1.04, olhoX: 70, olhoY: 4, olhoR: 31, bocaY: 122, bocaW: 40 },
     tronco: 390, ombros: 158, braco: 225, antebraco: 210, perna: 285, pescoco: 44, punho: true,
@@ -111,6 +113,7 @@ export const ELENCO = {
   },
   // ---------------- BENÊ ROCHA, 45 (detetive)
   bene: {
+    atuacao: { energia: 0.7, piscar: 3.9, gestos: { explica: 'conta', revela: 'aponta', fala: 'maoMeia', pede: 'palmasCima' }, tique: { cada: 7.5, gesto: 'oculos' } },
     nome: 'Benê', pele: '#b98460', olho: '#4a2f18', labio: '#7a4636', corSobr: '#241f1b', gross: 18, largura: 1.08,
     cabeca: { w: 176, h: 214, mandibula: 0.85, queixo: 1.0, olhoX: 74, olhoY: 0, olhoR: 27, bocaY: 150, bocaW: 44, orelhaY: 0 },
     tronco: 430, ombros: 190, braco: 240, antebraco: 220, perna: 290, pescoco: 54, punho: true,

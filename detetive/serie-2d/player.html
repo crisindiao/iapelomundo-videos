@@ -28,7 +28,8 @@ const OBJ = {
 const CENAS = {};
 for (const [nome, c] of Object.entries(EP.cenas)) {
   const set = SETS[c.set](), elenco = [];
-  for (const [id, e] of Object.entries(c.elenco)) elenco.push({ id, e, f: ELENCO[id], ctl: controlador(id, e, F, e.semente || id.length * 1.3) });
+  const posDe = (id, t) => { const e = c.elenco[id]; if (!e) return null; let pos = e.pos; for (const a of e.acoes || []) { if (t < a.t) break; if (a.pose === 'andar') { const k = sm(cl((t - a.t) / a.dur)); pos = [lerp(a.de[0], a.para[0], k), lerp(a.de[1], a.para[1], k)]; } else if (a.pos) pos = a.pos; } return pos; };
+  for (const [id, e] of Object.entries(c.elenco)) elenco.push({ id, e, f: ELENCO[id], ctl: controlador(id, e, F, e.semente || id.length * 1.3, ELENCO[id].atuacao, (q, t) => (e.de !== undefined && t < e.de) ? null : posDe(q, t)) });
   CENAS[nome] = { set, elenco, c };
 }
 const planoIdx = t => { let i = 0; EP.planos.forEach((p, j) => { if (t >= p.t) i = j; }); return i; };
