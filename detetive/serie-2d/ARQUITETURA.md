@@ -33,6 +33,16 @@ Referência rápida — planos: `{t, cena, alvo: "bene" | [x,y], dy, zoom: [de, 
 Poses: `empe, celular, maosNaMesa, aflita, maosNaBoca, apontarR, queixo, caneta, lupa, maoNoPeito, andar`.
 Emoções: `neutra, alegria, carinho, tristeza, medo, surpresa, desconfianca, raiva, preocupacao, tensa, seria, decidida`.
 
+## Refinamento v2 (aplicado a todos os personagens)
+- Membros orgânicos: lados em curva de músculo, sombra do lado oposto à luz, brilho de recorte e dobras de tecido no cotovelo.
+- Mãos: palma em curva, dedos em duas falanges com nó, polegar; gestos relaxada, punho, segura, aponta, aberta, explica, conta.
+- Olhos: íris em camadas com fibras, pupila que dilata no medo, dois brilhos, pálpebra com espessura que acompanha o olhar, dobra da pálpebra, olheira, pés de galinha nos mais velhos.
+- Sobrancelhas com fios e parte interna independente (tristeza/medo). Marcas de expressão: rugas da testa, nariz franzido, bochecha que sobe no sorriso, sulco nasolabial, canto da boca assimétrico.
+- Boca: 9 formas (A, E, I, O, U, M, F, L, descanso), lábio superior com arco do cupido, inferior com brilho, dentes, língua. Lip sync com antecipação de 60 ms e energia suavizada.
+- Cabelo: massas orgânicas com contorno irregular, textura de cachos em traços e brilho (sem bolinhas repetidas). Narizes com ponte iluminada, asas e narinas.
+- Gestos escolhidos pela fala: pergunta → explica (palmas), "eu/minha" → mão no peito, contagem → conta nos dedos, exclamação → punho. Transições com leve passagem do ponto. Quem escuta acena.
+- Câmera: desfoque do fundo nos closes (fundo desenhado em resolução menor e ampliado, rápido no celular), inclinação de câmera nos momentos de tensão, grão de filme sutil.
+
 ## Desempenho (medido)
 - Render 1080x1920: cerca de 60–110 ms por quadro; episódio de 65 s fica pronto em ~3 min.
 - Celular (emulação Pixel 7, CPU 4x mais lenta, sem placa de vídeo): ~15 quadros por segundo no modo leve. Num celular real o canvas usa a placa de vídeo, então deve ser mais rápido, mas isso não foi medido num aparelho de verdade.
