@@ -1,0 +1,15 @@
+{"ep": "ep3", "inicio": 0.15, "falas": [
+ {"quem": "cida", "txt": "Celular de cinco mil por oitocentos e noventa e nove? Só no Pix?", "pausa": 0.25, "intencao": "pergunta", "emocao": "surpresa", "enfase": ["cinco", "oitocentos", "Pix"]},
+ {"quem": "golp", "txt": "Últimas duas unidades, dona. Faz o Pix agora que eu separo o seu.", "telefone": true, "pausa": 0.25, "intencao": "pede", "emocao": "seria", "enfase": ["Últimas", "agora"]},
+ {"quem": "cida", "txt": "Lia, olha que pechincha! Vou comprar agora.", "pausa": 0.2, "intencao": "explica", "emocao": "alegria", "alvo": "lia", "enfase": ["pechincha"]},
+ {"quem": "lia", "txt": "Vó, para! Não paga ainda!", "pausa": 0.6, "intencao": "alerta", "emocao": "medo", "alvo": "cida", "enfase": ["para"]},
+ {"quem": "bene", "txt": "Oitenta por cento mais barato, só no Pix, e uma loja que ninguém conhece.", "pausa": 0.3, "intencao": "conta", "emocao": "seria", "alvo": "cida", "enfase": ["Oitenta", "Pix", "ninguém"]},
+ {"quem": "bene", "txt": "Isso não é promoção. É isca.", "pausa": 0.3, "intencao": "alerta", "emocao": "decidida", "alvo": "cida", "enfase": ["isca"]},
+ {"quem": "cida", "txt": "Mas o site era tão bonito...", "pausa": 0.3, "intencao": "desabafa", "emocao": "tristeza", "alvo": "bene"},
+ {"quem": "bene", "txt": "Antes de pagar, pesquisa o CNPJ da loja e a reputação dela.", "pausa": 0.25, "intencao": "explica", "emocao": "decidida", "enfase": ["CNPJ", "reputação"]},
+ {"quem": "bene", "txt": "Preço bom demais e pressa pra pagar no Pix? Desconfie.", "pausa": 0.5, "intencao": "alerta", "emocao": "decidida", "enfase": ["demais", "Desconfie"]},
+ {"quem": "lia", "txt": "Detetive... essas fotos do site são da vitrine da Conecta Já.", "pausa": 0.25, "intencao": "revela", "emocao": "surpresa", "alvo": "bene", "enfase": ["vitrine", "Conecta"]},
+ {"quem": "lia", "txt": "A loja onde eu trabalho.", "pausa": 0.3, "intencao": "desabafa", "emocao": "medo", "alvo": "bene"},
+ {"quem": "bene", "txt": "Então o caminho do golpe passa pela sua loja.", "pausa": 0.9, "intencao": "revela", "emocao": "desconfianca", "alvo": "lia", "enfase": ["sua", "loja"]},
+ {"quem": "bene", "txt": "No próximo episódio: ganhe por curtida.", "pausa": 0.2, "intencao": "narra"}
+]}

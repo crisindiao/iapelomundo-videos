@@ -35,7 +35,7 @@ export function insertCelular(X, W, H, t, k, cel, escuro) {
   X.beginPath(); X.roundRect(-290, -560, 580, 1120, 84); X.strokeStyle = cel.borda || '#b8607f'; X.lineWidth = 6; X.stroke();
   X.beginPath(); X.roundRect(-264, -534, 528, 1068, 64); X.fillStyle = '#0b141a'; X.fill(); X.save(); X.clip();
   if (cel.chamada) { chamada(X, t, cel.chamada); X.restore(); X.restore(); maos(X, W, cel.pele); return; }
-  X.fillStyle = '#1f2c33'; X.fillRect(-264, -534, 528, 130); elipse(-196, -466, 36, 36, '#5b7a6e'); texto('+55 11 9****-**21', -144, -480, 'bold 32px Poppins', '#e9edef', 'left'); texto('online', -144, -440, '24px Poppins', '#8696a0', 'left');
+  X.fillStyle = '#1f2c33'; X.fillRect(-264, -534, 528, 130); elipse(-196, -466, 36, 36, '#5b7a6e'); texto(cel.contato || '+55 11 9****-**21', -144, -480, 'bold 32px Poppins', '#e9edef', 'left'); texto(cel.status || 'online', -144, -440, '24px Poppins', '#8696a0', 'left');
   let y = -370; for (const m of cel.msgs) { if (t < m.t) continue; X.font = '28px Poppins'; const tw = m.audio ? 420 : Math.min(470, X.measureText(m.txt).width + 44), x = m.eu ? 244 - tw : -244;
     const ap = cl((t - m.t) / 0.25); X.globalAlpha = ap; X.beginPath(); X.roundRect(x, y + (1 - ap) * 20, tw, 76, 20); X.fillStyle = m.eu ? '#005c4b' : '#202c33'; X.fill();
     if (m.audio) { const pr = cl((t - m.t) / m.dur); texto('▶', x + 30, y + 38, '34px Poppins', '#e9edef'); X.fillStyle = '#8696a0'; X.fillRect(x + 70, y + 36, 300, 6); X.fillStyle = '#53bdeb'; X.fillRect(x + 70, y + 36, 300 * pr, 6); elipse(x + 70 + 300 * pr, y + 39, 13, 13, '#53bdeb'); }

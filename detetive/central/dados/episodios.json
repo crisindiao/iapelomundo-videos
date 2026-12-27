@@ -310,5 +310,56 @@
   },
   "analisado": "2026-12-27 10:31",
   "versao": 4
+ },
+ {
+  "ep": "ep3",
+  "titulo": "Episódio 3 · A loja que sumiu",
+  "duracao": 50.3,
+  "personagens": [
+   "bene",
+   "cida",
+   "golp",
+   "lia"
+  ],
+  "gancho": "Celular de cinco mil por oitocentos e noventa e nove? Só no Pix?",
+  "roteiro": [
+   "cida: Celular de cinco mil por oitocentos e noventa e nove? Só no Pix?",
+   "golp: Últimas duas unidades, dona. Faz o Pix agora que eu separo o seu.",
+   "cida: Lia, olha que pechincha! Vou comprar agora.",
+   "lia: Vó, para! Não paga ainda!",
+   "bene: Oitenta por cento mais barato, só no Pix, e uma loja que ninguém conhece.",
+   "bene: Isso não é promoção. É isca.",
+   "cida: Mas o site era tão bonito...",
+   "bene: Antes de pagar, pesquisa o CNPJ da loja e a reputação dela.",
+   "bene: Preço bom demais e pressa pra pagar no Pix? Desconfie.",
+   "lia: Detetive... essas fotos do site são da vitrine da Conecta Já.",
+   "lia: A loja onde eu trabalho.",
+   "bene: Então o caminho do golpe passa pela sua loja.",
+   "bene: No próximo episódio: ganhe por curtida."
+  ],
+  "tema": "loja falsa com preço baixo demais",
+  "estilo_edicao": "13 planos, -14.5 LUFS",
+  "publicado": "2026-12-28 12:00",
+  "plataformas": [
+   "tiktok",
+   "youtube"
+  ],
+  "nota": 8.2,
+  "notas": {
+   "gancho": 10,
+   "retencao": 6.0,
+   "storytelling": 8.5,
+   "emocao": 9.8,
+   "clareza": 7.9,
+   "originalidade": 8.0,
+   "animacao": 7.5,
+   "visual": 8.0,
+   "edicao": 8.1,
+   "compartilhamento": 7.5,
+   "comentarios": 7.5,
+   "seguidores": 9
+  },
+  "analisado": "2026-12-27 11:11",
+  "versao": 1
  }
 ]
