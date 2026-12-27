@@ -60,7 +60,7 @@ def importar(arq):
 
 
 def retencao_real():
-    tk = [m for m in S.ler("metricas", []) if m["plataforma"] == "tiktok" and (m.get("alcance") or 0) > 0
+    tk = [m for m in S.ler("metricas", []) if m["plataforma"] == "tiktok" and (m.get("alcance") or m.get("views") or 0) > 0
           and m.get("tempo_medio") is not None]
     if not tk:
         return {}

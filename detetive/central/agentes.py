@@ -373,8 +373,8 @@ class AnalistaMetricas(Agente):
             if not v:
                 rel[plat] = "sem dados de vídeos" + (" (canal não publica no Instagram)" if plat == "instagram" else "")
                 continue
-            completos = [m for m in v if (m.get("alcance") or 0) > 0]
-            incompletos = [m["titulo"] for m in v if not (m.get("alcance") or 0)]
+            completos = [m for m in v if (m.get("alcance") or m.get("views") or 0) > 0]
+            incompletos = [m["titulo"] for m in v if not (m.get("alcance") or m.get("views") or 0)]
             base = completos or v
             ord_ = sorted(base, key=lambda m: -m["views"])
             tm = [m["tempo_medio"] / m["duracao"] for m in base if m.get("tempo_medio") and m.get("duracao")]
@@ -398,7 +398,8 @@ class AnalistaMetricas(Agente):
         fatos, correl, hip = [], [], []
         tk = rel.get("tiktok")
         if isinstance(tk, dict):
-            fatos.append(f"TikTok: tempo médio assistido {tk['tempo_medio_assistido']}s; os vídeos têm 30–44s (fato, {tk['com_dados_completos']} vídeos).")
+            durs = [m["duracao"] for m in met if m["plataforma"] == "tiktok" and m.get("duracao")]
+            fatos.append(f"TikTok: tempo médio assistido {tk['tempo_medio_assistido']}s em vídeos de {min(durs):.0f}–{max(durs):.0f}s, ou {100 * tk['fracao_assistida']:.0f}% do vídeo (fato, {tk['com_dados_completos']} vídeo(s)).")
             fatos.append(f"{tk['origem_foryou'] * 100:.0f}% das views vêm do Para Você: o algoritmo entrega, o público sai cedo (fato).")
             fatos.append(f"Total de {tk['compartilhamentos']} compartilhamentos e {tk['comentarios']} comentários no período (fato).")
             correl.append("Vídeos com gancho de data/valor imediato (gasolina, salário mínimo) tiveram mais views (correlação, amostra pequena).")
@@ -424,7 +425,7 @@ class EspecialistaHorarios(Agente):
         met = [m for m in self.s.ler("metricas", []) if m.get("data_hora")]
         proprio = {}
         for plat in ("tiktok", "youtube"):
-            v = [m for m in met if m["plataforma"] == plat and (m.get("alcance") or 0) > 0]
+            v = [m for m in met if m["plataforma"] == plat and (m.get("alcance") or m.get("views") or 0) > 0]
             por_faixa = {}
             for m in v:
                 h = int(m["data_hora"][11:13])
@@ -539,7 +540,7 @@ class DiretorEstrategia(Agente):
             divergencias.append(dict(
                 tema="Duração do episódio",
                 posicoes={"retencao": "encurtar para 40–45s", "storytelling": "manter todas as etapas da história"},
-                evidencia=f"tempo médio real {real['tiktok_tempo_medio']}s em vídeos de 30–44s; abandono acontece no início, não no fim",
+                evidencia=f"tempo médio real {real['tiktok_tempo_medio']}s em vídeos de ~{real.get('tiktok_duracao_media', 0):.0f}s; o abandono acontece no início, não no fim",
                 decisao="Prioridade 1 é o gancho (onde o público sai). Ep. 2 testa 45–50s com conflito no 1º segundo; comparar tempo médio com o Ep. 1."))
         # prioriza tarefas abertas do episódio
         abertas = [m for m in self.bus.todas() if m.get("episodio") == ep and m["status"] in ("aberta", "em_andamento")

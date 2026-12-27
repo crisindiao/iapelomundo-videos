@@ -1,1 +1,23 @@
-[]
+[
+ {
+  "plataforma": "tiktok",
+  "data_hora": "2026-12-26 10:04",
+  "titulo": "O filho de número novo | Ep. 1",
+  "duracao": 65,
+  "views": 91,
+  "likes": 0,
+  "comentarios": 0,
+  "compart": 0,
+  "alcance": "",
+  "conclusao": 0.000252,
+  "tempo_medio": 7,
+  "foryou": 0.908,
+  "perfil": 0.092,
+  "busca": 0,
+  "salvos": 0,
+  "serie": "ep1",
+  "importado": "2026-12-27 02:58",
+  "fonte": "metricool_serie_2026-12-27.csv",
+  "tema": "outros"
+ }
+]
