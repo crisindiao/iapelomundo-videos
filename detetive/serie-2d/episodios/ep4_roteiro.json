@@ -1,0 +1,128 @@
+{
+ "ep": "ep4",
+ "inicio": 0.15,
+ "falas": [
+  {
+   "quem": "golp",
+   "txt": "Parabéns! Você curtiu três vídeos e ganhou trinta reais no Pix.",
+   "telefone": true,
+   "pausa": 0.25,
+   "intencao": "explica",
+   "emocao": "alegria",
+   "enfase": [
+    "trinta",
+    "Pix"
+   ]
+  },
+  {
+   "quem": "golp",
+   "txt": "Pra liberar a tarefa VIP de mil reais, deposita só duzentos.",
+   "telefone": true,
+   "pausa": 0.4,
+   "intencao": "pede",
+   "emocao": "seria",
+   "enfase": [
+    "mil",
+    "deposita",
+    "duzentos"
+   ]
+  },
+  {
+   "quem": "lia",
+   "txt": "Um cliente da loja caiu nisso. Depositou dois mil e não sacou nada.",
+   "pausa": 0.3,
+   "intencao": "desabafa",
+   "emocao": "preocupacao",
+   "alvo": "bene",
+   "enfase": [
+    "dois",
+    "nada"
+   ]
+  },
+  {
+   "quem": "bene",
+   "txt": "Primeiro eles pagam pouco, pra você confiar.",
+   "pausa": 0.2,
+   "intencao": "explica",
+   "emocao": "seria",
+   "alvo": "lia",
+   "enfase": [
+    "pouco",
+    "confiar"
+   ]
+  },
+  {
+   "quem": "bene",
+   "txt": "Depois pedem depósito pra liberar o ganho grande.",
+   "pausa": 0.3,
+   "intencao": "conta",
+   "emocao": "desconfianca",
+   "alvo": "lia",
+   "enfase": [
+    "depósito"
+   ]
+  },
+  {
+   "quem": "bene",
+   "txt": "Trabalho que pede dinheiro antes não é trabalho. É golpe.",
+   "pausa": 0.25,
+   "intencao": "alerta",
+   "emocao": "decidida",
+   "enfase": [
+    "antes",
+    "golpe"
+   ]
+  },
+  {
+   "quem": "bene",
+   "txt": "Nunca pague pra receber. Sai do grupo e denuncia.",
+   "pausa": 0.5,
+   "intencao": "alerta",
+   "emocao": "decidida",
+   "enfase": [
+    "Nunca",
+    "denuncia"
+   ]
+  },
+  {
+   "quem": "lia",
+   "txt": "Detetive... olha quem tá nesse grupo.",
+   "pausa": 0.25,
+   "intencao": "revela",
+   "emocao": "surpresa",
+   "alvo": "bene",
+   "enfase": [
+    "grupo"
+   ]
+  },
+  {
+   "quem": "lia",
+   "txt": "Gente da Vila Aurora inteira. Até a minha vó.",
+   "pausa": 0.3,
+   "intencao": "desabafa",
+   "emocao": "medo",
+   "alvo": "bene",
+   "enfase": [
+    "inteira",
+    "vó"
+   ]
+  },
+  {
+   "quem": "bene",
+   "txt": "O bairro todo num grupo só. Isso não é acaso.",
+   "pausa": 0.9,
+   "intencao": "revela",
+   "emocao": "desconfianca",
+   "enfase": [
+    "todo",
+    "acaso"
+   ]
+  },
+  {
+   "quem": "bene",
+   "txt": "No próximo episódio: o boleto perfeito.",
+   "pausa": 0.2,
+   "intencao": "narra"
+  }
+ ]
+}
