@@ -121,13 +121,31 @@ export function escritorio() {
 function sombraR(fn) { const c = X(); c.save(); c.shadowColor = 'rgba(0,0,0,0.35)'; c.shadowBlur = 14; c.shadowOffsetY = 6; fn(); c.restore(); }
 
 // ================= LOJA CONECTA JÁ À NOITE (bancada de conserto, só mãos aparecem) =================
+function sombraCulpado(c, t) {
+  const g = Math.min(1, Math.max(0, (t - (window.TPROG || 0)) / 3)), sw = Math.sin(t * 2) * 10, cx = 1150 + sw, cy = 760 - 60 * g, K = 0.92 + 0.12 * g;  // a sombra cresce: alguém se aproxima
+  const corpo = (k0, alfa, borda) => { const k = k0 * K; c.save(); c.fillStyle = `rgba(2,4,8,${alfa})`; c.beginPath();
+    // cabeça com laterais raspadas (topo mais alto e lados retos)
+    c.moveTo(cx - 150 * k, cy + 40 * k); c.lineTo(cx - 150 * k, cy - 70 * k); c.quadraticCurveTo(cx - 140 * k, cy - 210 * k, cx, cy - 220 * k);
+    c.quadraticCurveTo(cx + 140 * k, cy - 210 * k, cx + 150 * k, cy - 70 * k); c.lineTo(cx + 150 * k, cy + 40 * k);
+    c.quadraticCurveTo(cx + 120 * k, cy + 170 * k, cx + 60 * k, cy + 200 * k);           // queixo
+    c.lineTo(cx + 70 * k, cy + 260 * k); c.quadraticCurveTo(cx + 420 * k, cy + 300 * k, cx + 520 * k, cy + 560 * k);   // ombro direito
+    c.lineTo(cx + 560 * k, cy + 1300); c.lineTo(cx - 560 * k, cy + 1300); c.lineTo(cx - 520 * k, cy + 560 * k);
+    c.quadraticCurveTo(cx - 420 * k, cy + 300 * k, cx - 70 * k, cy + 260 * k); c.lineTo(cx - 60 * k, cy + 200 * k);
+    c.quadraticCurveTo(cx - 120 * k, cy + 170 * k, cx - 150 * k, cy + 40 * k); c.closePath(); c.fill(); if (borda) { c.strokeStyle = 'rgba(60,255,154,0.35)'; c.lineWidth = 6; c.stroke(); } c.restore(); };
+  corpo(1.12, 0.25); corpo(1.05, 0.35); corpo(1.0, 0.85, true);   // bordas suaves (sombra difusa)
+  // fone na orelha: o único brilho na sombra
+  c.save(); c.fillStyle = 'rgba(60,255,154,0.55)'; c.beginPath(); c.arc(cx + 150 * K, cy - 10 * K, 14, 0, 7); c.fill(); c.restore();
+}
+
 export function loja() {
   return {
     nome: 'loja', grade: { lift: [0, 0.01, 0.04], tint: 'rgba(20,60,120,0.12)' },
     camadas: [
       { prof: 0.2, fn: t => { const c = X(); ret(-400, 0, 2800, CHAO + 600, lg(0, 0, 0, CHAO, [[0, '#0b1220'], [1, '#162235']]));
         for (let i = 0; i < 4; i++) for (let k = 0; k < 6; k++) { rr(100 + k * 300, 300 + i * 260, 220, 200, 8, '#0f1a2c', '#22344f', 3); rr(140 + k * 300, 330 + i * 260, 60, 120, 10, '#111', '#333', 3); }
-        texto('CONECTA JÁ', 1000, 200, '120px Anton', 'rgba(60,255,170,0.18)'); } },
+        texto('CONECTA JÁ', 1000, 200, '120px Anton', 'rgba(60,255,170,0.18)');
+        // sombra do culpado projetada na parede pela luz da tela (identidade escondida até o Ep. 7)
+        sombraCulpado(c, t); } },
     ],
     frente: [
       { prof: 1.0, fn: t => { const c = X(), top = 1500; ret(-400, top, 2800, 1100, lg(0, top, 0, top + 600, [[0, '#2a2a2e'], [1, '#141416']]), '#000', 4);
