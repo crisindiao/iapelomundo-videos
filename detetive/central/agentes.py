@@ -354,9 +354,76 @@ class DiretorEdicao(Agente):
             nova = self.enviar("estudio_animacao", m["problema"], m["evidencia"], m["tarefa"], m["prioridade"], m["episodio"], origem=m["id"])
             self.bus.atualizar(m["id"], "em_andamento", f"Incluído nas recomendações e encaminhado ao estúdio como {nova['id']}")
             rec.insert(0, f"[{m['de']}] {m['tarefa']} ({m['evidencia']})")
+        plano = self.plano_efeitos(ctx, planos)
         return self.registrar(ep, dict(
             resumo=f"{len(dur_planos)} planos, média {statistics.mean(dur_planos):.1f}s, mais longo {max(dur_planos):.1f}s; {lufs} LUFS",
-            cortes_por_10s=round(10 * len(dur_planos) / dur, 1), recomendacoes=rec))
+            cortes_por_10s=round(10 * len(dur_planos) / dur, 1), recomendacoes=rec, plano_efeitos=plano))
+
+    # ---- direção de efeitos (catálogo em dados/efeitos.json; decisão de Crystian em 29/12/2026:
+    #      "deixe esses efeitos registrados e os agentes decidem qual é melhor")
+    def plano_efeitos(self, ctx, planos):
+        cat = self.s.ler("efeitos", {}).get("efeitos", [])
+        if not cat:
+            return "catálogo de efeitos vazio"
+        E = {x["id"]: x for x in cat}
+        ep, epj = ctx["ep"], ctx.get("ep_json", {})
+        falas = epj.get("falas", [])
+        fim = (ctx["fatos"].get("cartela_t") or ctx["fatos"]["duracao"]) - 0.5
+        sempre = [x["id"] for x in cat if x["status"] == "aprovado"]
+        viradas = [t for t in sorted(epj.get("sons", {}).get("impacto", [])) if 0.6 < t < fim][:2]
+        cand = {}
+        def quer(id_, t, motivo, peso=1):
+            x = E.get(id_)
+            if not x or x["status"] != "testavel" or t is None or t >= fim:
+                return
+            if id_ == "glitch" and t < 1.5:   # Crystian: glitch na abertura ficou estranho
+                return
+            c = cand.setdefault(id_, dict(id=id_, nome=x["nome"], pontos=0, momentos=[], motivo=motivo))
+            c["pontos"] += peso; c["momentos"].append(round(t, 2))
+        for f in falas:
+            t, txt, q = f.get("ini"), f.get("txt", "").lower(), f.get("quem")
+            if re.search(r"r\$|\breais\b|\bmil\b|\d", txt):
+                quer("numero_subindo", t, "fala com valor em dinheiro", 2)
+            if f.get("telefone"):
+                quer("tela_dividida", t, "ligação do golpista com a vítima", 2)
+            if f.get("emocao") == "medo":
+                quer("coracao", t, "vítima com medo")
+            if f.get("intencao") == "revela":
+                quer("silencio_dramatico", t - 0.4, "revelação logo depois", 2)
+                quer("carimbo", t, "revelação do golpe")
+            if q == "bene" and re.search(PALAVRAS_LICAO, txt):
+                quer("checklist", t, "ação de proteção do Benê", 2)
+            if q == "golp" and re.search(r"agora|só hoje|últimas|rápido", txt):
+                quer("contador_tempo", t, "pressa do golpista")
+            if re.search(r"pix", txt) and q in ("cida", "lia", "golp"):
+                quer("plim_pix", t, "pagamento por Pix na cena")
+        for a, b in zip(planos[:-1], planos[1:]):
+            if b - a > 5.5:
+                quer("aproximacao_lenta", a, f"plano parado de {b - a:.1f}s", 2)
+        esc = [p.get("t") for p in epj.get("planos", []) if p.get("cena") == "escritorio"]
+        if esc:  # uma vez por episódio (o cenário já tem listras de persiana)
+            quer("luz_volumetrica", esc[0], "cena no escritório do Benê (testado em 28/12)")
+            quer("particulas_poeira", esc[0], "cena no escritório do Benê (testado em 28/12)")
+        usados = [u for x in self.s.ler("efeitos_uso", []) for u in x.get("testes", [])]
+        ja = {u["id"] for u in usados}
+        # prioriza o que a cena mais pede; entre empates, o que nunca foi testado
+        ordem = sorted(cand.values(), key=lambda c: (-c["pontos"], c["id"] in ja))
+        testes = []
+        for c in ordem[:2]:
+            c["implementado"] = E[c["id"]]["implementado"]
+            testes.append(c)
+            if not c["implementado"]:
+                self.enviar("estudio_animacao", f"Efeito novo escolhido: {c['nome']}",
+                            f"{ep}: {c['motivo']} em {', '.join(mmss(m) for m in c['momentos'][:3])}",
+                            f"Implementar '{c['id']}' em detetive/serie-2d/efeitos_cinema.py (grátis, numpy/opencv/ffmpeg), "
+                            "testar num trecho, aplicar só nesses momentos e marcar implementado=true em dados/efeitos.json.",
+                            "baixa", ep)
+        plano = dict(sempre=sempre, viradas=viradas, testes=testes,
+                     nunca=[x["id"] for x in cat if x["status"] == "reprovado"],
+                     candidatos=[f"{c['id']} ({c['pontos']})" for c in ordem])
+        self.s.anexar("efeitos_uso", dict(ep=ep, quando=agora(), sempre=sempre, viradas=viradas,
+                                          testes=[dict(id=c["id"], momentos=c["momentos"], motivo=c["motivo"]) for c in testes]))
+        return plano
 
 
 # ---------------------------------------------------------------- 8

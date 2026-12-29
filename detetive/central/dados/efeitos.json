@@ -1,0 +1,620 @@
+{
+ "atualizado": "2026-12-29",
+ "regras": {
+  "aprovado": "Crystian aprovou: usar em todo episódio (via efeitos_cinema.py).",
+  "testavel": "Agentes podem escolher quando a cena pede; no máximo 2 testáveis novos por episódio; registrar no relatório o porquê.",
+  "reprovado": "Nunca usar sem Crystian pedir de novo."
+ },
+ "efeitos": [
+  {
+   "id": "aproximacao_lenta",
+   "nome": "Aproximação lenta (push-in)",
+   "categoria": "camera",
+   "faz": "A câmera chega devagar no rosto",
+   "quando_usar": "Fala importante ou plano parado > 5 s",
+   "nao_usar": "",
+   "status": "testavel",
+   "implementado": false
+  },
+  {
+   "id": "zoom_impacto",
+   "nome": "Zoom de impacto",
+   "categoria": "camera",
+   "faz": "Zoom rápido de até 10% na revelação",
+   "quando_usar": "Revelação / sons.impacto (máx. 2 por ep.)",
+   "nao_usar": "Na cartela final; mais de 2 por episódio",
+   "status": "aprovado",
+   "implementado": true
+  },
+  {
+   "id": "parallax",
+   "nome": "Profundidade (parallax)",
+   "categoria": "camera",
+   "faz": "Fundo se move mais devagar que o personagem",
+   "quando_usar": "Planos abertos do escritório ou da loja",
+   "nao_usar": "",
+   "status": "testavel",
+   "implementado": false
+  },
+  {
+   "id": "camera_na_mao",
+   "nome": "Câmera na mão",
+   "categoria": "camera",
+   "faz": "Tremor leve",
+   "quando_usar": "Pânico da vítima (curto)",
+   "nao_usar": "Nas falas do Benê",
+   "status": "testavel",
+   "implementado": false
+  },
+  {
+   "id": "giro_holandes",
+   "nome": "Ângulo inclinado",
+   "categoria": "camera",
+   "faz": "Câmera torta alguns graus",
+   "quando_usar": "Quando o golpe dá certo / desorientação",
+   "nao_usar": "",
+   "status": "testavel",
+   "implementado": false
+  },
+  {
+   "id": "zoom_out_revelacao",
+   "nome": "Zoom out de revelação",
+   "categoria": "camera",
+   "faz": "Abre o plano mostrando algo escondido",
+   "quando_usar": "Pista escondida no cenário",
+   "nao_usar": "",
+   "status": "testavel",
+   "implementado": false
+  },
+  {
+   "id": "chicote",
+   "nome": "Chicote (whip pan)",
+   "categoria": "camera",
+   "faz": "Giro rápido para o lado com borrão",
+   "quando_usar": "Troca de lugar (cozinha → escritório)",
+   "nao_usar": "",
+   "status": "testavel",
+   "implementado": false
+  },
+  {
+   "id": "foco_rack",
+   "nome": "Troca de foco",
+   "categoria": "camera",
+   "faz": "Desfoca um personagem e foca outro",
+   "quando_usar": "Dois personagens no plano, reação",
+   "nao_usar": "",
+   "status": "testavel",
+   "implementado": false
+  },
+  {
+   "id": "close_extremo",
+   "nome": "Close extremo",
+   "categoria": "camera",
+   "faz": "Só os olhos ou a tela do celular",
+   "quando_usar": "Momento de desconfiança",
+   "nao_usar": "",
+   "status": "testavel",
+   "implementado": false
+  },
+  {
+   "id": "camera_lenta",
+   "nome": "Câmera lenta",
+   "categoria": "camera",
+   "faz": "Desacelera 1–2 s",
+   "quando_usar": "O dedo indo apertar CONFIRMAR PIX",
+   "nao_usar": "",
+   "status": "testavel",
+   "implementado": false
+  },
+  {
+   "id": "transicao_whoosh",
+   "nome": "Whoosh no corte",
+   "categoria": "transicao",
+   "faz": "Som de passagem em cada corte",
+   "quando_usar": "Todo corte de cena",
+   "nao_usar": "",
+   "status": "aprovado",
+   "implementado": true
+  },
+  {
+   "id": "transicao_borrao",
+   "nome": "Borrão de zoom no corte",
+   "categoria": "transicao",
+   "faz": "Borrão rápido na virada de plano",
+   "quando_usar": "Todo corte de cena",
+   "nao_usar": "",
+   "status": "aprovado",
+   "implementado": true
+  },
+  {
+   "id": "corte_seco",
+   "nome": "Corte seco no silêncio",
+   "categoria": "transicao",
+   "faz": "Corta o som e a imagem de uma vez",
+   "quando_usar": "Logo antes da revelação",
+   "nao_usar": "",
+   "status": "testavel",
+   "implementado": false
+  },
+  {
+   "id": "fade_preto",
+   "nome": "Fade para o preto",
+   "categoria": "transicao",
+   "faz": "Escurece e volta",
+   "quando_usar": "Passagem de tempo",
+   "nao_usar": "",
+   "status": "testavel",
+   "implementado": false
+  },
+  {
+   "id": "cortina_deslizante",
+   "nome": "Cortina deslizante",
+   "categoria": "transicao",
+   "faz": "Uma imagem empurra a outra",
+   "quando_usar": "Antes/depois, golpe x verdade",
+   "nao_usar": "",
+   "status": "testavel",
+   "implementado": false
+  },
+  {
+   "id": "vazamento_luz",
+   "nome": "Vazamento de luz",
+   "categoria": "transicao",
+   "faz": "Clarão quente atravessa a tela",
+   "quando_usar": "Virada positiva (resolveu o golpe)",
+   "nao_usar": "",
+   "status": "testavel",
+   "implementado": false
+  },
+  {
+   "id": "match_cut",
+   "nome": "Match cut",
+   "categoria": "transicao",
+   "faz": "Corta entre formas iguais (tela → tela)",
+   "quando_usar": "Celular de um personagem para o de outro",
+   "nao_usar": "",
+   "status": "testavel",
+   "implementado": false
+  },
+  {
+   "id": "zoom_atraves",
+   "nome": "Zoom através da tela",
+   "categoria": "transicao",
+   "faz": "Entra dentro da tela do celular",
+   "quando_usar": "Mostrar a mensagem / site do golpe",
+   "nao_usar": "",
+   "status": "testavel",
+   "implementado": false
+  },
+  {
+   "id": "dissolve",
+   "nome": "Dissolve",
+   "categoria": "transicao",
+   "faz": "Uma imagem derrete na outra",
+   "quando_usar": "Lembrança ou flashback",
+   "nao_usar": "",
+   "status": "testavel",
+   "implementado": false
+  },
+  {
+   "id": "cortina_fio",
+   "nome": "Transição pelo fio vermelho",
+   "categoria": "transicao",
+   "faz": "O fio do quadro leva à próxima cena",
+   "quando_usar": "Investigação do Benê",
+   "nao_usar": "",
+   "status": "testavel",
+   "implementado": false
+  },
+  {
+   "id": "flash_branco",
+   "nome": "Flash branco",
+   "categoria": "transicao",
+   "faz": "Clarão rápido de 2 quadros",
+   "quando_usar": "Descoberta",
+   "nao_usar": "",
+   "status": "testavel",
+   "implementado": false
+  },
+  {
+   "id": "tela_preta_texto",
+   "nome": "Tela preta com texto",
+   "categoria": "transicao",
+   "faz": "Preto com frase curta",
+   "quando_usar": "Final de episódio / suspense",
+   "nao_usar": "",
+   "status": "testavel",
+   "implementado": false
+  },
+  {
+   "id": "bloom_halation",
+   "nome": "Bloom + halation",
+   "categoria": "luz",
+   "faz": "Brilho saindo das luzes",
+   "quando_usar": "Episódio todo, leve",
+   "nao_usar": "",
+   "status": "aprovado",
+   "implementado": true
+  },
+  {
+   "id": "luz_volumetrica",
+   "nome": "Luz volumétrica",
+   "categoria": "luz",
+   "faz": "Feixe de luz visível",
+   "quando_usar": "Escritório do Benê",
+   "nao_usar": "",
+   "status": "testavel",
+   "implementado": false
+  },
+  {
+   "id": "flash_descoberta",
+   "nome": "Flash de descoberta",
+   "categoria": "luz",
+   "faz": "Brilho rápido no rosto",
+   "quando_usar": "Quando o Benê entende o golpe",
+   "nao_usar": "",
+   "status": "testavel",
+   "implementado": false
+  },
+  {
+   "id": "neon_piscando",
+   "nome": "Neon piscando",
+   "categoria": "luz",
+   "faz": "Luz do letreiro falha",
+   "quando_usar": "Loja / rua à noite",
+   "nao_usar": "",
+   "status": "testavel",
+   "implementado": false
+  },
+  {
+   "id": "luz_tela",
+   "nome": "Luz da tela no rosto",
+   "categoria": "luz",
+   "faz": "Rosto iluminado pelo celular",
+   "quando_usar": "Vítima lendo mensagem à noite",
+   "nao_usar": "",
+   "status": "testavel",
+   "implementado": false
+  },
+  {
+   "id": "sombra_persiana",
+   "nome": "Sombra de persiana",
+   "categoria": "luz",
+   "faz": "Listras de sombra (noir)",
+   "quando_usar": "Escritório, clima de detetive",
+   "nao_usar": "",
+   "status": "testavel",
+   "implementado": false
+  },
+  {
+   "id": "lens_flare",
+   "nome": "Reflexo de lente",
+   "categoria": "luz",
+   "faz": "Reflexo da luz na lente",
+   "quando_usar": "Abertura / cartela",
+   "nao_usar": "",
+   "status": "testavel",
+   "implementado": false
+  },
+  {
+   "id": "pulso_luz",
+   "nome": "Pulso de luz",
+   "categoria": "luz",
+   "faz": "A luz respira devagar",
+   "quando_usar": "Suspense",
+   "nao_usar": "",
+   "status": "testavel",
+   "implementado": false
+  },
+  {
+   "id": "cor_cinema",
+   "nome": "Cor de cinema",
+   "categoria": "cor",
+   "faz": "Sombras esverdeadas, luzes quentes",
+   "quando_usar": "Episódio todo",
+   "nao_usar": "",
+   "status": "aprovado",
+   "implementado": true
+  },
+  {
+   "id": "vinheta",
+   "nome": "Vinheta",
+   "categoria": "cor",
+   "faz": "Bordas mais escuras",
+   "quando_usar": "Episódio todo",
+   "nao_usar": "",
+   "status": "aprovado",
+   "implementado": true
+  },
+  {
+   "id": "grao_filme",
+   "nome": "Grão de filme",
+   "categoria": "cor",
+   "faz": "Textura leve de filme",
+   "quando_usar": "Episódio todo",
+   "nao_usar": "",
+   "status": "aprovado",
+   "implementado": true
+  },
+  {
+   "id": "lente_cromatica",
+   "nome": "Lente leve",
+   "categoria": "cor",
+   "faz": "Separação de cor bem leve nas bordas",
+   "quando_usar": "Episódio todo",
+   "nao_usar": "",
+   "status": "aprovado",
+   "implementado": true
+  },
+  {
+   "id": "cor_por_clima",
+   "nome": "Cor por clima",
+   "categoria": "cor",
+   "faz": "Golpe frio/roxo, solução quente",
+   "quando_usar": "Episódios com virada de clima",
+   "nao_usar": "",
+   "status": "testavel",
+   "implementado": false
+  },
+  {
+   "id": "pb_flashback",
+   "nome": "Preto e branco no flashback",
+   "categoria": "cor",
+   "faz": "Lembrança sem cor",
+   "quando_usar": "Flashback",
+   "nao_usar": "",
+   "status": "testavel",
+   "implementado": false
+  },
+  {
+   "id": "dessaturar_vitima",
+   "nome": "Tirar cor na perda",
+   "categoria": "cor",
+   "faz": "A cor some quando o dinheiro vai embora",
+   "quando_usar": "Pix feito / golpe consumado",
+   "nao_usar": "",
+   "status": "testavel",
+   "implementado": false
+  },
+  {
+   "id": "cor_destaque",
+   "nome": "Só uma cor",
+   "categoria": "cor",
+   "faz": "Tudo cinza, só o vermelho/dourado fica",
+   "quando_usar": "Pista importante",
+   "nao_usar": "",
+   "status": "testavel",
+   "implementado": false
+  },
+  {
+   "id": "faixas_cinema",
+   "nome": "Faixas de cinema",
+   "categoria": "cor",
+   "faz": "Barras pretas em cima e embaixo",
+   "quando_usar": "Só na abertura ou no final",
+   "nao_usar": "Durante falas (cobre a legenda)",
+   "status": "testavel",
+   "implementado": false
+  },
+  {
+   "id": "numero_subindo",
+   "nome": "Número que sobe",
+   "categoria": "grafico",
+   "faz": "Valor contando na tela (R$ 0 → R$ 4.800)",
+   "quando_usar": "Fala com valor em R$",
+   "nao_usar": "",
+   "status": "testavel",
+   "implementado": false
+  },
+  {
+   "id": "fio_vermelho",
+   "nome": "Fio vermelho animado",
+   "categoria": "grafico",
+   "faz": "O fio do quadro se desenha",
+   "quando_usar": "Ligação entre pistas",
+   "nao_usar": "",
+   "status": "testavel",
+   "implementado": false
+  },
+  {
+   "id": "destaque_palavra",
+   "nome": "Destaque na palavra",
+   "categoria": "grafico",
+   "faz": "Palavra-chave pula na legenda",
+   "quando_usar": "PIX, GOLPE, valores",
+   "nao_usar": "",
+   "status": "testavel",
+   "implementado": false
+  },
+  {
+   "id": "carimbo",
+   "nome": "Carimbo GOLPE",
+   "categoria": "grafico",
+   "faz": "Carimbo batendo na tela",
+   "quando_usar": "Revelação do golpe",
+   "nao_usar": "",
+   "status": "testavel",
+   "implementado": false
+  },
+  {
+   "id": "checklist",
+   "nome": "Checklist animado",
+   "categoria": "grafico",
+   "faz": "Itens marcando ✓",
+   "quando_usar": "Ação de proteção do Benê",
+   "nao_usar": "",
+   "status": "testavel",
+   "implementado": false
+  },
+  {
+   "id": "circulo_pista",
+   "nome": "Círculo na pista",
+   "categoria": "grafico",
+   "faz": "Círculo vermelho desenhado",
+   "quando_usar": "Detalhe suspeito na tela",
+   "nao_usar": "",
+   "status": "testavel",
+   "implementado": false
+  },
+  {
+   "id": "contador_tempo",
+   "nome": "Relógio / contador",
+   "categoria": "grafico",
+   "faz": "Tempo correndo",
+   "quando_usar": "Pressa do golpista ('só hoje')",
+   "nao_usar": "",
+   "status": "testavel",
+   "implementado": false
+  },
+  {
+   "id": "seta_desenho",
+   "nome": "Seta desenhada à mão",
+   "categoria": "grafico",
+   "faz": "Seta apontando",
+   "quando_usar": "Mostrar onde conferir (CNPJ, beneficiário)",
+   "nao_usar": "",
+   "status": "testavel",
+   "implementado": false
+  },
+  {
+   "id": "glitch",
+   "nome": "Glitch digital",
+   "categoria": "estilo",
+   "faz": "Tela falha, cores separam",
+   "quando_usar": "Golpista / site falso (pulsos curtos)",
+   "nao_usar": "Na abertura (Crystian achou estranho em 28/12)",
+   "status": "testavel",
+   "implementado": false
+  },
+  {
+   "id": "tela_dividida",
+   "nome": "Tela dividida",
+   "categoria": "estilo",
+   "faz": "Dois lados ao mesmo tempo",
+   "quando_usar": "Ligação golpista x vítima",
+   "nao_usar": "",
+   "status": "testavel",
+   "implementado": false
+  },
+  {
+   "id": "alerta_vermelho",
+   "nome": "Alerta vermelho",
+   "categoria": "estilo",
+   "faz": "Bordas pulsando em vermelho",
+   "quando_usar": "Momento antes do Pix",
+   "nao_usar": "",
+   "status": "testavel",
+   "implementado": false
+  },
+  {
+   "id": "particulas_poeira",
+   "nome": "Partículas / poeira",
+   "categoria": "estilo",
+   "faz": "Poeira no ar",
+   "quando_usar": "Escritório do Benê",
+   "nao_usar": "",
+   "status": "testavel",
+   "implementado": false
+  },
+  {
+   "id": "congelar_quadro",
+   "nome": "Congelar quadro",
+   "categoria": "estilo",
+   "faz": "Imagem para, com texto",
+   "quando_usar": "Pergunta para o público / cliffhanger",
+   "nao_usar": "",
+   "status": "testavel",
+   "implementado": false
+  },
+  {
+   "id": "cartao_lembranca",
+   "nome": "Cartão de lembrança do ep. anterior",
+   "categoria": "estilo",
+   "faz": "Cartão 'NO EP. X' nos 1–3 s",
+   "quando_usar": "",
+   "nao_usar": "Crystian reprovou em 28/12 ('deixa quieto')",
+   "status": "reprovado",
+   "implementado": false
+  },
+  {
+   "id": "batida_grave",
+   "nome": "Batida grave",
+   "categoria": "som",
+   "faz": "Boom na revelação",
+   "quando_usar": "Junto com o zoom de impacto",
+   "nao_usar": "",
+   "status": "aprovado",
+   "implementado": true
+  },
+  {
+   "id": "plim_pix",
+   "nome": "Plim do Pix",
+   "categoria": "som",
+   "faz": "Som de Pix confirmado",
+   "quando_usar": "Tela de Pix / pagamento",
+   "nao_usar": "",
+   "status": "testavel",
+   "implementado": false
+  },
+  {
+   "id": "notificacao",
+   "nome": "Notificação",
+   "categoria": "som",
+   "faz": "Som de mensagem chegando",
+   "quando_usar": "Mensagem do golpista",
+   "nao_usar": "",
+   "status": "testavel",
+   "implementado": false
+  },
+  {
+   "id": "suspense_grave",
+   "nome": "Suspense grave (drone)",
+   "categoria": "som",
+   "faz": "Som grave contínuo",
+   "quando_usar": "Cena do golpe",
+   "nao_usar": "",
+   "status": "testavel",
+   "implementado": false
+  },
+  {
+   "id": "silencio_dramatico",
+   "nome": "Silêncio dramático",
+   "categoria": "som",
+   "faz": "Tudo cala por 0,5 s",
+   "quando_usar": "Antes da revelação",
+   "nao_usar": "",
+   "status": "testavel",
+   "implementado": false
+  },
+  {
+   "id": "coracao",
+   "nome": "Batimento cardíaco",
+   "categoria": "som",
+   "faz": "Coração acelerado",
+   "quando_usar": "Vítima com medo",
+   "nao_usar": "",
+   "status": "testavel",
+   "implementado": false
+  },
+  {
+   "id": "riser",
+   "nome": "Subida de tensão",
+   "categoria": "som",
+   "faz": "Som que cresce",
+   "quando_usar": "Antes do corte para o Benê",
+   "nao_usar": "",
+   "status": "testavel",
+   "implementado": false
+  },
+  {
+   "id": "chuva_fundo",
+   "nome": "Chuva de fundo",
+   "categoria": "som",
+   "faz": "Ambiente de chuva",
+   "quando_usar": "",
+   "nao_usar": "Crystian achou chiado estranho em 28/12",
+   "status": "reprovado",
+   "implementado": false
+  }
+ ]
+}

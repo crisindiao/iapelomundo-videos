@@ -42,6 +42,7 @@ pesquisas com fonte ─────┤
 | `dados/tendencias.json`, `concorrencia.json` | pesquisas com fonte e data |
 | `dados/horarios_referencia.json`, `calendario.json`, `experimento_horarios.json` | horários |
 | `dados/aprendizados.json`, `mudancas.json` | aprendizado contínuo |
+| `dados/efeitos.json` | catálogo de 61 efeitos (aprovado / testável / reprovado). O Diretor de Edição escolhe por episódio: aprovados sempre, viradas nos `sons.impacto` (máx. 2), até 2 testáveis que a cena pede; nunca os reprovados. Decisão gravada em `efeitos_uso.json` e no relatório (`plano_efeitos`). |
 | `analises/<ep>/` | fatos medidos e folhas de contato do vídeo |
 
 ## Comandos
