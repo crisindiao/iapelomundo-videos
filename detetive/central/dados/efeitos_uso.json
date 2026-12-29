@@ -115,5 +115,44 @@
     "motivo": "plano parado de 5.5s"
    }
   ]
+ },
+ {
+  "ep": "ep5",
+  "quando": "2026-12-29 14:39",
+  "sempre": [
+   "zoom_impacto",
+   "transicao_whoosh",
+   "transicao_borrao",
+   "bloom_halation",
+   "cor_cinema",
+   "vinheta",
+   "grao_filme",
+   "lente_cromatica",
+   "batida_grave"
+  ],
+  "viradas": [
+   14.6,
+   32.2
+  ],
+  "testes": [
+   {
+    "id": "silencio_dramatico",
+    "momentos": [
+     11.63,
+     25.8,
+     31.82
+    ],
+    "motivo": "revelação logo depois"
+   },
+   {
+    "id": "aproximacao_lenta",
+    "momentos": [
+     0,
+     11.9,
+     35.9
+    ],
+    "motivo": "plano parado de 5.5s"
+   }
+  ]
  }
 ]

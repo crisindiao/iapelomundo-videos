@@ -46,5 +46,50 @@
   "importado": "2026-12-29 09:52",
   "fonte": "vidiq_publico_tiktok_2026-12-29.csv",
   "tema": "outros"
+ },
+ {
+  "plataforma": "youtube",
+  "data_hora": "2026-12-26 10:00",
+  "titulo": "O filho de número novo | Ep. 1",
+  "duracao": 65,
+  "views": 198,
+  "likes": 4,
+  "comentarios": 0,
+  "tempo_medio": 39.3,
+  "conclusao": 0.604,
+  "serie": "ep1",
+  "importado": "2026-12-29 14:38",
+  "fonte": "youtube_studio_print_2026-12-29.csv",
+  "tema": "outros"
+ },
+ {
+  "plataforma": "youtube",
+  "data_hora": "2026-12-27 19:00",
+  "titulo": "A ligação do banco | Ep. 2",
+  "duracao": 48,
+  "views": 272,
+  "likes": 4,
+  "comentarios": 0,
+  "tempo_medio": 31.2,
+  "conclusao": 0.651,
+  "serie": "ep2",
+  "importado": "2026-12-29 14:38",
+  "fonte": "youtube_studio_print_2026-12-29.csv",
+  "tema": "outros"
+ },
+ {
+  "plataforma": "youtube",
+  "data_hora": "2026-12-28 12:00",
+  "titulo": "A loja que sumiu | Ep. 3",
+  "duracao": 50,
+  "views": 22,
+  "likes": 0,
+  "comentarios": 0,
+  "tempo_medio": 45.2,
+  "conclusao": 0.904,
+  "serie": "ep3",
+  "importado": "2026-12-29 14:38",
+  "fonte": "youtube_studio_print_2026-12-29.csv",
+  "tema": "outros"
  }
 ]
