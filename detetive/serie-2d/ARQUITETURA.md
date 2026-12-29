@@ -59,3 +59,12 @@ Emoções: `neutra, alegria, carinho, tristeza, medo, surpresa, desconfianca, ra
 - Os personagens ficam sempre de frente (giro leve de cabeça); não há vista de perfil nem caminhada de lado.
 - Lip sync por letra estimada no tempo da fala, não por análise fonética do áudio.
 - O acabamento depende de desenho em código: para um salto maior de qualidade, um ilustrador pode desenhar as peças (cabeça, olhos, bocas, mãos) em SVG e o rig passa a montar essas peças.
+
+## Efeitos de cinema (aprovado por Crystian em 28/12/2026) — passo obrigatório a partir do Ep. 5
+Depois do `mix.py` + loudnorm, rodar:
+`python3 detetive/serie-2d/efeitos_cinema.py <video_mixado.mp4> episodios/epN.json <video_final.mp4>`
+- Transições: borrão de zoom + whoosh em cada corte.
+- Viradas: zoom de impacto + batida grave nos `sons.impacto` (máx. 2; `--sem-viradas` se não houver revelação forte).
+- Look de cinema: cor, bloom/halation, vinheta, lente leve, grão.
+- NÃO usar: glitch, chuva/chiado, alerta vermelho, câmera tremendo.
+Conferir folha de quadros (legenda inteira, nada estourado) e -14 LUFS. O vídeo final é o que vai para a central, o GitHub e o Metricool.
