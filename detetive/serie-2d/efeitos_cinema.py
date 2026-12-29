@@ -12,12 +12,22 @@ O diretor (agente de Edição) decide as viradas: no máximo 2 por episódio; se
 revelação forte, rode com --sem-viradas.
 
 Uso: python3 efeitos_cinema.py entrada.mp4 episodios/epN.json saida.mp4 [--sem-viradas]
+     [--aproximar t1,t2] [--silencio t1,t2]
+Testes escolhidos pelo Diretor de Edição (plano_efeitos):
+  --aproximar: aproximação lenta (push-in de até 4%) do momento até o próximo corte.
+  --silencio:  silêncio dramático, a mistura cai quase a zero por 0,4 s antes da revelação.
 Grátis: só numpy + opencv + ffmpeg. Saída com áudio em -14 LUFS.
 """
 import sys, json, wave, subprocess, numpy as np, cv2
 
 src, epjson, dst = sys.argv[1:4]
 SEM_VIRADAS = "--sem-viradas" in sys.argv
+def _lista(flag):
+    if flag in sys.argv:
+        return sorted(float(x) for x in sys.argv[sys.argv.index(flag) + 1].split(",") if x)
+    return []
+APROX = _lista("--aproximar")
+SILENCIO = _lista("--silencio")
 rng = np.random.default_rng(28)
 
 def probe(path):
@@ -46,7 +56,16 @@ CUTS, DUR = detect_cuts(src)
 END_SAFE = DUR - 3.5          # cartela final fica limpa
 CUTS = [c for c in CUTS if c < END_SAFE]
 PUNCH = [p for p in PUNCH if 0.6 < p < END_SAFE]
-print(f"cortes: {[round(c,2) for c in CUTS]}  viradas: {PUNCH}")
+APROX = [p for p in APROX if p < END_SAFE]
+SILENCIO = [p for p in SILENCIO if 0.3 < p < END_SAFE]
+print(f"cortes: {[round(c,2) for c in CUTS]}  viradas: {PUNCH}  aproximar: {APROX}  silencio: {SILENCIO}")
+
+def aprox_scale(T):
+    for p in APROX:
+        nxt = min([c for c in CUTS if c > p + 0.3] + [END_SAFE])
+        if p <= T < nxt and nxt - p >= 2.0:
+            return 0.04 * (T - p) / (nxt - p)
+    return 0.0
 
 def ease(x): return 1 - (1 - x) ** 3
 def punch_scale(T):
@@ -83,7 +102,7 @@ while True:
     T = t / FPS
     f = np.frombuffer(b, np.uint8).reshape(H, W, 3).astype(np.float32) / 255
     # viradas: zoom de impacto (centro um pouco acima do meio, legenda continua inteira)
-    ps = punch_scale(T)
+    ps = punch_scale(T) + aprox_scale(T)
     if ps > 0:
         M = cv2.getRotationMatrix2D((W / 2, H * 0.42), 0, 1 + ps)
         f = cv2.warpAffine(f, M, (W, H), borderMode=cv2.BORDER_REFLECT)
@@ -137,9 +156,15 @@ for p in PUNCH: add(boom(), p, 0.55)
 with wave.open(dst + ".sfx.wav", "wb") as w:
     w.setnchannels(1); w.setsampwidth(2); w.setframerate(SR)
     w.writeframes((np.clip(out, -1, 1) * 32767).astype(np.int16).tobytes())
+# silêncio dramático: rampa de 0,08 s até 12% do volume por 0,4 s, e volta
+SIL = ""
+for p in SILENCIO:
+    a0, a1, b1, b0 = p, p + 0.08, p + 0.32, p + 0.4
+    SIL += (f",volume='if(between(t,{a0},{b0}),if(lt(t,{a1}),1-0.88*(t-{a0})/0.08,"
+            f"if(gt(t,{b1}),0.12+0.88*(t-{b1})/0.08,0.12)),1)':eval=frame")
 subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", dst + ".v.mp4", "-i", src, "-i", dst + ".sfx.wav",
                 "-filter_complex",
-                "[1:a]aresample=48000,aformat=channel_layouts=stereo[d];[2:a]aformat=channel_layouts=stereo[s];"
+                "[1:a]aresample=48000,aformat=channel_layouts=stereo" + SIL + "[d];[2:a]aformat=channel_layouts=stereo[s];"
                 "[d][s]amix=inputs=2:normalize=0,loudnorm=I=-14:TP=-1.5:LRA=11[a]",
                 "-map", "0:v", "-map", "[a]", "-c:v", "copy", "-c:a", "aac", "-b:a", "192k",
                 "-movflags", "+faststart", "-shortest", dst], check=True)

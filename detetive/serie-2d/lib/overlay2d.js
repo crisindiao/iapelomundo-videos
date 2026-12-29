@@ -41,7 +41,7 @@ export function insertCelular(X, W, H, t, k, cel, escuro) {
     if (m.audio) { const pr = cl((t - m.t) / m.dur); texto('▶', x + 30, y + 38, '34px Poppins', '#e9edef'); X.fillStyle = '#8696a0'; X.fillRect(x + 70, y + 36, 300, 6); X.fillStyle = '#53bdeb'; X.fillRect(x + 70, y + 36, 300 * pr, 6); elipse(x + 70 + 300 * pr, y + 39, 13, 13, '#53bdeb'); }
     else texto(m.txt, x + 22, y + 39, '28px Poppins', '#e9edef', 'left'); X.globalAlpha = 1; y += 92; }
   const p = cel.pix; if (p && t > p.t && !(p.ate && t > p.ate)) { X.fillStyle = 'rgba(0,0,0,0.9)'; X.fillRect(-264, -534, 528, 1068);
-    if (t < p.ok) { texto(p.valor, 0, -140, 'bold 44px Poppins', '#e9edef'); texto(p.para, 0, -80, '30px Poppins', '#8696a0'); X.beginPath(); X.roundRect(-190, 80, 380, 100, 50); X.fillStyle = '#00a884'; X.fill(); texto('CONFIRMAR PIX', 0, 130, 'bold 36px Poppins', '#fff');
+    if (t < p.ok) { texto(p.valor, 0, -140, 'bold 44px Poppins', '#e9edef'); texto(p.para, 0, -80, '30px Poppins', '#8696a0'); X.beginPath(); X.roundRect(-190, 80, 380, 100, 50); X.fillStyle = '#00a884'; X.fill(); texto(p.botao || 'CONFIRMAR PIX', 0, 130, 'bold 36px Poppins', '#fff');
       const d = cl((t - p.t - 1.2) / (p.ok - p.t - 1.2)); elipse(60 + (1 - d) * 120, 150 + (1 - d) * 300, 46, 60, 'rgba(217,160,122,0.95)'); }
     else { const s = sm((t - p.ok) / 0.3); elipse(0, -120, 90 * s, 90 * s, '#00a884'); X.beginPath(); X.moveTo(-40, -120); X.lineTo(-10, -88); X.lineTo(44, -150); X.strokeStyle = '#fff'; X.lineWidth = 16; X.lineCap = 'round'; X.stroke(); texto('Pix enviado', 0, 30, 'bold 44px Poppins', '#e9edef');
       const r = (t - p.ok) * 700; if (r < 700) { X.strokeStyle = `rgba(255,255,255,${1 - r / 700})`; X.lineWidth = 8; X.beginPath(); X.arc(0, 130, r, 0, 7); X.stroke(); } } }

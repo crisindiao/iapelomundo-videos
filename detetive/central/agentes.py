@@ -14,7 +14,7 @@ Essas tarefas ficam abertas até alguém executar e marcar com
 import re, statistics, datetime
 from nucleo import Agente, mmss, agora
 
-PALAVRAS_CONFLITO = r"pix|golpe|urgente|dinheiro|reais|r\$|mil|transfer|senha|código|caiu|perdeu"
+PALAVRAS_CONFLITO = r"pix|golpe|urgente|dinheiro|reais|r\$|mil|transfer|senha|código|caiu|perdeu|pague|pagar|boleto|vence|deposit"
 PALAVRAS_LICAO = r"antes de|nunca|liga|ligue|combina|desconfie|confira|bloqueie|não passe"
 JARGAO = r"\b(med|cnpj|cdi|selic|rotativo|ted|doc)\b"
 VALENCIA = {  # (valência -1..1, intensidade 0..1)
@@ -453,7 +453,9 @@ class AnalistaMetricas(Agente):
                 fracao_assistida=round(statistics.mean(tm), 3) if tm else None,
                 compartilhamentos=sum(m.get("compart") or 0 for m in base),
                 comentarios=sum(m.get("comentarios") or 0 for m in base),
-                origem_foryou=round(statistics.mean(m.get("foryou") or 0 for m in base), 2),
+                origem_foryou=(round(statistics.mean(m["foryou"] for m in base if m.get("foryou") is not None), 2)
+                               if any(m.get("foryou") is not None for m in base) else None),
+                com_tempo_medio=sum(1 for m in base if m.get("tempo_medio") is not None),
                 melhores=[(m["titulo"], m["views"]) for m in ord_[:3]],
                 piores=[(m["titulo"], m["views"]) for m in ord_[-3:]],
             )
@@ -466,8 +468,10 @@ class AnalistaMetricas(Agente):
         tk = rel.get("tiktok")
         if isinstance(tk, dict):
             durs = [m["duracao"] for m in met if m["plataforma"] == "tiktok" and m.get("duracao")]
-            fatos.append(f"TikTok: tempo médio assistido {tk['tempo_medio_assistido']}s em vídeos de {min(durs):.0f}–{max(durs):.0f}s, ou {100 * tk['fracao_assistida']:.0f}% do vídeo (fato, {tk['com_dados_completos']} vídeo(s)).")
-            fatos.append(f"{tk['origem_foryou'] * 100:.0f}% das views vêm do Para Você: o algoritmo entrega, o público sai cedo (fato).")
+            fatos.append(f"TikTok: tempo médio assistido {tk['tempo_medio_assistido']}s, ou {100 * tk['fracao_assistida']:.0f}% do vídeo (fato, medido em {tk['com_tempo_medio']} de {tk['videos']} vídeo(s); os demais sem tempo assistido disponível).")
+            fatos.append(f"Média de {tk['media_views']:.0f} views por episódio em {tk['videos']} episódio(s) (fato).")
+            if tk["origem_foryou"] is not None:
+                fatos.append(f"{tk['origem_foryou'] * 100:.0f}% das views vêm do Para Você onde medido (fato).")
             fatos.append(f"Total de {tk['compartilhamentos']} compartilhamentos e {tk['comentarios']} comentários no período (fato).")
             correl.append("Vídeos com gancho de data/valor imediato (gasolina, salário mínimo) tiveram mais views (correlação, amostra pequena).")
             hip.append("Abrir com o conflito no 1º segundo deve subir o tempo médio (hipótese a testar no Ep. 2).")

@@ -22,7 +22,9 @@ NUM = {"duracao", "views", "likes", "comentarios", "compart", "alcance", "conclu
 
 
 def _num(k, v):
-    if k in NUM and v not in ("", None):
+    if k in NUM:
+        if v in ("", None):
+            return None  # vazio = sem dado (não é zero)
         return float(v) if "." in v else int(v)
     return v
 

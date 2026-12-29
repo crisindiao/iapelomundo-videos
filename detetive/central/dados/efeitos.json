@@ -14,7 +14,8 @@
    "quando_usar": "Fala importante ou plano parado > 5 s",
    "nao_usar": "",
    "status": "testavel",
-   "implementado": false
+   "implementado": true,
+   "como": "efeitos_cinema.py --silencio / --aproximar (testado no Ep. 5, 29/12/2026)"
   },
   {
    "id": "zoom_impacto",
@@ -584,7 +585,8 @@
    "quando_usar": "Antes da revelação",
    "nao_usar": "",
    "status": "testavel",
-   "implementado": false
+   "implementado": true,
+   "como": "efeitos_cinema.py --silencio / --aproximar (testado no Ep. 5, 29/12/2026)"
   },
   {
    "id": "coracao",

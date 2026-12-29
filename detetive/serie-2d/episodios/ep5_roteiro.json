@@ -1,0 +1,112 @@
+{
+ "ep": "ep5",
+ "inicio": 0.15,
+ "falas": [
+  {
+   "quem": "golp",
+   "txt": "Último aviso: seu IPVA vence hoje. Pague com dez por cento de desconto.",
+   "telefone": true,
+   "pausa": 0.25,
+   "intencao": "alerta",
+   "emocao": "seria",
+   "enfase": [
+    "hoje",
+    "desconto"
+   ]
+  },
+  {
+   "quem": "cida",
+   "txt": "Desconto? O carro do Juninho tá no meu nome!",
+   "pausa": 0.2,
+   "intencao": "pergunta",
+   "emocao": "preocupacao",
+   "enfase": [
+    "Desconto"
+   ]
+  },
+  {
+   "quem": "lia",
+   "txt": "Vó, espera. Deixa o Benê ver esse boleto.",
+   "pausa": 0.5,
+   "intencao": "alerta",
+   "emocao": "preocupacao",
+   "alvo": "cida",
+   "enfase": [
+    "espera"
+   ]
+  },
+  {
+   "quem": "bene",
+   "txt": "O boleto parece perfeito. Mas quem recebe é uma tal de Ofertas Pagamentos.",
+   "pausa": 0.3,
+   "intencao": "revela",
+   "emocao": "desconfianca",
+   "alvo": "cida",
+   "enfase": [
+    "perfeito",
+    "Ofertas"
+   ]
+  },
+  {
+   "quem": "bene",
+   "txt": "Antes de pagar, confere no app do banco quem recebe e o valor.",
+   "pausa": 0.2,
+   "intencao": "conta",
+   "emocao": "decidida",
+   "enfase": [
+    "quem",
+    "valor"
+   ]
+  },
+  {
+   "quem": "bene",
+   "txt": "E tira o IPVA só no site oficial da Fazenda do seu estado.",
+   "pausa": 0.5,
+   "intencao": "alerta",
+   "emocao": "decidida",
+   "enfase": [
+    "oficial",
+    "Fazenda"
+   ]
+  },
+  {
+   "quem": "lia",
+   "txt": "Detetive, olha a hora que chegou: nove da noite.",
+   "pausa": 0.2,
+   "intencao": "revela",
+   "emocao": "surpresa",
+   "alvo": "bene",
+   "enfase": [
+    "nove"
+   ]
+  },
+  {
+   "quem": "lia",
+   "txt": "Igual a todos os boletos falsos do bairro.",
+   "pausa": 0.3,
+   "intencao": "desabafa",
+   "emocao": "medo",
+   "alvo": "bene",
+   "enfase": [
+    "todos"
+   ]
+  },
+  {
+   "quem": "bene",
+   "txt": "Nove da noite... a hora em que a Conecta Já fecha.",
+   "pausa": 0.9,
+   "intencao": "revela",
+   "emocao": "desconfianca",
+   "alvo": "lia",
+   "enfase": [
+    "Conecta"
+   ]
+  },
+  {
+   "quem": "bene",
+   "txt": "No próximo episódio: rende dez por cento ao mês.",
+   "pausa": 0.2,
+   "intencao": "narra"
+  }
+ ]
+}
