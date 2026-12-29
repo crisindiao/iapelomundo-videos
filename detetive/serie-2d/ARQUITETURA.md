@@ -68,3 +68,8 @@ Depois do `mix.py` + loudnorm, rodar:
 - Look de cinema: cor, bloom/halation, vinheta, lente leve, grão.
 - NÃO usar: glitch, chuva/chiado, alerta vermelho, câmera tremendo.
 Conferir folha de quadros (legenda inteira, nada estourado) e -14 LUFS. O vídeo final é o que vai para a central, o GitHub e o Metricool.
+**Seguir o `plano_efeitos` do Diretor de Edição (pedido de Crystian em 29/12/2026, vale do Ep. 5 em diante):**
+1. Antes dos efeitos, rodar `python3 detetive/central/central.py analisar epN <video_mixado.mp4> detetive/serie-2d/episodios/epN.json` e ler o `plano_efeitos` no relatório.
+2. `sempre` = aplicar. `viradas` = só as listadas (máx. 2); lista vazia → `--sem-viradas`. `nunca` = não usar.
+3. `testes` (até 2): se `implementado=false`, implementar em `efeitos_cinema.py` (grátis), testar num trecho, aplicar só nos `momentos` do plano e marcar `implementado=true` em `central/dados/efeitos.json`.
+4. Rodar `efeitos_cinema.py`, conferir folha de quadros e -14 LUFS, depois `central.py reavaliar epN <video_final.mp4> ...`. Na mensagem ao Crystian, dizer em 1 linha quais efeitos o Diretor escolheu.
