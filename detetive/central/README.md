@@ -74,3 +74,8 @@ python3 central.py painel
 - Horários: estudos externos são só referência; confiança calculada pelo tamanho da amostra própria.
 - Aprendizados classificados em fato, correlação ou hipótese.
 - Nota é avaliação editorial; mínimos (gancho, clareza, storytelling, edição) reprovam mesmo com média alta.
+
+## Regra das métricas (Crystian, 29/12/2026)
+1. Fontes grátis primeiro: Metricool (conectado), Windsor.ai (se o TikTok do Detetive estiver conectado lá), YouTube Studio / TikTok Studio (prints ou CSV pela aba "Inserir métricas").
+2. Só se nenhuma delas funcionar: vidIQ, apenas para LER os números do canal, sem gastar créditos pagos.
+3. Registrar em `importar/` de onde veio cada número.
