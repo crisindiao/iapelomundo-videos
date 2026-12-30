@@ -11,7 +11,7 @@ from fishaudio import FishAudio
 from fishaudio.types import ReferenceAudio
 
 KOK = "/home/claude/kok"
-VOZ = {"cida": "cida", "lia": "lia", "bene": "det", "golp": "golp"}
+VOZ = {"cida": "cida", "lia": "lia", "bene": "det", "golp": "golp", "maestro": "maestro"}
 REF_TXT = "Olha, eu vou te contar uma coisa que aconteceu comigo ontem à noite, e até agora eu não acredito no que eu vi."
 SR = 44100
 

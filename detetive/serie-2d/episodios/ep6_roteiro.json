@@ -1,0 +1,111 @@
+{
+ "ep": "ep6",
+ "inicio": 0.15,
+ "falas": [
+  {
+   "quem": "maestro",
+   "txt": "Clube Aurora Invest. Aqui seu dinheiro rende dez por cento ao mês. Garantido.",
+   "telefone": true,
+   "pausa": 0.25,
+   "intencao": "explica",
+   "emocao": "seria",
+   "enfase": [
+    "dez",
+    "Garantido"
+   ]
+  },
+  {
+   "quem": "bene",
+   "txt": "Dez por cento ao mês? E se eu quiser sacar?",
+   "pausa": 0.25,
+   "intencao": "pergunta",
+   "emocao": "desconfianca",
+   "enfase": [
+    "sacar"
+   ]
+  },
+  {
+   "quem": "maestro",
+   "txt": "Pode confiar, seu Benê. Ninguém aqui nunca perdeu um real.",
+   "telefone": true,
+   "pausa": 0.5,
+   "intencao": "revela",
+   "emocao": "seria",
+   "enfase": [
+    "Benê"
+   ]
+  },
+  {
+   "quem": "lia",
+   "txt": "Detetive... ele sabe o seu nome.",
+   "pausa": 0.3,
+   "intencao": "revela",
+   "emocao": "medo",
+   "alvo": "bene",
+   "enfase": [
+    "nome"
+   ]
+  },
+  {
+   "quem": "bene",
+   "txt": "Rendimento alto e garantido não existe. É isca de pirâmide.",
+   "pausa": 0.25,
+   "intencao": "alerta",
+   "emocao": "decidida",
+   "enfase": [
+    "garantido",
+    "pirâmide"
+   ]
+  },
+  {
+   "quem": "bene",
+   "txt": "Antes de investir, confere se a empresa tem autorização da CVM ou do Banco Central.",
+   "pausa": 0.2,
+   "intencao": "conta",
+   "emocao": "decidida",
+   "enfase": [
+    "autorização",
+    "CVM",
+    "Banco"
+   ]
+  },
+  {
+   "quem": "bene",
+   "txt": "O FGC só garante produto de banco. Pirâmide, não.",
+   "pausa": 0.5,
+   "intencao": "explica",
+   "emocao": "seria",
+   "enfase": [
+    "banco",
+    "não"
+   ]
+  },
+  {
+   "quem": "lia",
+   "txt": "O endereço do clube é o prédio vazio da Rua Três.",
+   "pausa": 0.3,
+   "intencao": "revela",
+   "emocao": "surpresa",
+   "alvo": "bene",
+   "enfase": [
+    "vazio"
+   ]
+  },
+  {
+   "quem": "bene",
+   "txt": "Prédio vazio, voz educada... Acabei de falar com o Maestro.",
+   "pausa": 0.9,
+   "intencao": "revela",
+   "emocao": "desconfianca",
+   "enfase": [
+    "Maestro"
+   ]
+  },
+  {
+   "quem": "bene",
+   "txt": "No próximo episódio: o celular no conserto.",
+   "pausa": 0.2,
+   "intencao": "narra"
+  }
+ ]
+}

@@ -154,5 +154,85 @@
     "motivo": "plano parado de 5.5s"
    }
   ]
+ },
+ {
+  "ep": "ep6",
+  "quando": "2026-12-30 11:17",
+  "sempre": [
+   "zoom_impacto",
+   "transicao_whoosh",
+   "transicao_borrao",
+   "bloom_halation",
+   "cor_cinema",
+   "vinheta",
+   "grao_filme",
+   "lente_cromatica",
+   "batida_grave"
+  ],
+  "viradas": [
+   9.9,
+   33.3
+  ],
+  "testes": [
+   {
+    "id": "silencio_dramatico",
+    "momentos": [
+     8.58,
+     12.86,
+     29.64,
+     32.89
+    ],
+    "motivo": "revelação logo depois"
+   },
+   {
+    "id": "aproximacao_lenta",
+    "momentos": [
+     0,
+     19.85,
+     37.9
+    ],
+    "motivo": "plano parado de 5.8s"
+   }
+  ]
+ },
+ {
+  "ep": "ep6",
+  "quando": "2026-12-30 11:26",
+  "sempre": [
+   "zoom_impacto",
+   "transicao_whoosh",
+   "transicao_borrao",
+   "bloom_halation",
+   "cor_cinema",
+   "vinheta",
+   "grao_filme",
+   "lente_cromatica",
+   "batida_grave"
+  ],
+  "viradas": [
+   9.9,
+   33.3
+  ],
+  "testes": [
+   {
+    "id": "silencio_dramatico",
+    "momentos": [
+     8.58,
+     12.86,
+     29.64,
+     32.89
+    ],
+    "motivo": "revelação logo depois"
+   },
+   {
+    "id": "aproximacao_lenta",
+    "momentos": [
+     0,
+     19.85,
+     37.9
+    ],
+    "motivo": "plano parado de 5.8s"
+   }
+  ]
  }
 ]

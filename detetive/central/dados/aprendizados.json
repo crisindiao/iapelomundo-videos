@@ -58,5 +58,23 @@
   "texto": "Média de 111 views por episódio em 3 episódio(s) (fato).",
   "episodio": "ep5",
   "quando": "2026-12-29 11:23"
+ },
+ {
+  "tipo": "fato",
+  "texto": "TikTok: tempo médio assistido 5.7s, ou 10% do vídeo (fato, medido em 3 de 3 vídeo(s); os demais sem tempo assistido disponível).",
+  "episodio": "ep6",
+  "quando": "2026-12-30 11:17"
+ },
+ {
+  "tipo": "fato",
+  "texto": "Média de 112 views por episódio em 3 episódio(s) (fato).",
+  "episodio": "ep6",
+  "quando": "2026-12-30 11:17"
+ },
+ {
+  "tipo": "fato",
+  "texto": "92% das views vêm do Para Você onde medido (fato).",
+  "episodio": "ep6",
+  "quando": "2026-12-30 11:17"
  }
 ]

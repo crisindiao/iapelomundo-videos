@@ -648,5 +648,99 @@
   },
   "analisado": "2026-12-29 14:39",
   "versao": 4
+ },
+ {
+  "ep": "ep6",
+  "titulo": "Episódio 6 · Rende 10% ao mês",
+  "duracao": 44.7,
+  "personagens": [
+   "bene",
+   "lia",
+   "maestro"
+  ],
+  "gancho": "Clube Aurora Invest. Aqui seu dinheiro rende dez por cento ao mês. Garantido.",
+  "roteiro": [
+   "maestro: Clube Aurora Invest. Aqui seu dinheiro rende dez por cento ao mês. Garantido.",
+   "bene: Dez por cento ao mês? E se eu quiser sacar?",
+   "maestro: Pode confiar, seu Benê. Ninguém aqui nunca perdeu um real.",
+   "lia: Detetive... ele sabe o seu nome.",
+   "bene: Rendimento alto e garantido não existe. É isca de pirâmide.",
+   "bene: Antes de investir, confere se a empresa tem autorização da CVM ou do Banco Central.",
+   "bene: O FGC só garante produto de banco. Pirâmide, não.",
+   "lia: O endereço do clube é o prédio vazio da Rua Três.",
+   "bene: Prédio vazio, voz educada... Acabei de falar com o Maestro.",
+   "bene: No próximo episódio: o celular no conserto."
+  ],
+  "tema": "falso clube de investimento (pirâmide)",
+  "estilo_edicao": "10 planos, -14.0 LUFS",
+  "publicado": "2026-12-31 10:00",
+  "plataformas": [
+   "tiktok",
+   "youtube"
+  ],
+  "nota": 7.9,
+  "notas": {
+   "gancho": 10,
+   "retencao": 7.5,
+   "storytelling": 8.5,
+   "emocao": 7.8,
+   "clareza": 9,
+   "originalidade": 8.0,
+   "animacao": 7.5,
+   "visual": 8.0,
+   "edicao": 8.3,
+   "compartilhamento": 5.0,
+   "comentarios": 6.5,
+   "seguidores": 9
+  },
+  "analisado": "2026-12-30 11:17",
+  "versao": 1
+ },
+ {
+  "ep": "ep6",
+  "titulo": "Episódio 6 · Rende 10% ao mês",
+  "duracao": 44.7,
+  "personagens": [
+   "bene",
+   "lia",
+   "maestro"
+  ],
+  "gancho": "Clube Aurora Invest. Aqui seu dinheiro rende dez por cento ao mês. Garantido.",
+  "roteiro": [
+   "maestro: Clube Aurora Invest. Aqui seu dinheiro rende dez por cento ao mês. Garantido.",
+   "bene: Dez por cento ao mês? E se eu quiser sacar?",
+   "maestro: Pode confiar, seu Benê. Ninguém aqui nunca perdeu um real.",
+   "lia: Detetive... ele sabe o seu nome.",
+   "bene: Rendimento alto e garantido não existe. É isca de pirâmide.",
+   "bene: Antes de investir, confere se a empresa tem autorização da CVM ou do Banco Central.",
+   "bene: O FGC só garante produto de banco. Pirâmide, não.",
+   "lia: O endereço do clube é o prédio vazio da Rua Três.",
+   "bene: Prédio vazio, voz educada... Acabei de falar com o Maestro.",
+   "bene: No próximo episódio: o celular no conserto."
+  ],
+  "tema": "falso clube de investimento (pirâmide)",
+  "estilo_edicao": "10 planos, -13.9 LUFS",
+  "publicado": null,
+  "plataformas": [
+   "tiktok",
+   "youtube"
+  ],
+  "nota": 7.9,
+  "notas": {
+   "gancho": 10,
+   "retencao": 7.5,
+   "storytelling": 8.5,
+   "emocao": 7.8,
+   "clareza": 9,
+   "originalidade": 8.0,
+   "animacao": 7.5,
+   "visual": 8.0,
+   "edicao": 8.2,
+   "compartilhamento": 5.0,
+   "comentarios": 6.5,
+   "seguidores": 9
+  },
+  "analisado": "2026-12-30 11:26",
+  "versao": 2
  }
 ]

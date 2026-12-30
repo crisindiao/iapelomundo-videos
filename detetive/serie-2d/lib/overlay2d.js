@@ -1,6 +1,6 @@
 // Camada de interface: legenda de novela (nome + fala palavra a palavra), abertura, cartela final, insert da tela do celular.
 import { cl, sm, lerp, forma, elipse, lg, rg, texto, escuro } from './draw.js';
-export const NOME = { cida: ['DONA CIDA', '#c9a6ff'], golp: ['NÚMERO NOVO', '#ff8a80'], bene: ['BENÊ', '#7dffb0'], lia: ['LIA', '#ffd54f'] };
+export const NOME = { cida: ['DONA CIDA', '#c9a6ff'], golp: ['NÚMERO NOVO', '#ff8a80'], bene: ['BENÊ', '#7dffb0'], lia: ['LIA', '#ffd54f'], maestro: ['O MAESTRO', '#ff5252'] };
 export function legenda(X, W, H, f, t, narra) {
   if (!f) return; const pal = f.txt.split(' '), tot = pal.reduce((a, p) => a + p.length + 2, 0), k = (t - f.ini) / f.dur; let acc = 0, n = 0;
   pal.forEach((p, i) => { if (k >= acc / tot) n = i + 1; acc += p.length + 2; });
@@ -34,7 +34,7 @@ export function insertCelular(X, W, H, t, k, cel, escuro) {
   X.save(); X.shadowColor = 'rgba(0,0,0,0.6)'; X.shadowBlur = 60; X.shadowOffsetY = 20; X.beginPath(); X.roundRect(-290, -560, 580, 1120, 84); X.fillStyle = cel.capa || '#f3a6c4'; X.fill(); X.restore();
   X.beginPath(); X.roundRect(-290, -560, 580, 1120, 84); X.strokeStyle = cel.borda || '#b8607f'; X.lineWidth = 6; X.stroke();
   X.beginPath(); X.roundRect(-264, -534, 528, 1068, 64); X.fillStyle = '#0b141a'; X.fill(); X.save(); X.clip();
-  if (cel.chamada) { chamada(X, t, cel.chamada); X.restore(); X.restore(); maos(X, W, cel.pele); return; }
+  if (cel.chamada && !(cel.chamada.ate && t > cel.chamada.ate)) { chamada(X, t, cel.chamada); X.restore(); X.restore(); maos(X, W, cel.pele); return; }
   X.fillStyle = '#1f2c33'; X.fillRect(-264, -534, 528, 130); elipse(-196, -466, 36, 36, '#5b7a6e'); texto(cel.contato || '+55 11 9****-**21', -144, -480, 'bold 32px Poppins', '#e9edef', 'left'); texto(cel.status || 'online', -144, -440, '24px Poppins', '#8696a0', 'left');
   let y = -370; for (const m of cel.msgs) { if (t < m.t) continue; X.font = '28px Poppins'; const tw = m.audio ? 420 : Math.min(470, X.measureText(m.txt).width + 44), x = m.eu ? 244 - tw : -244;
     const ap = cl((t - m.t) / 0.25); X.globalAlpha = ap; X.beginPath(); X.roundRect(x, y + (1 - ap) * 20, tw, 76, 20); X.fillStyle = m.eu ? '#005c4b' : '#202c33'; X.fill();
